@@ -451,8 +451,9 @@ net_financial_debt,Navigator,2026Q2,2026Q2,789.832,693.2,EUR,0.877655,official_r
 net_financial_debt,Navigator,2026Q3,2026Q3,868.6578,765.0,EUR,0.880669,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,10.36,-0.6
 net_financial_debt,Metsä Group,2025Q3,2025Q3,1693.0526,1442.0,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
 net_financial_debt,Metsä Group,2026Q3,2026Q3,1854.8399,1633.5,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,13.28
-total_assets,CMPC,2025Q4,2025Q4,20578.401,20578.401,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
-total_assets,CMPC,2026Q3,2026Q3,20829.452,20829.452,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_assets,CMPC,2025Q3,2025Q3,17564.23,17564.23,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
+total_assets,CMPC,2025Q4,2025Q4,20578.401,20578.401,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,17.16,
+total_assets,CMPC,2026Q3,2026Q3,20829.452,20829.452,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,18.59
 total_assets,ARAUCO,2025Q3,2025Q3,19931.5,19931.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
 total_assets,ARAUCO,2026Q2,2026Q2,22497.3,22497.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
 total_assets,ARAUCO,2026Q3,2026Q3,22773.9,22773.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.23,14.26
@@ -488,6 +489,22 @@ total_assets,Klabin,2026Q2,2026Q2,12301.2375,63678.586,BRL,5.1766,official_repor
 total_assets,Klabin,2026Q3,2026Q3,12440.5181,64453.08,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.22,3.68
 total_assets,SCA,2025Q4,2025Q4,15916.9381,146457.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
 total_assets,SCA,2026Q3,2026Q3,14822.9357,147916.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_assets,Stora Enso,2025Q3,2025Q3,23339.9396,19879.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+total_assets,Stora Enso,2025Q4,2025Q4,22394.3205,19059.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-4.12,
+total_assets,Stora Enso,2026Q3,2026Q3,21262.245,18725.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-5.81
+total_assets,International Paper,2025Q4,2025Q4,37964.0,37964.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+total_assets,International Paper,2026Q3,2026Q3,35637.0,35637.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+total_assets,Billerud,2025Q3,2025Q3,5099.2885,48020.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+total_assets,Billerud,2025Q4,2025Q4,5150.2337,47389.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,-1.31,
+total_assets,Billerud,2026Q3,2026Q3,4902.3636,48920.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,1.87
+total_assets,Metsä Board,2025Q3,2025Q3,3394.3239,2891.0,EUR,0.851716,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,
+total_assets,Metsä Board,2025Q4,2025Q4,3437.8143,2925.8,EUR,0.851064,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,1.2,
+total_assets,Metsä Board,2026Q3,2026Q3,3166.7971,2788.9,EUR,0.880669,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,-3.53
+total_assets,Smurfit Westrock,2025Q4,2025Q4,45157.0,45157.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+total_assets,Smurfit Westrock,2026Q3,2026Q3,45145.0,45145.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+total_assets,Metsä Group,2025Q3,2025Q3,11220.172,9556.4,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,
+total_assets,Metsä Group,2025Q4,2025Q4,11052.2828,9406.2,EUR,0.851064,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,-1.57,
+total_assets,Metsä Group,2026Q3,2026Q3,9910.761,8728.1,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,-8.67
 total_liabilities,CMPC,2025Q4,2025Q4,10476.429,10476.429,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
 total_liabilities,CMPC,2026Q3,2026Q3,10611.821,10611.821,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
 total_liabilities,ARAUCO,2025Q3,2025Q3,10729.4,10729.4,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
@@ -523,6 +540,22 @@ total_liabilities,Klabin,2025Q4,2025Q4,8977.1145,49395.675,BRL,5.5024,calculated
 total_liabilities,Klabin,2026Q1,2026Q1,8911.3053,46511.667,BRL,5.2194,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.84,0.75
 total_liabilities,Klabin,2026Q2,2026Q2,9215.4567,47704.733,BRL,5.1766,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.57,1.61
 total_liabilities,Klabin,2026Q3,2026Q3,9255.0323,47949.397,BRL,5.1809,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.51,0.96
+total_liabilities,UPM,2025Q3,2025Q3,8987.7377,7655.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+total_liabilities,UPM,2025Q4,2025Q4,8456.4733,7197.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,-5.98,
+total_liabilities,UPM,2026Q3,2026Q3,8464.02,7454.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,-2.63
+total_liabilities,SCA,2025Q4,2025Q4,4883.6418,44936.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_liabilities,SCA,2026Q3,2026Q3,4628.2842,46185.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_liabilities,Stora Enso,2025Q3,2025Q3,11037.7168,9401.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+total_liabilities,Stora Enso,2025Q4,2025Q4,9881.748,8410.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-10.54,
+total_liabilities,Stora Enso,2026Q3,2026Q3,8200.5839,7222.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-23.18
+total_liabilities,Metsä Board,2025Q3,2025Q3,1208.384,1029.2,EUR,0.851716,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,
+total_liabilities,Metsä Board,2025Q4,2025Q4,1373.6922,1169.1,EUR,0.851064,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,13.59,
+total_liabilities,Metsä Board,2026Q3,2026Q3,1319.1108,1161.7,EUR,0.880669,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,12.87
+total_liabilities,Smurfit Westrock,2025Q4,2025Q4,26803.0,26803.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+total_liabilities,Smurfit Westrock,2026Q3,2026Q3,27131.0,27131.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+total_liabilities,Metsä Group,2025Q3,2025Q3,4763.9119,4057.5,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,
+total_liabilities,Metsä Group,2025Q4,2025Q4,4785.774,4073.0,EUR,0.851064,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,0.38,
+total_liabilities,Metsä Group,2026Q3,2026Q3,4494.7648,3958.4,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,-2.44
 net_debt_to_ebitda,Suzano,2019Q4,2019Q4,5.0455,5.0455,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
 net_debt_to_ebitda,Suzano,2020Q1,2020Q1,6.0102,6.0102,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.96,
 net_debt_to_ebitda,Suzano,2020Q2,2020Q2,5.6299,5.6299,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.38,
@@ -615,6 +648,40 @@ total_equity,Klabin,2025Q4,2025Q4,2617.2399,14401.101,BRL,5.5024,calculated,Klab
 total_equity,Klabin,2026Q1,2026Q1,2984.8195,15578.967,BRL,5.2194,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.18,37.77
 total_equity,Klabin,2026Q2,2026Q2,3085.7808,15973.853,BRL,5.1766,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.53,19.31
 total_equity,Klabin,2026Q3,2026Q3,3185.4857,16503.683,BRL,5.1809,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.32,12.49
+total_equity,UPM,2025Q3,2025Q3,12197.7279,10389.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+total_equity,UPM,2025Q4,2025Q4,12143.6226,10335.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,-0.52,
+total_equity,UPM,2026Q3,2026Q3,11885.2827,10467.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,0.75
+total_equity,SCA,2025Q4,2025Q4,11033.2963,101521.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_equity,SCA,2026Q3,2026Q3,10194.6515,101731.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_equity,Stora Enso,2025Q3,2025Q3,12301.0487,10477.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+total_equity,Stora Enso,2025Q4,2025Q4,12512.5725,10649.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,1.64,
+total_equity,Stora Enso,2026Q3,2026Q3,13061.6611,11503.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,9.79
+total_equity,International Paper,2025Q4,2025Q4,14827.0,14827.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+total_equity,International Paper,2026Q3,2026Q3,13146.0,13146.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+total_equity,Billerud,2025Q3,2025Q3,2930.5511,27597.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+total_equity,Billerud,2025Q4,2025Q4,3015.1076,27743.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,0.53,
+total_equity,Billerud,2026Q3,2026Q3,2822.1661,28162.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,2.05
+total_equity,Metsä Board,2025Q3,2025Q3,2185.9399,1861.8,EUR,0.851716,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,
+total_equity,Metsä Board,2025Q4,2025Q4,2064.1221,1756.7,EUR,0.851064,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,-5.65,
+total_equity,Metsä Board,2026Q3,2026Q3,1847.6862,1627.2,EUR,0.880669,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,-12.6
+total_equity,Smurfit Westrock,2025Q4,2025Q4,18354.0,18354.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+total_equity,Smurfit Westrock,2026Q3,2026Q3,18014.0,18014.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+cost_of_sales,CMPC,2025Q3,2025Q3,-1516.751,-1516.751,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+cost_of_sales,CMPC,2026Q3,2026Q3,-1589.221,-1589.221,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-4.78
+cost_of_sales,ARAUCO,2025Q3,2025Q3,-1160.0,-1160.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+cost_of_sales,ARAUCO,2026Q2,2026Q2,-1206.1,-1206.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+cost_of_sales,ARAUCO,2026Q3,2026Q3,-1199.4,-1199.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,0.56,-3.4
+cost_of_sales,Suzano,2025Q3,2025Q3,-1551.4904,-8453.761,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+cost_of_sales,Suzano,2026Q2,2026Q2,-1735.1497,-8761.465,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+cost_of_sales,Suzano,2026Q3,2026Q3,-2452.4473,-12597.241,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,-43.78,-49.01
+cost_of_sales,Klabin,2025Q3,2025Q3,-721.4359,-3930.96,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+cost_of_sales,Klabin,2026Q2,2026Q2,-734.4243,-3708.402,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+cost_of_sales,Klabin,2026Q3,2026Q3,-772.8268,-3969.702,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,-7.05,-0.99
+cost_of_sales,International Paper,2025Q3,2025Q3,4287.0,4287.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+cost_of_sales,International Paper,2026Q2,2026Q2,4344.0,4344.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+cost_of_sales,International Paper,2026Q3,2026Q3,4263.0,4263.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,-1.86,-0.56
+cost_of_sales,Smurfit Westrock,2025Q3,2025Q3,-6434.0,-6434.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,
+cost_of_sales,Smurfit Westrock,2026Q3,2026Q3,-6721.0,-6721.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,-4.46
 pulp_production,CMPC,2025Q3,2025Q3,1093.0,1093.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 pulp_production,CMPC,2026Q2,2026Q2,1083.0,1083.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 pulp_production,CMPC,2026Q3,2026Q3,1088.0,1088.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,0.46,-0.46
@@ -645,6 +712,19 @@ pulp_production,Klabin,2025Q4,2025Q4,363.2089,363.2089,,,official_reported,Klabi
 pulp_production,Klabin,2026Q1,2026Q1,409.3459,409.3459,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,12.7,12.03
 pulp_production,Klabin,2026Q2,2026Q2,394.8288,394.8288,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.55,-2.61
 pulp_production,Klabin,2026Q3,2026Q3,413.4981,413.4981,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.73,-2.25
+gross_profit,CMPC,2025Q3,2025Q3,347.838,347.838,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+gross_profit,CMPC,2026Q3,2026Q3,342.696,342.696,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-1.48
+gross_profit,ARAUCO,2025Q3,2025Q3,349.5,349.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+gross_profit,ARAUCO,2026Q2,2026Q2,392.5,392.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+gross_profit,ARAUCO,2026Q3,2026Q3,400.3,400.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,1.99,14.54
+gross_profit,Suzano,2025Q3,2025Q3,678.9355,3699.384,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+gross_profit,Suzano,2026Q2,2026Q2,560.1988,2828.668,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+gross_profit,Suzano,2026Q3,2026Q3,762.8203,3918.303,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,38.52,5.92
+gross_profit,Klabin,2025Q3,2025Q3,377.8182,2058.656,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+gross_profit,Klabin,2026Q2,2026Q2,346.035,1747.269,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+gross_profit,Klabin,2026Q3,2026Q3,345.3475,1773.912,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,1.52,-13.83
+gross_profit,Smurfit Westrock,2025Q3,2025Q3,1569.0,1569.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,
+gross_profit,Smurfit Westrock,2026Q3,2026Q3,1440.0,1440.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,-8.22
 pulp_sales,CMPC,2025Q3,2025Q3,989.0,989.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 pulp_sales,CMPC,2026Q2,2026Q2,934.0,934.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 pulp_sales,CMPC,2026Q3,2026Q3,956.0,956.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,2.36,-3.34
@@ -713,6 +793,64 @@ pulp_sales,UPM,2025Q4,2025Q4,1276.0,1276.0,,,official_reported,UPM — Investors
 pulp_sales,UPM,2026Q1,2026Q1,1413.0,1413.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,10.74,-1.4
 pulp_sales,UPM,2026Q2,2026Q2,1320.0,1320.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,-6.58,10.74
 pulp_sales,UPM,2026Q3,2026Q3,1190.0,1190.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,-9.85,-5.71
+operating_income,CMPC,2025Q3,2025Q3,84.743,84.743,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+operating_income,CMPC,2026Q3,2026Q3,63.22,63.22,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-25.4
+operating_income,Suzano,2025Q3,2025Q3,361.4622,1969.535,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+operating_income,Suzano,2026Q2,2026Q2,552.2698,2788.631,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+operating_income,Suzano,2026Q3,2026Q3,312.151,1603.395,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,-42.5,-18.59
+operating_income,Klabin,2025Q3,2025Q3,249.3028,1358.401,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+operating_income,Klabin,2026Q2,2026Q2,205.2024,1036.149,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+operating_income,Klabin,2026Q3,2026Q3,174.9295,898.543,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,-13.28,-33.85
+operating_income,UPM,2025Q3,2025Q3,54.9001,47.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,
+operating_income,UPM,2026Q3,2026Q3,128.859,112.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,138.3
+operating_income,SCA,2025Q2,2025Q2,155.6036,1504.0,SEK,9.665589,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,,
+operating_income,SCA,2025Q3,2025Q3,116.7945,1112.0,SEK,9.520994,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-26.06,
+operating_income,SCA,2025Q4,2025Q4,73.9775,697.0,SEK,9.42179,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-37.32,
+operating_income,SCA,2026Q1,2026Q1,59.4109,543.0,SEK,9.139741,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-22.09,
+operating_income,SCA,2026Q2,2026Q2,77.3516,724.0,SEK,9.359859,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,33.33,-51.86
+operating_income,SCA,2026Q3,2026Q3,108.5042,1047.0,SEK,9.649393,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,44.61,-5.85
+operating_income,Stora Enso,2025Q3,2025Q3,269.828,231.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+operating_income,Stora Enso,2026Q2,2026Q2,18.6061,16.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+operating_income,Stora Enso,2026Q3,2026Q3,54.0748,47.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,193.75,-79.65
+operating_income,Billerud,2025Q3,2025Q3,0.9453,9.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,
+operating_income,Billerud,2026Q3,2026Q3,32.23,311.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,3355.56
+operating_income,Metsä Board,2025Q3,2025Q3,-52.3303,-44.8,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,
+operating_income,Metsä Board,2026Q3,2026Q3,1.2656,1.1,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,102.46
+operating_income,Smurfit Westrock,2025Q3,2025Q3,526.0,526.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,
+operating_income,Smurfit Westrock,2026Q3,2026Q3,487.0,487.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,-7.41
+operating_income,Navigator,2025Q3,2025Q3,42.752,36.6,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+operating_income,Navigator,2026Q2,2026Q2,41.7475,35.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+operating_income,Navigator,2026Q3,2026Q3,27.9578,24.3,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-32.31,-33.61
+operating_income,Metsä Group,2025Q1,2025Q1,54.0903,51.4,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,,
+operating_income,Metsä Group,2025Q2,2025Q2,-51.9282,-45.8,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-189.11,
+operating_income,Metsä Group,2025Q3,2025Q3,-80.1307,-68.6,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-49.78,
+operating_income,Metsä Group,2025Q4,2025Q4,-242.3398,-208.3,EUR,0.859537,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-203.64,
+operating_income,Metsä Group,2026Q1,2026Q1,-20.7136,-17.7,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,91.5,-134.44
+operating_income,Metsä Group,2026Q2,2026Q2,-18.2573,-15.7,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,11.3,65.72
+operating_income,Metsä Group,2026Q3,2026Q3,-47.5168,-41.3,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-163.06,39.8
+net_financial_result,Suzano,2025Q3,2025Q3,193.0298,1051.781,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+net_financial_result,Suzano,2026Q2,2026Q2,-2.0636,-10.42,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+net_financial_result,Suzano,2026Q3,2026Q3,223.127,1146.114,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,11099.17,8.97
+net_financial_result,Klabin,2025Q3,2025Q3,-122.921,-669.772,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+net_financial_result,Klabin,2026Q2,2026Q2,-103.5246,-522.737,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+net_financial_result,Klabin,2026Q3,2026Q3,-65.5784,-336.85,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,35.56,49.71
+net_financial_result,Stora Enso,2025Q3,2025Q3,-33.8745,-29.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+net_financial_result,Stora Enso,2026Q2,2026Q2,-48.8411,-42.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+net_financial_result,Stora Enso,2026Q3,2026Q3,-34.5158,-30.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,28.57,-3.45
+net_financial_result,Billerud,2025Q3,2025Q3,-5.9868,-57.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,
+net_financial_result,Billerud,2026Q3,2026Q3,-3.9381,-38.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,33.33
+net_financial_result,Metsä Board,2025Q3,2025Q3,-4.2051,-3.6,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,
+net_financial_result,Metsä Board,2026Q3,2026Q3,-5.2924,-4.6,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,-27.78
+net_financial_result,Navigator,2025Q3,2025Q3,-9.5783,-8.2,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_financial_result,Navigator,2026Q2,2026Q2,-5.9307,-5.1,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_financial_result,Navigator,2026Q3,2026Q3,-8.5139,-7.4,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-45.1,9.76
+net_financial_result,Metsä Group,2025Q1,2025Q1,-14.7328,-14.0,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,,
+net_financial_result,Metsä Group,2025Q2,2025Q2,-16.5535,-14.6,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-4.29,
+net_financial_result,Metsä Group,2025Q3,2025Q3,-17.5213,-15.0,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-2.74,
+net_financial_result,Metsä Group,2025Q4,2025Q4,-20.7088,-17.8,EUR,0.859537,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-18.67,
+net_financial_result,Metsä Group,2026Q1,2026Q1,-19.0753,-16.3,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,8.43,-16.43
+net_financial_result,Metsä Group,2026Q2,2026Q2,-25.6997,-22.1,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-35.58,-51.37
+net_financial_result,Metsä Group,2026Q3,2026Q3,-22.8955,-19.9,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,9.95,-32.67
 paper_production,CMPC,2025Q3,2025Q3,32.0,32.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 paper_production,CMPC,2026Q2,2026Q2,19.0,19.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
 paper_production,CMPC,2026Q3,2026Q3,26.0,26.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,36.84,-18.75
@@ -743,6 +881,68 @@ paper_production,Klabin,2025Q4,2025Q4,674.827,674.827,,,official_reported,Klabin
 paper_production,Klabin,2026Q1,2026Q1,637.8317,637.8317,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.48,-5.88
 paper_production,Klabin,2026Q2,2026Q2,725.4911,725.4911,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,13.74,3.43
 paper_production,Klabin,2026Q3,2026Q3,706.3846,706.3846,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.63,-0.21
+profit_before_tax,CMPC,2025Q3,2025Q3,18.503,18.503,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+profit_before_tax,CMPC,2026Q3,2026Q3,-8.739,-8.739,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-147.23
+profit_before_tax,ARAUCO,2025Q3,2025Q3,32.0,32.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+profit_before_tax,ARAUCO,2026Q2,2026Q2,141.3,141.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+profit_before_tax,ARAUCO,2026Q3,2026Q3,15.4,15.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-89.1,-51.88
+profit_before_tax,Suzano,2025Q3,2025Q3,554.492,3021.316,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+profit_before_tax,Suzano,2026Q2,2026Q2,550.2062,2778.211,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+profit_before_tax,Suzano,2026Q3,2026Q3,535.278,2749.509,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,-1.03,-9.0
+profit_before_tax,Klabin,2025Q3,2025Q3,126.3818,688.629,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+profit_before_tax,Klabin,2026Q2,2026Q2,101.6778,513.412,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+profit_before_tax,Klabin,2026Q3,2026Q3,109.3511,561.693,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,9.4,-18.43
+profit_before_tax,UPM,2025Q3,2025Q3,22.1936,19.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,
+profit_before_tax,UPM,2026Q3,2026Q3,90.8916,79.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,315.79
+profit_before_tax,Stora Enso,2025Q3,2025Q3,235.9535,202.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+profit_before_tax,Stora Enso,2026Q2,2026Q2,-30.235,-26.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+profit_before_tax,Stora Enso,2026Q3,2026Q3,19.559,17.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,165.38,-91.58
+profit_before_tax,International Paper,2025Q3,2025Q3,-675.0,-675.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+profit_before_tax,International Paper,2026Q2,2026Q2,-26.0,-26.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+profit_before_tax,International Paper,2026Q3,2026Q3,-1194.0,-1194.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,-4492.31,-76.89
+profit_before_tax,Billerud,2025Q3,2025Q3,-5.0415,-48.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,
+profit_before_tax,Billerud,2026Q3,2026Q3,28.2919,273.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,668.75
+profit_before_tax,Metsä Board,2025Q3,2025Q3,-56.4186,-48.3,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,
+profit_before_tax,Metsä Board,2026Q3,2026Q3,-4.8322,-4.2,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,91.3
+profit_before_tax,Metsä Group,2025Q1,2025Q1,39.3576,37.4,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,,
+profit_before_tax,Metsä Group,2025Q2,2025Q2,-69.5022,-61.3,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-263.9,
+profit_before_tax,Metsä Group,2025Q3,2025Q3,-98.5865,-84.4,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-37.68,
+profit_before_tax,Metsä Group,2025Q4,2025Q4,-263.6303,-226.6,EUR,0.859537,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-168.48,
+profit_before_tax,Metsä Group,2026Q1,2026Q1,-40.374,-34.5,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,84.77,-192.25
+profit_before_tax,Metsä Group,2026Q2,2026Q2,-46.3991,-39.9,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-15.65,34.91
+profit_before_tax,Metsä Group,2026Q3,2026Q3,-71.4477,-62.1,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-55.64,26.42
+income_tax,CMPC,2025Q3,2025Q3,15.305,15.305,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+income_tax,CMPC,2026Q3,2026Q3,1.558,1.558,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-89.82
+income_tax,ARAUCO,2025Q3,2025Q3,-32.3,-32.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+income_tax,ARAUCO,2026Q2,2026Q2,-20.0,-20.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+income_tax,ARAUCO,2026Q3,2026Q3,12.3,12.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,161.5,138.08
+income_tax,Suzano,2025Q3,2025Q3,-194.5252,-1059.929,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+income_tax,Suzano,2026Q2,2026Q2,-192.2496,-970.745,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+income_tax,Suzano,2026Q3,2026Q3,-129.5709,-665.554,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,31.44,37.21
+income_tax,Klabin,2025Q3,2025Q3,-38.6773,-210.745,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+income_tax,Klabin,2026Q2,2026Q2,-25.1182,-126.832,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+income_tax,Klabin,2026Q3,2026Q3,-32.8176,-168.571,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,-32.91,20.01
+income_tax,UPM,2025Q3,2025Q3,-8.1766,-7.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,
+income_tax,UPM,2026Q3,2026Q3,-2.3011,-2.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,71.43
+income_tax,Stora Enso,2025Q3,2025Q3,-1.1681,-1.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+income_tax,Stora Enso,2026Q2,2026Q2,17.4433,15.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+income_tax,Stora Enso,2026Q3,2026Q3,9.2042,8.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,-46.67,900.0
+income_tax,International Paper,2025Q3,2025Q3,-250.0,-250.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+income_tax,International Paper,2026Q2,2026Q2,-15.0,-15.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+income_tax,International Paper,2026Q3,2026Q3,-97.0,-97.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,-546.67,61.2
+income_tax,Billerud,2025Q3,2025Q3,-1.5755,-15.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,
+income_tax,Billerud,2026Q3,2026Q3,-6.3216,-61.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,-306.67
+income_tax,Metsä Board,2025Q3,2025Q3,6.7749,5.8,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,
+income_tax,Metsä Board,2026Q3,2026Q3,-1.6107,-1.4,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,-124.14
+income_tax,Smurfit Westrock,2025Q3,2025Q3,-91.0,-91.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,
+income_tax,Smurfit Westrock,2026Q3,2026Q3,-95.0,-95.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,-4.4
+income_tax,Metsä Group,2025Q1,2025Q1,-10.4182,-9.9,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,,
+income_tax,Metsä Group,2025Q2,2025Q2,14.0592,12.4,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,225.25,
+income_tax,Metsä Group,2025Q3,2025Q3,16.7036,14.3,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,15.32,
+income_tax,Metsä Group,2025Q4,2025Q4,42.8137,36.8,EUR,0.859537,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,157.34,
+income_tax,Metsä Group,2026Q1,2026Q1,6.9045,5.9,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-83.97,159.6
+income_tax,Metsä Group,2026Q2,2026Q2,7.0936,6.1,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,3.39,-50.81
+income_tax,Metsä Group,2026Q3,2026Q3,13.001,11.3,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,85.25,-20.98
 pulp_cash_cost,CMPC,2025Q3,2025Q3,230.0,230.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
 pulp_cash_cost,CMPC,2026Q2,2026Q2,254.0,254.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
 pulp_cash_cost,CMPC,2026Q3,2026Q3,253.0,253.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,-0.39,10.0
@@ -777,6 +977,41 @@ pulp_cash_cost,Suzano,2025Q4,2025Q4,144.1949,778.0034,BRL,5.3955,official_report
 pulp_cash_cost,Suzano,2026Q1,2026Q1,152.4976,802.0,BRL,5.2591,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.08,-6.63
 pulp_cash_cost,Suzano,2026Q2,2026Q2,166.8757,842.6222,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.07,1.29
 pulp_cash_cost,Suzano,2026Q3,2026Q3,160.6901,825.4009,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.04,2.99
+net_income,CMPC,2025Q3,2025Q3,33.808,33.808,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
+net_income,CMPC,2026Q3,2026Q3,-7.181,-7.181,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-121.24
+net_income,ARAUCO,2025Q3,2025Q3,-0.2,-0.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+net_income,ARAUCO,2026Q2,2026Q2,121.2,121.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+net_income,ARAUCO,2026Q3,2026Q3,27.7,27.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-77.15,13950.0
+net_income,Suzano,2025Q3,2025Q3,359.9668,1961.387,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+net_income,Suzano,2026Q2,2026Q2,357.9566,1807.466,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,,
+net_income,Suzano,2026Q3,2026Q3,405.7071,2083.955,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,43,15.3,6.25
+net_income,Klabin,2025Q3,2025Q3,87.7044,477.884,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+net_income,Klabin,2026Q2,2026Q2,76.5596,386.58,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,,
+net_income,Klabin,2026Q3,2026Q3,76.5335,393.122,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,38,1.69,-17.74
+net_income,UPM,2025Q3,2025Q3,21.0256,18.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,
+net_income,UPM,2026Q3,2026Q3,97.7948,85.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,22,,372.22
+net_income,Stora Enso,2025Q3,2025Q3,234.7854,201.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+net_income,Stora Enso,2026Q2,2026Q2,-12.7917,-11.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,,
+net_income,Stora Enso,2026Q3,2026Q3,28.7632,25.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,10,327.27,-87.56
+net_income,International Paper,2025Q3,2025Q3,-1102.0,-1102.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+net_income,International Paper,2026Q2,2026Q2,-12.0,-12.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+net_income,International Paper,2026Q3,2026Q3,-1126.0,-1126.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,-9283.33,-2.18
+net_income,Billerud,2025Q3,2025Q3,-6.617,-63.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,
+net_income,Billerud,2026Q3,2026Q3,21.9703,212.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,11,,436.51
+net_income,Metsä Board,2025Q3,2025Q3,-49.6437,-42.5,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,
+net_income,Metsä Board,2026Q3,2026Q3,-6.443,-5.6,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,16,,86.82
+net_income,Smurfit Westrock,2025Q3,2025Q3,245.0,245.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,
+net_income,Smurfit Westrock,2026Q3,2026Q3,219.0,219.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,,-10.61
+net_income,Navigator,2025Q3,2025Q3,38.6637,33.1,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_income,Navigator,2026Q2,2026Q2,37.096,31.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_income,Navigator,2026Q3,2026Q3,18.6385,16.2,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-49.22,-51.06
+net_income,Metsä Group,2025Q1,2025Q1,29.0446,27.6,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,,
+net_income,Metsä Group,2025Q2,2025Q2,-55.443,-48.9,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-277.17,
+net_income,Metsä Group,2025Q3,2025Q3,-81.9997,-70.2,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-43.56,
+net_income,Metsä Group,2025Q4,2025Q4,-220.8166,-189.8,EUR,0.859537,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-170.37,
+net_income,Metsä Group,2026Q1,2026Q1,-33.4695,-28.6,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,84.93,-203.62
+net_income,Metsä Group,2026Q2,2026Q2,-39.1892,-33.7,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-17.83,31.08
+net_income,Metsä Group,2026Q3,2026Q3,-58.4468,-50.8,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-50.74,27.64
 pulp_avg_price,Suzano,2019Q1,2019Q1,705.0,705.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 pulp_avg_price,Suzano,2019Q2,2019Q2,628.0,628.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-10.92,
 pulp_avg_price,Suzano,2019Q3,2019Q3,527.0,527.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-16.08,
@@ -811,3 +1046,111 @@ pulp_avg_price,Suzano,2026Q3,2026Q3,588.3161,588.3161,USD,,official_reported,Suz
 pulp_cash_cost_bskp,CMPC,2025Q3,2025Q3,381.0,381.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
 pulp_cash_cost_bskp,CMPC,2026Q2,2026Q2,419.0,419.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
 pulp_cash_cost_bskp,CMPC,2026Q3,2026Q3,409.0,409.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,-2.39,7.35
+cash,CMPC,2025Q3,2025Q3,844.409,844.409,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
+cash,CMPC,2025Q4,2025Q4,812.368,812.368,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,-3.79,
+cash,CMPC,2026Q3,2026Q3,775.567,775.567,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,-8.15
+cash,ARAUCO,2025Q3,2025Q3,990.2,990.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+cash,ARAUCO,2026Q2,2026Q2,1123.0,1123.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+cash,ARAUCO,2026Q3,2026Q3,1146.2,1146.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.07,15.75
+cash,Suzano,2025Q3,2025Q3,2978.0141,15838.866,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+cash,Suzano,2026Q2,2026Q2,3215.5413,16645.571,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+cash,Suzano,2026Q3,2026Q3,2587.6234,13406.218,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,-19.46,-15.36
+cash,Klabin,2025Q3,2025Q3,1684.5544,8959.471,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+cash,Klabin,2026Q2,2026Q2,1800.7088,9321.549,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+cash,Klabin,2026Q3,2026Q3,1684.5874,8727.679,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,-6.37,-2.59
+cash,UPM,2025Q3,2025Q3,677.4559,577.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+cash,UPM,2025Q4,2025Q4,840.1248,715.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,23.92,
+cash,UPM,2026Q3,2026Q3,752.8368,663.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,14.9
+cash,SCA,2025Q4,2025Q4,64.1212,590.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+cash,SCA,2026Q3,2026Q3,14.4305,144.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+cash,Stora Enso,2025Q3,2025Q3,2615.8954,2228.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+cash,Stora Enso,2025Q4,2025Q4,1424.0997,1212.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-45.6,
+cash,Stora Enso,2026Q3,2026Q3,943.6008,831.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-62.7
+cash,International Paper,2025Q4,2025Q4,1145.0,1145.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+cash,International Paper,2026Q3,2026Q3,815.0,815.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+cash,Billerud,2025Q3,2025Q3,176.4893,1662.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+cash,Billerud,2025Q4,2025Q4,139.219,1281.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,-22.92,
+cash,Billerud,2026Q3,2026Q3,139.4949,1392.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,-16.25
+cash,Metsä Board,2025Q3,2025Q3,249.7311,212.7,EUR,0.851716,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,
+cash,Metsä Board,2025Q4,2025Q4,363.4274,309.3,EUR,0.851064,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,45.42,
+cash,Metsä Board,2026Q3,2026Q3,335.881,295.8,EUR,0.880669,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,18,,39.07
+cash,Metsä Group,2025Q3,2025Q3,856.3887,729.4,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,
+cash,Metsä Group,2025Q4,2025Q4,915.3248,779.0,EUR,0.851064,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,6.8,
+cash,Metsä Group,2026Q3,2026Q3,468.7346,412.8,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,-43.41
+current_assets,CMPC,2025Q3,2025Q3,4494.758,4494.758,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
+current_assets,CMPC,2025Q4,2025Q4,4365.561,4365.561,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,-2.87,
+current_assets,CMPC,2026Q3,2026Q3,4231.541,4231.541,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,-5.86
+current_assets,ARAUCO,2025Q3,2025Q3,4221.8,4221.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_assets,ARAUCO,2026Q2,2026Q2,4649.7,4649.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_assets,ARAUCO,2026Q3,2026Q3,4423.7,4423.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-4.86,4.78
+current_assets,Suzano,2025Q3,2025Q3,8004.9692,42575.229,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+current_assets,Suzano,2026Q2,2026Q2,9052.293,46860.1,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+current_assets,Suzano,2026Q3,2026Q3,9305.256,48209.601,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,2.88,13.23
+current_assets,Klabin,2025Q3,2025Q3,3118.6637,16586.925,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+current_assets,Klabin,2026Q2,2026Q2,3424.5312,17727.428,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+current_assets,Klabin,2026Q3,2026Q3,3345.3827,17332.093,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,-2.23,4.49
+current_assets,UPM,2025Q3,2025Q3,5158.9967,4394.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+current_assets,UPM,2025Q4,2025Q4,4927.949,4194.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,-4.55,
+current_assets,UPM,2026Q3,2026Q3,4648.7386,4094.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,-6.83
+current_assets,SCA,2025Q4,2025Q4,1244.494,11451.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+current_assets,SCA,2026Q3,2026Q3,1150.6324,11482.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+current_assets,Stora Enso,2025Q3,2025Q3,6016.0899,5124.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+current_assets,Stora Enso,2025Q4,2025Q4,4674.1491,3978.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-22.37,
+current_assets,Stora Enso,2026Q3,2026Q3,4275.159,3765.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-26.52
+current_assets,International Paper,2025Q4,2025Q4,10106.0,10106.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+current_assets,International Paper,2026Q3,2026Q3,8711.0,8711.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+current_assets,Billerud,2025Q3,2025Q3,1555.9095,14652.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+current_assets,Billerud,2025Q4,2025Q4,1461.7452,13450.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,-8.2,
+current_assets,Billerud,2026Q3,2026Q3,1455.3767,14523.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,-0.88
+current_assets,Smurfit Westrock,2025Q4,2025Q4,10439.0,10439.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+current_assets,Smurfit Westrock,2026Q3,2026Q3,11134.0,11134.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+current_liabilities,CMPC,2025Q3,2025Q3,2009.317,2009.317,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
+current_liabilities,CMPC,2025Q4,2025Q4,2089.423,2089.423,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,3.99,
+current_liabilities,CMPC,2026Q3,2026Q3,2643.388,2643.388,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,31.56
+current_liabilities,ARAUCO,2025Q3,2025Q3,1452.0,1452.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_liabilities,ARAUCO,2026Q2,2026Q2,2136.7,2136.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_liabilities,ARAUCO,2026Q3,2026Q3,2173.9,2173.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.74,49.72
+current_liabilities,Suzano,2025Q3,2025Q3,2504.5277,13320.581,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+current_liabilities,Suzano,2026Q2,2026Q2,2679.7338,13871.91,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+current_liabilities,Suzano,2026Q3,2026Q3,3670.0986,19014.414,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,37.07,42.74
+current_liabilities,Klabin,2025Q3,2025Q3,1472.4678,7831.467,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+current_liabilities,Klabin,2026Q2,2026Q2,1710.3249,8853.668,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+current_liabilities,Klabin,2026Q3,2026Q3,1790.4034,9275.901,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,4.77,18.44
+current_liabilities,UPM,2025Q3,2025Q3,3193.5528,2720.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+current_liabilities,UPM,2025Q4,2025Q4,2628.4745,2237.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,-17.76,
+current_liabilities,UPM,2026Q3,2026Q3,2921.6425,2573.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,-5.4
+current_liabilities,SCA,2025Q4,2025Q4,852.4855,7844.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+current_liabilities,SCA,2026Q3,2026Q3,1019.2547,10171.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+current_liabilities,Stora Enso,2025Q3,2025Q3,4894.8241,4169.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+current_liabilities,Stora Enso,2025Q4,2025Q4,3850.4742,3277.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-21.4,
+current_liabilities,Stora Enso,2026Q3,2026Q3,3920.8829,3453.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-17.17
+current_liabilities,International Paper,2025Q4,2025Q4,7899.0,7899.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+current_liabilities,International Paper,2026Q3,2026Q3,8588.0,8588.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12,,
+current_liabilities,Billerud,2025Q3,2025Q3,1130.9334,10650.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+current_liabilities,Billerud,2025Q4,2025Q4,1109.8396,10212.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,-4.11,
+current_liabilities,Billerud,2026Q3,2026Q3,987.2871,9852.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,-7.49
+current_liabilities,Smurfit Westrock,2025Q4,2025Q4,7064.0,7064.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+current_liabilities,Smurfit Westrock,2026Q3,2026Q3,7544.0,7544.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
+non_current_liabilities,CMPC,2025Q3,2025Q3,7487.5,7487.5,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
+non_current_liabilities,CMPC,2025Q4,2025Q4,8387.006,8387.006,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,12.01,
+non_current_liabilities,CMPC,2026Q3,2026Q3,7864.97,7864.97,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,5.04
+non_current_liabilities,ARAUCO,2025Q3,2025Q3,9277.4,9277.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+non_current_liabilities,ARAUCO,2026Q2,2026Q2,10363.4,10363.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+non_current_liabilities,ARAUCO,2026Q3,2026Q3,10589.4,10589.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.18,14.14
+non_current_liabilities,Suzano,2025Q3,2025Q3,19899.5811,105837.912,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+non_current_liabilities,Suzano,2026Q2,2026Q2,20732.2088,107322.352,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+non_current_liabilities,Suzano,2026Q3,2026Q3,22028.3204,114126.525,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,6.34,7.83
+non_current_liabilities,Klabin,2025Q3,2025Q3,7456.9656,39660.617,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+non_current_liabilities,Klabin,2026Q2,2026Q2,7505.1317,38851.065,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,,
+non_current_liabilities,Klabin,2026Q3,2026Q3,7464.6289,38673.496,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Earnings Release 3Q2026,39,-0.46,-2.49
+non_current_liabilities,UPM,2025Q3,2025Q3,5795.359,4936.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,
+non_current_liabilities,UPM,2025Q4,2025Q4,5829.1738,4961.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,0.51,
+non_current_liabilities,UPM,2026Q3,2026Q3,5457.2149,4806.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,23,,-2.63
+non_current_liabilities,SCA,2025Q4,2025Q4,4031.1564,37092.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+non_current_liabilities,SCA,2026Q3,2026Q3,3609.0295,36014.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+non_current_liabilities,Stora Enso,2025Q3,2025Q3,6142.8927,5232.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,
+non_current_liabilities,Stora Enso,2025Q4,2025Q4,6031.2738,5133.0,EUR,0.851064,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,-1.89,
+non_current_liabilities,Stora Enso,2026Q3,2026Q3,4279.701,3769.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,11,,-27.96
+non_current_liabilities,Billerud,2025Q3,2025Q3,1037.804,9773.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,
+non_current_liabilities,Billerud,2025Q4,2025Q4,1025.2866,9434.0,SEK,9.20133,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,-3.47,
+non_current_liabilities,Billerud,2026Q3,2026Q3,1092.9104,10906.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,12,,11.59

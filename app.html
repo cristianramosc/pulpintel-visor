@@ -309,7 +309,20 @@
 .co-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
 .co-ticker { font-size: 12px; color: var(--muted); }
 .co-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-.co-card { padding: 24px; }
+.co-card { padding: 24px; cursor: pointer; }
+.co-more { margin-top: 12px; font-size: 12px; color: var(--link); }
+.co-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; background: rgba(0,0,0,.45); padding: 6vh 16px 16px; }
+.co-modal-card { width: 100%; max-width: 64rem; padding: 28px; }
+.co-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.co-modal-head h2 { font-size: 20px; font-weight: 600; }
+.co-st { margin-top: 20px; }
+.co-st h3 { font-size: 15px; font-weight: 600; }
+.co-st p { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
+.co-st table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.co-st th { text-align: right; font-weight: 500; color: var(--muted); font-size: 12px; padding: 6px 0 6px 12px; }
+.co-st th:first-child, .co-st td:first-child { text-align: left; padding-left: 0; }
+.co-st td { text-align: right; padding: 7px 0 7px 12px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.co-st td:first-child { white-space: normal; }
 .co-head { display: flex; align-items: center; gap: 12px; }
 .co-logo { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: 14px; font-weight: 700; flex-shrink: 0; }
 .co-logo.has-img { width: 96px; height: 44px; padding: 0 8px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
@@ -848,6 +861,7 @@
     <section class="pi-page" data-section="companies" id="companies" hidden>
       <div class="pi-ph"><h1 class="pi-h1">Companies</h1><p class="pi-sub">Empresas incluidas, con enlace a su sitio de Investor Relations, donde publican sus reportes.</p></div>
       <div class="co-grid" data-draw="co-grid" data-source="empresas"></div>
+      <div data-draw="co-modal" data-source="estados empresas"></div>
     </section>
 
     <!-- NEWS & INTELLIGENCE -->
@@ -1928,8 +1942,50 @@ dash.draw('co-grid', function (el) {
     if (PI.isUrl(c.website)) { const a = PI.h('a', 'pi-btn pi-btn-ghost pi-btn-sm', 'Sitio web '); a.href = c.website; a.target = '_blank'; a.rel = 'noreferrer'; a.append(PI.icon('external-link')); links.append(a); }
     if (c.ticker) links.append(PI.h('span', 'co-ticker', c.ticker));
     if (links.childNodes.length) card.append(links);
+    const more = PI.h('div', 'co-more', 'Ver estado de resultados y balance →'); card.append(more);
+    card.tabIndex = 0; card.setAttribute('role', 'button'); card.setAttribute('aria-label', 'Ver estados financieros de ' + c.company);
+    const open = (ev) => { if (ev.target.closest('a')) return; PI.co = { open: c.company }; dash.draw('co-modal'); };
+    card.addEventListener('click', open); card.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') open(ev); });
     el.append(card);
   });
+});
+
+/* ---------- Ficha de la empresa: estado de resultados y balance ---------- */
+dash.draw('co-modal', function (el) {
+  el.replaceChildren();
+  const name = PI.co && PI.co.open; if (!name) return;
+  const d = dash.data('estados'); const rows = d.status === 'ok' ? d.data.filter((r) => r.company === name) : [];
+  const close = () => { PI.co = null; dash.draw('co-modal'); };
+  const wrap = PI.h('div', 'co-modal'); wrap.onclick = (ev) => { if (ev.target === wrap) close(); };
+  const card = PI.h('div', 'pi-card co-modal-card'); card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true');
+  const head = PI.h('div', 'co-modal-head'); head.append(PI.h('h2', null, name));
+  const x = PI.h('button', 'pi-btn pi-btn-ghost pi-btn-sm', 'Cerrar'); x.type = 'button'; x.onclick = close; head.append(x);
+  card.append(head);
+  const unit = rows.length ? rows[0].unit : '';
+  card.append(PI.h('p', 'pi-sub', 'Cifras publicadas por la empresa en sus reportes trimestrales, en ' + (unit || 'millones de la moneda de reporte') + '. Pasa el cursor sobre una cifra para ver su documento y página.'));
+  [['Estado de resultados', 'Trimestres calendario, con el signo con que los publica la empresa (los costos suelen ir en negativo).'],
+   ['Balance', 'Saldos al cierre de cada trimestre.']].forEach(function (sec) {
+    const rs = rows.filter((r) => r.section === sec[0]);
+    const box = PI.h('div', 'co-st'); box.append(PI.h('h3', null, sec[0]), PI.h('p', null, sec[1]));
+    if (!rs.length) { box.append(PI.h('p', null, 'Sin líneas publicadas en los reportes cargados.')); card.append(box); return; }
+    const periods = [...new Set(rs.map((r) => r.period))].sort();
+    const lines = [...new Map(rs.map((r) => [r.code, r])).values()].sort((a, b) => +a.order - +b.order);
+    const tb = PI.h('table'); const tr0 = PI.h('tr'); tr0.append(PI.h('th', null, 'Línea')); periods.forEach((p) => tr0.append(PI.h('th', null, p)));
+    const th = PI.h('thead'); th.append(tr0); tb.append(th); const body = PI.h('tbody');
+    lines.forEach(function (l) {
+      const tr = PI.h('tr'); tr.append(PI.h('td', null, l.line));
+      periods.forEach(function (p) {
+        const c = rs.find((r) => r.code === l.code && r.period === p);
+        const td = PI.h('td', null, c ? PI.fmt(+c.value, '') : '—');
+        if (c) { td.title = ['publicado: ' + c.reported, PI.CLASS[c.data_class], c.document && (c.document + (c.page ? ' p.' + c.page : ''))].filter(Boolean).join(' · '); PI.mark(td, 'estados', 'value', { company: name, code: l.code, period: p }); }
+        tr.append(td);
+      });
+      body.append(tr);
+    });
+    tb.append(body); const sc = PI.h('div', 'bm-scroll'); sc.append(tb); box.append(sc); card.append(box);
+  });
+  wrap.append(card); el.append(wrap);
+  const esc = (ev) => { if (ev.key === 'Escape') { document.removeEventListener('keydown', esc); close(); } }; document.addEventListener('keydown', esc);
 });
 </script>
 <script src="secciones.js"></script>

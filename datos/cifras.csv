@@ -119,6 +119,126 @@ id,company,segment,metric,calendar
 1222,Smurfit Westrock,,adjusted_ebitda,2026Q3
 1224,Smurfit Westrock,,adjusted_ebitda_margin,2026Q3
 1226,Smurfit Westrock,,capex,2026Q3
+1230,CMPC,,current_assets,2026Q3
+1233,CMPC,,cash,2026Q3
+1237,CMPC,,current_liabilities,2026Q3
+1240,CMPC,,non_current_liabilities,2026Q3
+1241,CMPC,,cost_of_sales,2026Q3
+1242,CMPC,,gross_profit,2026Q3
+1243,CMPC,,operating_income,2026Q3
+1244,CMPC,,profit_before_tax,2026Q3
+1245,CMPC,,income_tax,2026Q3
+1246,CMPC,,net_income,2026Q3
+1253,ARAUCO,,cost_of_sales,2026Q3
+1256,ARAUCO,,gross_profit,2026Q3
+1259,ARAUCO,,profit_before_tax,2026Q3
+1262,ARAUCO,,income_tax,2026Q3
+1265,ARAUCO,,net_income,2026Q3
+1268,ARAUCO,,cash,2026Q3
+1271,ARAUCO,,current_assets,2026Q3
+1274,ARAUCO,,current_liabilities,2026Q3
+1277,ARAUCO,,non_current_liabilities,2026Q3
+1280,Suzano,,cost_of_sales,2026Q3
+1283,Suzano,,gross_profit,2026Q3
+1286,Suzano,,operating_income,2026Q3
+1289,Suzano,,net_financial_result,2026Q3
+1292,Suzano,,profit_before_tax,2026Q3
+1295,Suzano,,income_tax,2026Q3
+1298,Suzano,,net_income,2026Q3
+1301,Suzano,,cash,2026Q3
+1304,Suzano,,current_assets,2026Q3
+1307,Suzano,,current_liabilities,2026Q3
+1310,Suzano,,non_current_liabilities,2026Q3
+1313,Klabin,,cost_of_sales,2026Q3
+1316,Klabin,,gross_profit,2026Q3
+1319,Klabin,,operating_income,2026Q3
+1322,Klabin,,net_financial_result,2026Q3
+1325,Klabin,,profit_before_tax,2026Q3
+1328,Klabin,,income_tax,2026Q3
+1331,Klabin,,net_income,2026Q3
+1334,Klabin,,current_assets,2026Q3
+1337,Klabin,,cash,2026Q3
+1340,Klabin,,current_liabilities,2026Q3
+1343,Klabin,,non_current_liabilities,2026Q3
+1346,UPM,,operating_income,2026Q3
+1348,UPM,,profit_before_tax,2026Q3
+1350,UPM,,income_tax,2026Q3
+1352,UPM,,net_income,2026Q3
+1354,UPM,,cash,2026Q3
+1357,UPM,,current_assets,2026Q3
+1360,UPM,,non_current_liabilities,2026Q3
+1363,UPM,,current_liabilities,2026Q3
+1366,UPM,,total_liabilities,2026Q3
+1369,UPM,,total_equity,2026Q3
+1372,Stora Enso,,operating_income,2026Q3
+1375,Stora Enso,,net_financial_result,2026Q3
+1378,Stora Enso,,profit_before_tax,2026Q3
+1381,Stora Enso,,income_tax,2026Q3
+1384,Stora Enso,,net_income,2026Q3
+1387,Stora Enso,,cash,2026Q3
+1390,Stora Enso,,current_assets,2026Q3
+1393,Stora Enso,,total_assets,2026Q3
+1396,Stora Enso,,total_equity,2026Q3
+1399,Stora Enso,,non_current_liabilities,2026Q3
+1402,Stora Enso,,current_liabilities,2026Q3
+1405,Stora Enso,,total_liabilities,2026Q3
+1408,SCA,,operating_income,2026Q3
+1414,SCA,,cash,2026Q3
+1416,SCA,,current_assets,2026Q3
+1418,SCA,,non_current_liabilities,2026Q3
+1420,SCA,,current_liabilities,2026Q3
+1422,SCA,,total_liabilities,2026Q3
+1424,SCA,,total_equity,2026Q3
+1426,Billerud,,operating_income,2026Q3
+1428,Billerud,,net_financial_result,2026Q3
+1430,Billerud,,profit_before_tax,2026Q3
+1432,Billerud,,income_tax,2026Q3
+1434,Billerud,,net_income,2026Q3
+1436,Billerud,,cash,2026Q3
+1439,Billerud,,current_assets,2026Q3
+1442,Billerud,,total_assets,2026Q3
+1445,Billerud,,total_equity,2026Q3
+1448,Billerud,,non_current_liabilities,2026Q3
+1451,Billerud,,current_liabilities,2026Q3
+1454,Metsä Board,,operating_income,2026Q3
+1456,Metsä Board,,net_financial_result,2026Q3
+1458,Metsä Board,,profit_before_tax,2026Q3
+1460,Metsä Board,,income_tax,2026Q3
+1462,Metsä Board,,net_income,2026Q3
+1464,Metsä Board,,cash,2026Q3
+1467,Metsä Board,,total_assets,2026Q3
+1470,Metsä Board,,total_equity,2026Q3
+1473,Metsä Board,,total_liabilities,2026Q3
+1476,Metsä Group,,operating_income,2026Q3
+1483,Metsä Group,,net_financial_result,2026Q3
+1490,Metsä Group,,profit_before_tax,2026Q3
+1497,Metsä Group,,income_tax,2026Q3
+1504,Metsä Group,,net_income,2026Q3
+1511,Metsä Group,,cash,2026Q3
+1514,Metsä Group,,total_assets,2026Q3
+1517,Metsä Group,,total_liabilities,2026Q3
+1520,Navigator,,operating_income,2026Q3
+1523,Navigator,,net_financial_result,2026Q3
+1526,Navigator,,net_income,2026Q3
+1529,International Paper,,cost_of_sales,2026Q3
+1532,International Paper,,profit_before_tax,2026Q3
+1535,International Paper,,income_tax,2026Q3
+1538,International Paper,,net_income,2026Q3
+1541,International Paper,,cash,2026Q3
+1543,International Paper,,current_assets,2026Q3
+1545,International Paper,,total_assets,2026Q3
+1547,International Paper,,current_liabilities,2026Q3
+1549,International Paper,,total_equity,2026Q3
+1551,Smurfit Westrock,,cost_of_sales,2026Q3
+1553,Smurfit Westrock,,gross_profit,2026Q3
+1555,Smurfit Westrock,,operating_income,2026Q3
+1557,Smurfit Westrock,,income_tax,2026Q3
+1559,Smurfit Westrock,,net_income,2026Q3
+1561,Smurfit Westrock,,current_assets,2026Q3
+1563,Smurfit Westrock,,total_assets,2026Q3
+1565,Smurfit Westrock,,current_liabilities,2026Q3
+1567,Smurfit Westrock,,total_liabilities,2026Q3
+1569,Smurfit Westrock,,total_equity,2026Q3
 61,CMPC,,revenue,2026Q2
 63,CMPC,,adjusted_ebitda,2026Q2
 65,CMPC,,net_financial_debt,2026Q2
@@ -213,6 +333,55 @@ id,company,segment,metric,calendar
 1210,Navigator,,net_financial_debt,2026Q2
 1214,International Paper,,revenue,2026Q2
 1217,International Paper,,adjusted_ebitda,2026Q2
+1254,ARAUCO,,cost_of_sales,2026Q2
+1257,ARAUCO,,gross_profit,2026Q2
+1260,ARAUCO,,profit_before_tax,2026Q2
+1263,ARAUCO,,income_tax,2026Q2
+1266,ARAUCO,,net_income,2026Q2
+1269,ARAUCO,,cash,2026Q2
+1272,ARAUCO,,current_assets,2026Q2
+1275,ARAUCO,,current_liabilities,2026Q2
+1278,ARAUCO,,non_current_liabilities,2026Q2
+1281,Suzano,,cost_of_sales,2026Q2
+1284,Suzano,,gross_profit,2026Q2
+1287,Suzano,,operating_income,2026Q2
+1290,Suzano,,net_financial_result,2026Q2
+1293,Suzano,,profit_before_tax,2026Q2
+1296,Suzano,,income_tax,2026Q2
+1299,Suzano,,net_income,2026Q2
+1302,Suzano,,cash,2026Q2
+1305,Suzano,,current_assets,2026Q2
+1308,Suzano,,current_liabilities,2026Q2
+1311,Suzano,,non_current_liabilities,2026Q2
+1314,Klabin,,cost_of_sales,2026Q2
+1317,Klabin,,gross_profit,2026Q2
+1320,Klabin,,operating_income,2026Q2
+1323,Klabin,,net_financial_result,2026Q2
+1326,Klabin,,profit_before_tax,2026Q2
+1329,Klabin,,income_tax,2026Q2
+1332,Klabin,,net_income,2026Q2
+1335,Klabin,,current_assets,2026Q2
+1338,Klabin,,cash,2026Q2
+1341,Klabin,,current_liabilities,2026Q2
+1344,Klabin,,non_current_liabilities,2026Q2
+1374,Stora Enso,,operating_income,2026Q2
+1377,Stora Enso,,net_financial_result,2026Q2
+1380,Stora Enso,,profit_before_tax,2026Q2
+1383,Stora Enso,,income_tax,2026Q2
+1386,Stora Enso,,net_income,2026Q2
+1409,SCA,,operating_income,2026Q2
+1477,Metsä Group,,operating_income,2026Q2
+1484,Metsä Group,,net_financial_result,2026Q2
+1491,Metsä Group,,profit_before_tax,2026Q2
+1498,Metsä Group,,income_tax,2026Q2
+1505,Metsä Group,,net_income,2026Q2
+1521,Navigator,,operating_income,2026Q2
+1524,Navigator,,net_financial_result,2026Q2
+1527,Navigator,,net_income,2026Q2
+1531,International Paper,,cost_of_sales,2026Q2
+1534,International Paper,,profit_before_tax,2026Q2
+1537,International Paper,,income_tax,2026Q2
+1540,International Paper,,net_income,2026Q2
 211,Suzano,,revenue,2026Q1
 213,Suzano,,adjusted_ebitda,2026Q1
 215,Suzano,,net_financial_debt,2026Q1
@@ -260,6 +429,12 @@ id,company,segment,metric,calendar
 1133,SCA,,revenue,2026Q1
 1139,SCA,,ebitda,2026Q1
 1145,SCA,,ebitda_margin,2026Q1
+1410,SCA,,operating_income,2026Q1
+1478,Metsä Group,,operating_income,2026Q1
+1485,Metsä Group,,net_financial_result,2026Q1
+1492,Metsä Group,,profit_before_tax,2026Q1
+1499,Metsä Group,,income_tax,2026Q1
+1506,Metsä Group,,net_income,2026Q1
 201,Suzano,,revenue,2025Q4
 203,Suzano,,adjusted_ebitda,2025Q4
 205,Suzano,,net_financial_debt,2025Q4
@@ -312,6 +487,58 @@ id,company,segment,metric,calendar
 1146,SCA,,ebitda_margin,2025Q4
 1150,SCA,,net_financial_debt,2025Q4
 1152,SCA,,total_assets,2025Q4
+1229,CMPC,,current_assets,2025Q4
+1232,CMPC,,cash,2025Q4
+1236,CMPC,,current_liabilities,2025Q4
+1239,CMPC,,non_current_liabilities,2025Q4
+1356,UPM,,cash,2025Q4
+1359,UPM,,current_assets,2025Q4
+1362,UPM,,non_current_liabilities,2025Q4
+1365,UPM,,current_liabilities,2025Q4
+1368,UPM,,total_liabilities,2025Q4
+1371,UPM,,total_equity,2025Q4
+1388,Stora Enso,,cash,2025Q4
+1391,Stora Enso,,current_assets,2025Q4
+1394,Stora Enso,,total_assets,2025Q4
+1397,Stora Enso,,total_equity,2025Q4
+1400,Stora Enso,,non_current_liabilities,2025Q4
+1403,Stora Enso,,current_liabilities,2025Q4
+1406,Stora Enso,,total_liabilities,2025Q4
+1411,SCA,,operating_income,2025Q4
+1415,SCA,,cash,2025Q4
+1417,SCA,,current_assets,2025Q4
+1419,SCA,,non_current_liabilities,2025Q4
+1421,SCA,,current_liabilities,2025Q4
+1423,SCA,,total_liabilities,2025Q4
+1425,SCA,,total_equity,2025Q4
+1438,Billerud,,cash,2025Q4
+1441,Billerud,,current_assets,2025Q4
+1444,Billerud,,total_assets,2025Q4
+1447,Billerud,,total_equity,2025Q4
+1450,Billerud,,non_current_liabilities,2025Q4
+1453,Billerud,,current_liabilities,2025Q4
+1466,Metsä Board,,cash,2025Q4
+1469,Metsä Board,,total_assets,2025Q4
+1472,Metsä Board,,total_equity,2025Q4
+1475,Metsä Board,,total_liabilities,2025Q4
+1479,Metsä Group,,operating_income,2025Q4
+1486,Metsä Group,,net_financial_result,2025Q4
+1493,Metsä Group,,profit_before_tax,2025Q4
+1500,Metsä Group,,income_tax,2025Q4
+1507,Metsä Group,,net_income,2025Q4
+1513,Metsä Group,,cash,2025Q4
+1516,Metsä Group,,total_assets,2025Q4
+1519,Metsä Group,,total_liabilities,2025Q4
+1542,International Paper,,cash,2025Q4
+1544,International Paper,,current_assets,2025Q4
+1546,International Paper,,total_assets,2025Q4
+1548,International Paper,,current_liabilities,2025Q4
+1550,International Paper,,total_equity,2025Q4
+1562,Smurfit Westrock,,current_assets,2025Q4
+1564,Smurfit Westrock,,total_assets,2025Q4
+1566,Smurfit Westrock,,current_liabilities,2025Q4
+1568,Smurfit Westrock,,total_liabilities,2025Q4
+1570,Smurfit Westrock,,total_equity,2025Q4
 31,CMPC,,revenue,2025Q3
 33,CMPC,,adjusted_ebitda,2025Q3
 39,CMPC,,pulp_production,2025Q3
@@ -422,6 +649,111 @@ id,company,segment,metric,calendar
 1223,Smurfit Westrock,,adjusted_ebitda,2025Q3
 1225,Smurfit Westrock,,adjusted_ebitda_margin,2025Q3
 1227,Smurfit Westrock,,capex,2025Q3
+1228,CMPC,,current_assets,2025Q3
+1231,CMPC,,cash,2025Q3
+1234,CMPC,,total_assets,2025Q3
+1235,CMPC,,current_liabilities,2025Q3
+1238,CMPC,,non_current_liabilities,2025Q3
+1247,CMPC,,cost_of_sales,2025Q3
+1248,CMPC,,gross_profit,2025Q3
+1249,CMPC,,operating_income,2025Q3
+1250,CMPC,,profit_before_tax,2025Q3
+1251,CMPC,,income_tax,2025Q3
+1252,CMPC,,net_income,2025Q3
+1255,ARAUCO,,cost_of_sales,2025Q3
+1258,ARAUCO,,gross_profit,2025Q3
+1261,ARAUCO,,profit_before_tax,2025Q3
+1264,ARAUCO,,income_tax,2025Q3
+1267,ARAUCO,,net_income,2025Q3
+1270,ARAUCO,,cash,2025Q3
+1273,ARAUCO,,current_assets,2025Q3
+1276,ARAUCO,,current_liabilities,2025Q3
+1279,ARAUCO,,non_current_liabilities,2025Q3
+1282,Suzano,,cost_of_sales,2025Q3
+1285,Suzano,,gross_profit,2025Q3
+1288,Suzano,,operating_income,2025Q3
+1291,Suzano,,net_financial_result,2025Q3
+1294,Suzano,,profit_before_tax,2025Q3
+1297,Suzano,,income_tax,2025Q3
+1300,Suzano,,net_income,2025Q3
+1303,Suzano,,cash,2025Q3
+1306,Suzano,,current_assets,2025Q3
+1309,Suzano,,current_liabilities,2025Q3
+1312,Suzano,,non_current_liabilities,2025Q3
+1315,Klabin,,cost_of_sales,2025Q3
+1318,Klabin,,gross_profit,2025Q3
+1321,Klabin,,operating_income,2025Q3
+1324,Klabin,,net_financial_result,2025Q3
+1327,Klabin,,profit_before_tax,2025Q3
+1330,Klabin,,income_tax,2025Q3
+1333,Klabin,,net_income,2025Q3
+1336,Klabin,,current_assets,2025Q3
+1339,Klabin,,cash,2025Q3
+1342,Klabin,,current_liabilities,2025Q3
+1345,Klabin,,non_current_liabilities,2025Q3
+1347,UPM,,operating_income,2025Q3
+1349,UPM,,profit_before_tax,2025Q3
+1351,UPM,,income_tax,2025Q3
+1353,UPM,,net_income,2025Q3
+1355,UPM,,cash,2025Q3
+1358,UPM,,current_assets,2025Q3
+1361,UPM,,non_current_liabilities,2025Q3
+1364,UPM,,current_liabilities,2025Q3
+1367,UPM,,total_liabilities,2025Q3
+1370,UPM,,total_equity,2025Q3
+1373,Stora Enso,,operating_income,2025Q3
+1376,Stora Enso,,net_financial_result,2025Q3
+1379,Stora Enso,,profit_before_tax,2025Q3
+1382,Stora Enso,,income_tax,2025Q3
+1385,Stora Enso,,net_income,2025Q3
+1389,Stora Enso,,cash,2025Q3
+1392,Stora Enso,,current_assets,2025Q3
+1395,Stora Enso,,total_assets,2025Q3
+1398,Stora Enso,,total_equity,2025Q3
+1401,Stora Enso,,non_current_liabilities,2025Q3
+1404,Stora Enso,,current_liabilities,2025Q3
+1407,Stora Enso,,total_liabilities,2025Q3
+1412,SCA,,operating_income,2025Q3
+1427,Billerud,,operating_income,2025Q3
+1429,Billerud,,net_financial_result,2025Q3
+1431,Billerud,,profit_before_tax,2025Q3
+1433,Billerud,,income_tax,2025Q3
+1435,Billerud,,net_income,2025Q3
+1437,Billerud,,cash,2025Q3
+1440,Billerud,,current_assets,2025Q3
+1443,Billerud,,total_assets,2025Q3
+1446,Billerud,,total_equity,2025Q3
+1449,Billerud,,non_current_liabilities,2025Q3
+1452,Billerud,,current_liabilities,2025Q3
+1455,Metsä Board,,operating_income,2025Q3
+1457,Metsä Board,,net_financial_result,2025Q3
+1459,Metsä Board,,profit_before_tax,2025Q3
+1461,Metsä Board,,income_tax,2025Q3
+1463,Metsä Board,,net_income,2025Q3
+1465,Metsä Board,,cash,2025Q3
+1468,Metsä Board,,total_assets,2025Q3
+1471,Metsä Board,,total_equity,2025Q3
+1474,Metsä Board,,total_liabilities,2025Q3
+1480,Metsä Group,,operating_income,2025Q3
+1487,Metsä Group,,net_financial_result,2025Q3
+1494,Metsä Group,,profit_before_tax,2025Q3
+1501,Metsä Group,,income_tax,2025Q3
+1508,Metsä Group,,net_income,2025Q3
+1512,Metsä Group,,cash,2025Q3
+1515,Metsä Group,,total_assets,2025Q3
+1518,Metsä Group,,total_liabilities,2025Q3
+1522,Navigator,,operating_income,2025Q3
+1525,Navigator,,net_financial_result,2025Q3
+1528,Navigator,,net_income,2025Q3
+1530,International Paper,,cost_of_sales,2025Q3
+1533,International Paper,,profit_before_tax,2025Q3
+1536,International Paper,,income_tax,2025Q3
+1539,International Paper,,net_income,2025Q3
+1552,Smurfit Westrock,,cost_of_sales,2025Q3
+1554,Smurfit Westrock,,gross_profit,2025Q3
+1556,Smurfit Westrock,,operating_income,2025Q3
+1558,Smurfit Westrock,,income_tax,2025Q3
+1560,Smurfit Westrock,,net_income,2025Q3
 351,Suzano,,revenue,2025Q2
 371,Suzano,,adjusted_ebitda_margin,2025Q2
 397,Suzano,Pulp,revenue,2025Q2
@@ -469,6 +801,12 @@ id,company,segment,metric,calendar
 1136,SCA,,revenue,2025Q2
 1142,SCA,,ebitda,2025Q2
 1148,SCA,,ebitda_margin,2025Q2
+1413,SCA,,operating_income,2025Q2
+1481,Metsä Group,,operating_income,2025Q2
+1488,Metsä Group,,net_financial_result,2025Q2
+1495,Metsä Group,,profit_before_tax,2025Q2
+1502,Metsä Group,,income_tax,2025Q2
+1509,Metsä Group,,net_income,2025Q2
 350,Suzano,,revenue,2025Q1
 370,Suzano,,adjusted_ebitda_margin,2025Q1
 396,Suzano,Pulp,revenue,2025Q1
@@ -513,6 +851,11 @@ id,company,segment,metric,calendar
 1104,UPM,,net_financial_debt,2025Q1
 1111,UPM,,pulp_sales,2025Q1
 1130,Stora Enso,,revenue,2025Q1
+1482,Metsä Group,,operating_income,2025Q1
+1489,Metsä Group,,net_financial_result,2025Q1
+1496,Metsä Group,,profit_before_tax,2025Q1
+1503,Metsä Group,,income_tax,2025Q1
+1510,Metsä Group,,net_income,2025Q1
 349,Suzano,,revenue,2024Q4
 369,Suzano,,adjusted_ebitda_margin,2024Q4
 395,Suzano,Pulp,revenue,2024Q4

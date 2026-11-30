@@ -12,13 +12,24 @@ id,code,name,kind,nature,category,unit,formula,description,higher_is_better
 10,total_liabilities,Total Liabilities,financial,stock,balance,{ccy} m,,,False
 23,net_debt_to_ebitda,Net Debt / EBITDA (LTM),financial,ratio,balance,x,ltm_ratio:net_financial_debt:adjusted_ebitda|comparable_ebitda|ebitda,"Apalancamiento. Deuda financiera neta al cierre / suma del EBITDA de los últimos 4 trimestres, ambos en moneda de reporte. Usa Adjusted EBITDA, o Comparable o EBITDA reportado si la empresa no informa el primero. Si no está reportado, se calcula y solo cuando hay 4 trimestres seguidos. Puede diferir del apalancamiento que publica cada empresa (p. ej. calculado en dólares).",False
 11,total_equity,Total Equity,financial,stock,balance,{ccy} m,,,True
+24,cost_of_sales,Cost of Sales,financial,flow,income,{ccy} m,,"Costo de ventas del período, tal como lo presenta el estado de resultados (normalmente con signo negativo).",False
 12,pulp_production,Pulp production,operational,flow,pulp,kt,,,True
+25,gross_profit,Gross Profit,financial,flow,income,{ccy} m,,"Margen bruto: ventas menos costo de ventas, según el estado de resultados.",True
 13,pulp_sales,Pulp sales volume,operational,flow,pulp,kt,,,True
+26,operating_income,Operating Income (EBIT),financial,flow,income,{ccy} m,,"Resultado operacional según el estado de resultados (EBIT / operating profit / operating result), sin ajustes.",True
 14,pulp_capacity,Pulp installed capacity,operational,stock,pulp,kt/año,,Capacidad nominal anual al cierre del período.,True
+27,net_financial_result,Net Financial Result,financial,flow,income,{ccy} m,,"Ingresos menos costos financieros del período, incluidas diferencias de cambio si la empresa las presenta ahí.",True
 15,paper_production,Paper production,operational,flow,paper,kt,,,True
+28,profit_before_tax,Profit Before Tax,financial,flow,income,{ccy} m,,Resultado antes de impuestos según el estado de resultados.,True
 16,packaging_production,Packaging production,operational,flow,packaging,kt,,,True
+29,income_tax,Income Tax,financial,flow,income,{ccy} m,,Impuesto a las ganancias del período (normalmente con signo negativo cuando es un gasto).,False
 17,pulp_cash_cost,Pulp cash cost (hardwood / BHKP),operational,flow,pulp,{ccy}/t,,Costo caja de producción de celulosa de fibra corta. Las empresas difieren en qué incluyen (p. ej. con o sin paradas).,False
+30,net_income,Net Income,financial,flow,income,{ccy} m,,"Resultado del período (total, incluida la participación no controladora) según el estado de resultados.",True
 18,pulp_avg_price,Average pulp net price,operational,flow,pulp,{ccy}/t,,,True
 21,pulp_cash_cost_bskp,Pulp cash cost (softwood / BSKP),operational,flow,pulp,{ccy}/t,,Costo caja de producción de celulosa de fibra larga.,False
+31,cash,Cash and Cash Equivalents,financial,stock,balance,{ccy} m,,Efectivo y equivalentes al efectivo al cierre del período.,True
 19,capacity_utilization,Pulp capacity utilization,operational,ratio,operations,%,annualized_ratio:pulp_production:pulp_capacity,"Producción de celulosa del período / capacidad anual prorrateada a los días del período. Si no está reportada, se calcula.",True
+32,current_assets,Current Assets,financial,stock,balance,{ccy} m,,Activos corrientes al cierre del período.,True
 20,maintenance_downtime,Maintenance downtime,operational,flow,operations,días,,Días de parada programada de mantenimiento en el período.,False
+33,current_liabilities,Current Liabilities,financial,stock,balance,{ccy} m,,Pasivos corrientes al cierre del período.,False
+34,non_current_liabilities,Non-current Liabilities,financial,stock,balance,{ccy} m,,Pasivos no corrientes al cierre del período.,False
