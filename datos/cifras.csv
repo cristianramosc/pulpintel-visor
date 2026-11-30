@@ -1,0 +1,1059 @@
+id,company,segment,metric,calendar
+71,CMPC,,revenue,2026Q3
+73,CMPC,,adjusted_ebitda,2026Q3
+74,CMPC,,capex,2026Q3
+75,CMPC,,net_financial_debt,2026Q3
+76,CMPC,,total_assets,2026Q3
+77,CMPC,,total_liabilities,2026Q3
+78,CMPC,,total_equity,2026Q3
+79,CMPC,,pulp_production,2026Q3
+80,CMPC,,pulp_sales,2026Q3
+151,ARAUCO,,revenue,2026Q3
+153,ARAUCO,,adjusted_ebitda,2026Q3
+154,ARAUCO,,capex,2026Q3
+155,ARAUCO,,net_financial_debt,2026Q3
+156,ARAUCO,,total_assets,2026Q3
+157,ARAUCO,,total_liabilities,2026Q3
+158,ARAUCO,,total_equity,2026Q3
+231,Suzano,,revenue,2026Q3
+233,Suzano,,adjusted_ebitda,2026Q3
+234,Suzano,,capex,2026Q3
+235,Suzano,,net_financial_debt,2026Q3
+236,Suzano,,total_assets,2026Q3
+237,Suzano,,total_liabilities,2026Q3
+238,Suzano,,total_equity,2026Q3
+240,Suzano,,pulp_sales,2026Q3
+243,CMPC,Celulosa,revenue,2026Q3
+246,CMPC,Biopackaging,revenue,2026Q3
+249,CMPC,Softys,revenue,2026Q3
+252,CMPC,Celulosa,adjusted_ebitda,2026Q3
+255,CMPC,Biopackaging,adjusted_ebitda,2026Q3
+258,CMPC,Softys,adjusted_ebitda,2026Q3
+260,CMPC,,adjusted_ebitda_margin,2026Q3
+263,CMPC,,paper_production,2026Q3
+264,CMPC,,pulp_cash_cost,2026Q3
+265,CMPC,,pulp_cash_cost_bskp,2026Q3
+266,ARAUCO,Pulp and Forestry,revenue,2026Q3
+269,ARAUCO,Wood Products,revenue,2026Q3
+272,ARAUCO,,adjusted_ebitda_margin,2026Q3
+275,ARAUCO,Pulp and Forestry,adjusted_ebitda,2026Q3
+276,ARAUCO,Wood Products,adjusted_ebitda,2026Q3
+281,Suzano,,adjusted_ebitda_margin,2026Q3
+286,Suzano,Pulp,revenue,2026Q3
+291,Suzano,Paper and Packaging,revenue,2026Q3
+296,Suzano,Consumer Goods,revenue,2026Q3
+301,Suzano,Pulp,adjusted_ebitda,2026Q3
+306,Suzano,Paper and Packaging,adjusted_ebitda,2026Q3
+311,Suzano,Consumer Goods,adjusted_ebitda,2026Q3
+316,Suzano,,pulp_cash_cost,2026Q3
+321,Suzano,,pulp_avg_price,2026Q3
+326,ARAUCO,,ebitda,2026Q3
+648,Klabin,,revenue,2026Q3
+675,Klabin,Paper,revenue,2026Q3
+702,Klabin,Packaging,revenue,2026Q3
+729,Klabin,Pulp,revenue,2026Q3
+756,Klabin,,pulp_sales,2026Q3
+783,Klabin,,pulp_production,2026Q3
+810,Klabin,,paper_production,2026Q3
+837,Klabin,,total_assets,2026Q3
+864,Klabin,,adjusted_ebitda,2026Q3
+891,Klabin,,adjusted_ebitda_margin,2026Q3
+918,Klabin,,net_financial_debt,2026Q3
+945,Klabin,,capex,2026Q3
+972,Klabin,,total_liabilities,2026Q3
+999,Klabin,,total_equity,2026Q3
+1000,UPM,,revenue,2026Q3
+1007,UPM,,comparable_ebitda,2026Q3
+1014,UPM,UPM Fibres,revenue,2026Q3
+1021,UPM,UPM Communication Papers,revenue,2026Q3
+1028,UPM,UPM Energy,revenue,2026Q3
+1035,UPM,UPM Adhesive Materials,revenue,2026Q3
+1042,UPM,UPM Specialty Materials,revenue,2026Q3
+1049,UPM,UPM Fibres,comparable_ebitda,2026Q3
+1056,UPM,UPM Communication Papers,comparable_ebitda,2026Q3
+1063,UPM,UPM Energy,comparable_ebitda,2026Q3
+1070,UPM,UPM Adhesive Materials,comparable_ebitda,2026Q3
+1077,UPM,UPM Specialty Materials,comparable_ebitda,2026Q3
+1084,UPM,,comparable_ebitda_margin,2026Q3
+1091,UPM,,capex,2026Q3
+1098,UPM,,net_financial_debt,2026Q3
+1105,UPM,,pulp_sales,2026Q3
+1112,Stora Enso,,revenue,2026Q3
+1115,Stora Enso,,adjusted_ebitda,2026Q3
+1118,Stora Enso,,adjusted_ebitda_margin,2026Q3
+1121,Stora Enso,,capex,2026Q3
+1124,Stora Enso,,net_financial_debt,2026Q3
+1131,SCA,,revenue,2026Q3
+1137,SCA,,ebitda,2026Q3
+1143,SCA,,ebitda_margin,2026Q3
+1149,SCA,,net_financial_debt,2026Q3
+1151,SCA,,total_assets,2026Q3
+1153,Billerud,,revenue,2026Q3
+1156,Billerud,,ebitda,2026Q3
+1159,Billerud,,adjusted_ebitda,2026Q3
+1162,Billerud,,adjusted_ebitda_margin,2026Q3
+1165,Billerud,,net_financial_debt,2026Q3
+1168,Billerud,,capex,2026Q3
+1171,Metsä Board,,revenue,2026Q3
+1173,Metsä Board,,ebitda,2026Q3
+1175,Metsä Board,,comparable_ebitda,2026Q3
+1177,Metsä Board,,ebitda_margin,2026Q3
+1179,Metsä Board,,comparable_ebitda_margin,2026Q3
+1181,Metsä Board,,net_financial_debt,2026Q3
+1183,Metsä Board,,capex,2026Q3
+1185,Metsä Group,,revenue,2026Q3
+1187,Metsä Group,,ebitda,2026Q3
+1189,Metsä Group,,comparable_ebitda,2026Q3
+1191,Metsä Group,,comparable_ebitda_margin,2026Q3
+1193,Metsä Group,,net_financial_debt,2026Q3
+1195,Metsä Group,,capex,2026Q3
+1197,Navigator,,revenue,2026Q3
+1200,Navigator,,ebitda,2026Q3
+1203,Navigator,,ebitda_margin,2026Q3
+1206,Navigator,,capex,2026Q3
+1209,Navigator,,net_financial_debt,2026Q3
+1212,International Paper,,revenue,2026Q3
+1215,International Paper,,adjusted_ebitda,2026Q3
+1218,International Paper,,capex,2026Q3
+1220,Smurfit Westrock,,revenue,2026Q3
+1222,Smurfit Westrock,,adjusted_ebitda,2026Q3
+1224,Smurfit Westrock,,adjusted_ebitda_margin,2026Q3
+1226,Smurfit Westrock,,capex,2026Q3
+61,CMPC,,revenue,2026Q2
+63,CMPC,,adjusted_ebitda,2026Q2
+65,CMPC,,net_financial_debt,2026Q2
+69,CMPC,,pulp_production,2026Q2
+70,CMPC,,pulp_sales,2026Q2
+141,ARAUCO,,revenue,2026Q2
+143,ARAUCO,,adjusted_ebitda,2026Q2
+144,ARAUCO,,capex,2026Q2
+145,ARAUCO,,net_financial_debt,2026Q2
+146,ARAUCO,,total_assets,2026Q2
+147,ARAUCO,,total_liabilities,2026Q2
+148,ARAUCO,,total_equity,2026Q2
+221,Suzano,,revenue,2026Q2
+223,Suzano,,adjusted_ebitda,2026Q2
+224,Suzano,,capex,2026Q2
+225,Suzano,,net_financial_debt,2026Q2
+226,Suzano,,total_assets,2026Q2
+227,Suzano,,total_liabilities,2026Q2
+228,Suzano,,total_equity,2026Q2
+230,Suzano,,pulp_sales,2026Q2
+242,CMPC,Celulosa,revenue,2026Q2
+245,CMPC,Biopackaging,revenue,2026Q2
+248,CMPC,Softys,revenue,2026Q2
+251,CMPC,Celulosa,adjusted_ebitda,2026Q2
+254,CMPC,Biopackaging,adjusted_ebitda,2026Q2
+257,CMPC,Softys,adjusted_ebitda,2026Q2
+259,CMPC,,adjusted_ebitda_margin,2026Q2
+262,CMPC,,paper_production,2026Q2
+267,ARAUCO,Pulp and Forestry,revenue,2026Q2
+270,ARAUCO,Wood Products,revenue,2026Q2
+273,ARAUCO,,adjusted_ebitda_margin,2026Q2
+280,Suzano,,adjusted_ebitda_margin,2026Q2
+285,Suzano,Pulp,revenue,2026Q2
+290,Suzano,Paper and Packaging,revenue,2026Q2
+295,Suzano,Consumer Goods,revenue,2026Q2
+300,Suzano,Pulp,adjusted_ebitda,2026Q2
+305,Suzano,Paper and Packaging,adjusted_ebitda,2026Q2
+310,Suzano,Consumer Goods,adjusted_ebitda,2026Q2
+315,Suzano,,pulp_cash_cost,2026Q2
+320,Suzano,,pulp_avg_price,2026Q2
+323,CMPC,,pulp_cash_cost,2026Q2
+325,CMPC,,pulp_cash_cost_bskp,2026Q2
+327,ARAUCO,,ebitda,2026Q2
+647,Klabin,,revenue,2026Q2
+674,Klabin,Paper,revenue,2026Q2
+701,Klabin,Packaging,revenue,2026Q2
+728,Klabin,Pulp,revenue,2026Q2
+755,Klabin,,pulp_sales,2026Q2
+782,Klabin,,pulp_production,2026Q2
+809,Klabin,,paper_production,2026Q2
+836,Klabin,,total_assets,2026Q2
+863,Klabin,,adjusted_ebitda,2026Q2
+890,Klabin,,adjusted_ebitda_margin,2026Q2
+917,Klabin,,net_financial_debt,2026Q2
+944,Klabin,,capex,2026Q2
+971,Klabin,,total_liabilities,2026Q2
+998,Klabin,,total_equity,2026Q2
+1001,UPM,,revenue,2026Q2
+1008,UPM,,comparable_ebitda,2026Q2
+1015,UPM,UPM Fibres,revenue,2026Q2
+1022,UPM,UPM Communication Papers,revenue,2026Q2
+1029,UPM,UPM Energy,revenue,2026Q2
+1036,UPM,UPM Adhesive Materials,revenue,2026Q2
+1043,UPM,UPM Specialty Materials,revenue,2026Q2
+1050,UPM,UPM Fibres,comparable_ebitda,2026Q2
+1057,UPM,UPM Communication Papers,comparable_ebitda,2026Q2
+1064,UPM,UPM Energy,comparable_ebitda,2026Q2
+1071,UPM,UPM Adhesive Materials,comparable_ebitda,2026Q2
+1078,UPM,UPM Specialty Materials,comparable_ebitda,2026Q2
+1085,UPM,,comparable_ebitda_margin,2026Q2
+1092,UPM,,capex,2026Q2
+1099,UPM,,net_financial_debt,2026Q2
+1106,UPM,,pulp_sales,2026Q2
+1114,Stora Enso,,revenue,2026Q2
+1117,Stora Enso,,adjusted_ebitda,2026Q2
+1120,Stora Enso,,adjusted_ebitda_margin,2026Q2
+1123,Stora Enso,,capex,2026Q2
+1126,Stora Enso,,net_financial_debt,2026Q2
+1132,SCA,,revenue,2026Q2
+1138,SCA,,ebitda,2026Q2
+1144,SCA,,ebitda_margin,2026Q2
+1154,Billerud,,revenue,2026Q2
+1157,Billerud,,ebitda,2026Q2
+1160,Billerud,,adjusted_ebitda,2026Q2
+1163,Billerud,,adjusted_ebitda_margin,2026Q2
+1166,Billerud,,net_financial_debt,2026Q2
+1169,Billerud,,capex,2026Q2
+1198,Navigator,,revenue,2026Q2
+1201,Navigator,,ebitda,2026Q2
+1204,Navigator,,ebitda_margin,2026Q2
+1207,Navigator,,capex,2026Q2
+1210,Navigator,,net_financial_debt,2026Q2
+1214,International Paper,,revenue,2026Q2
+1217,International Paper,,adjusted_ebitda,2026Q2
+211,Suzano,,revenue,2026Q1
+213,Suzano,,adjusted_ebitda,2026Q1
+215,Suzano,,net_financial_debt,2026Q1
+220,Suzano,,pulp_sales,2026Q1
+279,Suzano,,adjusted_ebitda_margin,2026Q1
+284,Suzano,Pulp,revenue,2026Q1
+289,Suzano,Paper and Packaging,revenue,2026Q1
+294,Suzano,Consumer Goods,revenue,2026Q1
+299,Suzano,Pulp,adjusted_ebitda,2026Q1
+304,Suzano,Paper and Packaging,adjusted_ebitda,2026Q1
+309,Suzano,Consumer Goods,adjusted_ebitda,2026Q1
+314,Suzano,,pulp_cash_cost,2026Q1
+319,Suzano,,pulp_avg_price,2026Q1
+646,Klabin,,revenue,2026Q1
+673,Klabin,Paper,revenue,2026Q1
+700,Klabin,Packaging,revenue,2026Q1
+727,Klabin,Pulp,revenue,2026Q1
+754,Klabin,,pulp_sales,2026Q1
+781,Klabin,,pulp_production,2026Q1
+808,Klabin,,paper_production,2026Q1
+835,Klabin,,total_assets,2026Q1
+862,Klabin,,adjusted_ebitda,2026Q1
+889,Klabin,,adjusted_ebitda_margin,2026Q1
+916,Klabin,,net_financial_debt,2026Q1
+943,Klabin,,capex,2026Q1
+970,Klabin,,total_liabilities,2026Q1
+997,Klabin,,total_equity,2026Q1
+1002,UPM,,revenue,2026Q1
+1009,UPM,,comparable_ebitda,2026Q1
+1016,UPM,UPM Fibres,revenue,2026Q1
+1023,UPM,UPM Communication Papers,revenue,2026Q1
+1030,UPM,UPM Energy,revenue,2026Q1
+1037,UPM,UPM Adhesive Materials,revenue,2026Q1
+1044,UPM,UPM Specialty Materials,revenue,2026Q1
+1051,UPM,UPM Fibres,comparable_ebitda,2026Q1
+1058,UPM,UPM Communication Papers,comparable_ebitda,2026Q1
+1065,UPM,UPM Energy,comparable_ebitda,2026Q1
+1072,UPM,UPM Adhesive Materials,comparable_ebitda,2026Q1
+1079,UPM,UPM Specialty Materials,comparable_ebitda,2026Q1
+1086,UPM,,comparable_ebitda_margin,2026Q1
+1093,UPM,,capex,2026Q1
+1100,UPM,,net_financial_debt,2026Q1
+1107,UPM,,pulp_sales,2026Q1
+1127,Stora Enso,,revenue,2026Q1
+1133,SCA,,revenue,2026Q1
+1139,SCA,,ebitda,2026Q1
+1145,SCA,,ebitda_margin,2026Q1
+201,Suzano,,revenue,2025Q4
+203,Suzano,,adjusted_ebitda,2025Q4
+205,Suzano,,net_financial_debt,2025Q4
+210,Suzano,,pulp_sales,2025Q4
+278,Suzano,,adjusted_ebitda_margin,2025Q4
+283,Suzano,Pulp,revenue,2025Q4
+288,Suzano,Paper and Packaging,revenue,2025Q4
+293,Suzano,Consumer Goods,revenue,2025Q4
+298,Suzano,Pulp,adjusted_ebitda,2025Q4
+303,Suzano,Paper and Packaging,adjusted_ebitda,2025Q4
+308,Suzano,Consumer Goods,adjusted_ebitda,2025Q4
+313,Suzano,,pulp_cash_cost,2025Q4
+318,Suzano,,pulp_avg_price,2025Q4
+329,CMPC,,total_assets,2025Q4
+330,CMPC,,total_liabilities,2025Q4
+331,CMPC,,total_equity,2025Q4
+645,Klabin,,revenue,2025Q4
+672,Klabin,Paper,revenue,2025Q4
+699,Klabin,Packaging,revenue,2025Q4
+726,Klabin,Pulp,revenue,2025Q4
+753,Klabin,,pulp_sales,2025Q4
+780,Klabin,,pulp_production,2025Q4
+807,Klabin,,paper_production,2025Q4
+834,Klabin,,total_assets,2025Q4
+861,Klabin,,adjusted_ebitda,2025Q4
+888,Klabin,,adjusted_ebitda_margin,2025Q4
+915,Klabin,,net_financial_debt,2025Q4
+942,Klabin,,capex,2025Q4
+969,Klabin,,total_liabilities,2025Q4
+996,Klabin,,total_equity,2025Q4
+1003,UPM,,revenue,2025Q4
+1010,UPM,,comparable_ebitda,2025Q4
+1017,UPM,UPM Fibres,revenue,2025Q4
+1024,UPM,UPM Communication Papers,revenue,2025Q4
+1031,UPM,UPM Energy,revenue,2025Q4
+1038,UPM,UPM Adhesive Materials,revenue,2025Q4
+1045,UPM,UPM Specialty Materials,revenue,2025Q4
+1052,UPM,UPM Fibres,comparable_ebitda,2025Q4
+1059,UPM,UPM Communication Papers,comparable_ebitda,2025Q4
+1066,UPM,UPM Energy,comparable_ebitda,2025Q4
+1073,UPM,UPM Adhesive Materials,comparable_ebitda,2025Q4
+1080,UPM,UPM Specialty Materials,comparable_ebitda,2025Q4
+1087,UPM,,comparable_ebitda_margin,2025Q4
+1094,UPM,,capex,2025Q4
+1101,UPM,,net_financial_debt,2025Q4
+1108,UPM,,pulp_sales,2025Q4
+1128,Stora Enso,,revenue,2025Q4
+1134,SCA,,revenue,2025Q4
+1140,SCA,,ebitda,2025Q4
+1146,SCA,,ebitda_margin,2025Q4
+1150,SCA,,net_financial_debt,2025Q4
+1152,SCA,,total_assets,2025Q4
+31,CMPC,,revenue,2025Q3
+33,CMPC,,adjusted_ebitda,2025Q3
+39,CMPC,,pulp_production,2025Q3
+40,CMPC,,pulp_sales,2025Q3
+111,ARAUCO,,revenue,2025Q3
+113,ARAUCO,,adjusted_ebitda,2025Q3
+114,ARAUCO,,capex,2025Q3
+115,ARAUCO,,net_financial_debt,2025Q3
+116,ARAUCO,,total_assets,2025Q3
+117,ARAUCO,,total_liabilities,2025Q3
+118,ARAUCO,,total_equity,2025Q3
+191,Suzano,,revenue,2025Q3
+193,Suzano,,adjusted_ebitda,2025Q3
+194,Suzano,,capex,2025Q3
+195,Suzano,,net_financial_debt,2025Q3
+196,Suzano,,total_assets,2025Q3
+197,Suzano,,total_liabilities,2025Q3
+198,Suzano,,total_equity,2025Q3
+200,Suzano,,pulp_sales,2025Q3
+241,CMPC,Celulosa,revenue,2025Q3
+244,CMPC,Biopackaging,revenue,2025Q3
+247,CMPC,Softys,revenue,2025Q3
+250,CMPC,Celulosa,adjusted_ebitda,2025Q3
+253,CMPC,Biopackaging,adjusted_ebitda,2025Q3
+256,CMPC,Softys,adjusted_ebitda,2025Q3
+261,CMPC,,paper_production,2025Q3
+268,ARAUCO,Pulp and Forestry,revenue,2025Q3
+271,ARAUCO,Wood Products,revenue,2025Q3
+274,ARAUCO,,adjusted_ebitda_margin,2025Q3
+277,Suzano,,adjusted_ebitda_margin,2025Q3
+282,Suzano,Pulp,revenue,2025Q3
+287,Suzano,Paper and Packaging,revenue,2025Q3
+292,Suzano,Consumer Goods,revenue,2025Q3
+297,Suzano,Pulp,adjusted_ebitda,2025Q3
+302,Suzano,Paper and Packaging,adjusted_ebitda,2025Q3
+307,Suzano,Consumer Goods,adjusted_ebitda,2025Q3
+312,Suzano,,pulp_cash_cost,2025Q3
+317,Suzano,,pulp_avg_price,2025Q3
+322,CMPC,,pulp_cash_cost,2025Q3
+324,CMPC,,pulp_cash_cost_bskp,2025Q3
+328,ARAUCO,,ebitda,2025Q3
+644,Klabin,,revenue,2025Q3
+671,Klabin,Paper,revenue,2025Q3
+698,Klabin,Packaging,revenue,2025Q3
+725,Klabin,Pulp,revenue,2025Q3
+752,Klabin,,pulp_sales,2025Q3
+779,Klabin,,pulp_production,2025Q3
+806,Klabin,,paper_production,2025Q3
+833,Klabin,,total_assets,2025Q3
+860,Klabin,,adjusted_ebitda,2025Q3
+887,Klabin,,adjusted_ebitda_margin,2025Q3
+914,Klabin,,net_financial_debt,2025Q3
+941,Klabin,,capex,2025Q3
+968,Klabin,,total_liabilities,2025Q3
+995,Klabin,,total_equity,2025Q3
+1004,UPM,,revenue,2025Q3
+1011,UPM,,comparable_ebitda,2025Q3
+1018,UPM,UPM Fibres,revenue,2025Q3
+1025,UPM,UPM Communication Papers,revenue,2025Q3
+1032,UPM,UPM Energy,revenue,2025Q3
+1039,UPM,UPM Adhesive Materials,revenue,2025Q3
+1046,UPM,UPM Specialty Materials,revenue,2025Q3
+1053,UPM,UPM Fibres,comparable_ebitda,2025Q3
+1060,UPM,UPM Communication Papers,comparable_ebitda,2025Q3
+1067,UPM,UPM Energy,comparable_ebitda,2025Q3
+1074,UPM,UPM Adhesive Materials,comparable_ebitda,2025Q3
+1081,UPM,UPM Specialty Materials,comparable_ebitda,2025Q3
+1088,UPM,,comparable_ebitda_margin,2025Q3
+1095,UPM,,capex,2025Q3
+1102,UPM,,net_financial_debt,2025Q3
+1109,UPM,,pulp_sales,2025Q3
+1113,Stora Enso,,revenue,2025Q3
+1116,Stora Enso,,adjusted_ebitda,2025Q3
+1119,Stora Enso,,adjusted_ebitda_margin,2025Q3
+1122,Stora Enso,,capex,2025Q3
+1125,Stora Enso,,net_financial_debt,2025Q3
+1135,SCA,,revenue,2025Q3
+1141,SCA,,ebitda,2025Q3
+1147,SCA,,ebitda_margin,2025Q3
+1155,Billerud,,revenue,2025Q3
+1158,Billerud,,ebitda,2025Q3
+1161,Billerud,,adjusted_ebitda,2025Q3
+1164,Billerud,,adjusted_ebitda_margin,2025Q3
+1167,Billerud,,net_financial_debt,2025Q3
+1170,Billerud,,capex,2025Q3
+1172,Metsä Board,,revenue,2025Q3
+1174,Metsä Board,,ebitda,2025Q3
+1176,Metsä Board,,comparable_ebitda,2025Q3
+1178,Metsä Board,,ebitda_margin,2025Q3
+1180,Metsä Board,,comparable_ebitda_margin,2025Q3
+1182,Metsä Board,,net_financial_debt,2025Q3
+1184,Metsä Board,,capex,2025Q3
+1186,Metsä Group,,revenue,2025Q3
+1188,Metsä Group,,ebitda,2025Q3
+1190,Metsä Group,,comparable_ebitda,2025Q3
+1192,Metsä Group,,comparable_ebitda_margin,2025Q3
+1194,Metsä Group,,net_financial_debt,2025Q3
+1196,Metsä Group,,capex,2025Q3
+1199,Navigator,,revenue,2025Q3
+1202,Navigator,,ebitda,2025Q3
+1205,Navigator,,ebitda_margin,2025Q3
+1208,Navigator,,capex,2025Q3
+1211,Navigator,,net_financial_debt,2025Q3
+1213,International Paper,,revenue,2025Q3
+1216,International Paper,,adjusted_ebitda,2025Q3
+1219,International Paper,,capex,2025Q3
+1221,Smurfit Westrock,,revenue,2025Q3
+1223,Smurfit Westrock,,adjusted_ebitda,2025Q3
+1225,Smurfit Westrock,,adjusted_ebitda_margin,2025Q3
+1227,Smurfit Westrock,,capex,2025Q3
+351,Suzano,,revenue,2025Q2
+371,Suzano,,adjusted_ebitda_margin,2025Q2
+397,Suzano,Pulp,revenue,2025Q2
+423,Suzano,Paper and Packaging,revenue,2025Q2
+425,Suzano,Consumer Goods,revenue,2025Q2
+451,Suzano,Pulp,adjusted_ebitda,2025Q2
+477,Suzano,Paper and Packaging,adjusted_ebitda,2025Q2
+479,Suzano,Consumer Goods,adjusted_ebitda,2025Q2
+505,Suzano,,net_financial_debt,2025Q2
+531,Suzano,,pulp_sales,2025Q2
+557,Suzano,,pulp_cash_cost,2025Q2
+583,Suzano,,pulp_avg_price,2025Q2
+615,Suzano,,adjusted_ebitda,2025Q2
+643,Klabin,,revenue,2025Q2
+670,Klabin,Paper,revenue,2025Q2
+697,Klabin,Packaging,revenue,2025Q2
+724,Klabin,Pulp,revenue,2025Q2
+751,Klabin,,pulp_sales,2025Q2
+778,Klabin,,pulp_production,2025Q2
+805,Klabin,,paper_production,2025Q2
+832,Klabin,,total_assets,2025Q2
+859,Klabin,,adjusted_ebitda,2025Q2
+886,Klabin,,adjusted_ebitda_margin,2025Q2
+913,Klabin,,net_financial_debt,2025Q2
+940,Klabin,,capex,2025Q2
+967,Klabin,,total_liabilities,2025Q2
+994,Klabin,,total_equity,2025Q2
+1005,UPM,,revenue,2025Q2
+1012,UPM,,comparable_ebitda,2025Q2
+1019,UPM,UPM Fibres,revenue,2025Q2
+1026,UPM,UPM Communication Papers,revenue,2025Q2
+1033,UPM,UPM Energy,revenue,2025Q2
+1040,UPM,UPM Adhesive Materials,revenue,2025Q2
+1047,UPM,UPM Specialty Materials,revenue,2025Q2
+1054,UPM,UPM Fibres,comparable_ebitda,2025Q2
+1061,UPM,UPM Communication Papers,comparable_ebitda,2025Q2
+1068,UPM,UPM Energy,comparable_ebitda,2025Q2
+1075,UPM,UPM Adhesive Materials,comparable_ebitda,2025Q2
+1082,UPM,UPM Specialty Materials,comparable_ebitda,2025Q2
+1089,UPM,,comparable_ebitda_margin,2025Q2
+1096,UPM,,capex,2025Q2
+1103,UPM,,net_financial_debt,2025Q2
+1110,UPM,,pulp_sales,2025Q2
+1129,Stora Enso,,revenue,2025Q2
+1136,SCA,,revenue,2025Q2
+1142,SCA,,ebitda,2025Q2
+1148,SCA,,ebitda_margin,2025Q2
+350,Suzano,,revenue,2025Q1
+370,Suzano,,adjusted_ebitda_margin,2025Q1
+396,Suzano,Pulp,revenue,2025Q1
+422,Suzano,Paper and Packaging,revenue,2025Q1
+424,Suzano,Consumer Goods,revenue,2025Q1
+450,Suzano,Pulp,adjusted_ebitda,2025Q1
+476,Suzano,Paper and Packaging,adjusted_ebitda,2025Q1
+478,Suzano,Consumer Goods,adjusted_ebitda,2025Q1
+504,Suzano,,net_financial_debt,2025Q1
+530,Suzano,,pulp_sales,2025Q1
+556,Suzano,,pulp_cash_cost,2025Q1
+582,Suzano,,pulp_avg_price,2025Q1
+614,Suzano,,adjusted_ebitda,2025Q1
+642,Klabin,,revenue,2025Q1
+669,Klabin,Paper,revenue,2025Q1
+696,Klabin,Packaging,revenue,2025Q1
+723,Klabin,Pulp,revenue,2025Q1
+750,Klabin,,pulp_sales,2025Q1
+777,Klabin,,pulp_production,2025Q1
+804,Klabin,,paper_production,2025Q1
+831,Klabin,,total_assets,2025Q1
+858,Klabin,,adjusted_ebitda,2025Q1
+885,Klabin,,adjusted_ebitda_margin,2025Q1
+912,Klabin,,net_financial_debt,2025Q1
+939,Klabin,,capex,2025Q1
+966,Klabin,,total_liabilities,2025Q1
+993,Klabin,,total_equity,2025Q1
+1006,UPM,,revenue,2025Q1
+1013,UPM,,comparable_ebitda,2025Q1
+1020,UPM,UPM Fibres,revenue,2025Q1
+1027,UPM,UPM Communication Papers,revenue,2025Q1
+1034,UPM,UPM Energy,revenue,2025Q1
+1041,UPM,UPM Adhesive Materials,revenue,2025Q1
+1048,UPM,UPM Specialty Materials,revenue,2025Q1
+1055,UPM,UPM Fibres,comparable_ebitda,2025Q1
+1062,UPM,UPM Communication Papers,comparable_ebitda,2025Q1
+1069,UPM,UPM Energy,comparable_ebitda,2025Q1
+1076,UPM,UPM Adhesive Materials,comparable_ebitda,2025Q1
+1083,UPM,UPM Specialty Materials,comparable_ebitda,2025Q1
+1090,UPM,,comparable_ebitda_margin,2025Q1
+1097,UPM,,capex,2025Q1
+1104,UPM,,net_financial_debt,2025Q1
+1111,UPM,,pulp_sales,2025Q1
+1130,Stora Enso,,revenue,2025Q1
+349,Suzano,,revenue,2024Q4
+369,Suzano,,adjusted_ebitda_margin,2024Q4
+395,Suzano,Pulp,revenue,2024Q4
+421,Suzano,Paper and Packaging,revenue,2024Q4
+449,Suzano,Pulp,adjusted_ebitda,2024Q4
+475,Suzano,Paper and Packaging,adjusted_ebitda,2024Q4
+503,Suzano,,net_financial_debt,2024Q4
+529,Suzano,,pulp_sales,2024Q4
+555,Suzano,,pulp_cash_cost,2024Q4
+581,Suzano,,pulp_avg_price,2024Q4
+613,Suzano,,adjusted_ebitda,2024Q4
+641,Klabin,,revenue,2024Q4
+668,Klabin,Paper,revenue,2024Q4
+695,Klabin,Packaging,revenue,2024Q4
+722,Klabin,Pulp,revenue,2024Q4
+749,Klabin,,pulp_sales,2024Q4
+776,Klabin,,pulp_production,2024Q4
+803,Klabin,,paper_production,2024Q4
+830,Klabin,,total_assets,2024Q4
+857,Klabin,,adjusted_ebitda,2024Q4
+884,Klabin,,adjusted_ebitda_margin,2024Q4
+911,Klabin,,net_financial_debt,2024Q4
+938,Klabin,,capex,2024Q4
+965,Klabin,,total_liabilities,2024Q4
+992,Klabin,,total_equity,2024Q4
+348,Suzano,,revenue,2024Q3
+368,Suzano,,adjusted_ebitda_margin,2024Q3
+394,Suzano,Pulp,revenue,2024Q3
+420,Suzano,Paper and Packaging,revenue,2024Q3
+448,Suzano,Pulp,adjusted_ebitda,2024Q3
+474,Suzano,Paper and Packaging,adjusted_ebitda,2024Q3
+502,Suzano,,net_financial_debt,2024Q3
+528,Suzano,,pulp_sales,2024Q3
+554,Suzano,,pulp_cash_cost,2024Q3
+580,Suzano,,pulp_avg_price,2024Q3
+612,Suzano,,adjusted_ebitda,2024Q3
+640,Klabin,,revenue,2024Q3
+667,Klabin,Paper,revenue,2024Q3
+694,Klabin,Packaging,revenue,2024Q3
+721,Klabin,Pulp,revenue,2024Q3
+748,Klabin,,pulp_sales,2024Q3
+775,Klabin,,pulp_production,2024Q3
+802,Klabin,,paper_production,2024Q3
+829,Klabin,,total_assets,2024Q3
+856,Klabin,,adjusted_ebitda,2024Q3
+883,Klabin,,adjusted_ebitda_margin,2024Q3
+910,Klabin,,net_financial_debt,2024Q3
+937,Klabin,,capex,2024Q3
+964,Klabin,,total_liabilities,2024Q3
+991,Klabin,,total_equity,2024Q3
+347,Suzano,,revenue,2024Q2
+367,Suzano,,adjusted_ebitda_margin,2024Q2
+393,Suzano,Pulp,revenue,2024Q2
+419,Suzano,Paper and Packaging,revenue,2024Q2
+447,Suzano,Pulp,adjusted_ebitda,2024Q2
+473,Suzano,Paper and Packaging,adjusted_ebitda,2024Q2
+501,Suzano,,net_financial_debt,2024Q2
+527,Suzano,,pulp_sales,2024Q2
+553,Suzano,,pulp_cash_cost,2024Q2
+579,Suzano,,pulp_avg_price,2024Q2
+611,Suzano,,adjusted_ebitda,2024Q2
+639,Klabin,,revenue,2024Q2
+666,Klabin,Paper,revenue,2024Q2
+693,Klabin,Packaging,revenue,2024Q2
+720,Klabin,Pulp,revenue,2024Q2
+747,Klabin,,pulp_sales,2024Q2
+774,Klabin,,pulp_production,2024Q2
+801,Klabin,,paper_production,2024Q2
+828,Klabin,,total_assets,2024Q2
+855,Klabin,,adjusted_ebitda,2024Q2
+882,Klabin,,adjusted_ebitda_margin,2024Q2
+909,Klabin,,net_financial_debt,2024Q2
+936,Klabin,,capex,2024Q2
+963,Klabin,,total_liabilities,2024Q2
+990,Klabin,,total_equity,2024Q2
+346,Suzano,,revenue,2024Q1
+366,Suzano,,adjusted_ebitda_margin,2024Q1
+392,Suzano,Pulp,revenue,2024Q1
+418,Suzano,Paper and Packaging,revenue,2024Q1
+446,Suzano,Pulp,adjusted_ebitda,2024Q1
+472,Suzano,Paper and Packaging,adjusted_ebitda,2024Q1
+500,Suzano,,net_financial_debt,2024Q1
+526,Suzano,,pulp_sales,2024Q1
+552,Suzano,,pulp_cash_cost,2024Q1
+578,Suzano,,pulp_avg_price,2024Q1
+610,Suzano,,adjusted_ebitda,2024Q1
+638,Klabin,,revenue,2024Q1
+665,Klabin,Paper,revenue,2024Q1
+692,Klabin,Packaging,revenue,2024Q1
+719,Klabin,Pulp,revenue,2024Q1
+746,Klabin,,pulp_sales,2024Q1
+773,Klabin,,pulp_production,2024Q1
+800,Klabin,,paper_production,2024Q1
+827,Klabin,,total_assets,2024Q1
+854,Klabin,,adjusted_ebitda,2024Q1
+881,Klabin,,adjusted_ebitda_margin,2024Q1
+908,Klabin,,net_financial_debt,2024Q1
+935,Klabin,,capex,2024Q1
+962,Klabin,,total_liabilities,2024Q1
+989,Klabin,,total_equity,2024Q1
+345,Suzano,,revenue,2023Q4
+365,Suzano,,adjusted_ebitda_margin,2023Q4
+391,Suzano,Pulp,revenue,2023Q4
+417,Suzano,Paper and Packaging,revenue,2023Q4
+445,Suzano,Pulp,adjusted_ebitda,2023Q4
+471,Suzano,Paper and Packaging,adjusted_ebitda,2023Q4
+499,Suzano,,net_financial_debt,2023Q4
+525,Suzano,,pulp_sales,2023Q4
+551,Suzano,,pulp_cash_cost,2023Q4
+577,Suzano,,pulp_avg_price,2023Q4
+609,Suzano,,adjusted_ebitda,2023Q4
+637,Klabin,,revenue,2023Q4
+664,Klabin,Paper,revenue,2023Q4
+691,Klabin,Packaging,revenue,2023Q4
+718,Klabin,Pulp,revenue,2023Q4
+745,Klabin,,pulp_sales,2023Q4
+772,Klabin,,pulp_production,2023Q4
+799,Klabin,,paper_production,2023Q4
+826,Klabin,,total_assets,2023Q4
+853,Klabin,,adjusted_ebitda,2023Q4
+880,Klabin,,adjusted_ebitda_margin,2023Q4
+907,Klabin,,net_financial_debt,2023Q4
+934,Klabin,,capex,2023Q4
+961,Klabin,,total_liabilities,2023Q4
+988,Klabin,,total_equity,2023Q4
+344,Suzano,,revenue,2023Q3
+364,Suzano,,adjusted_ebitda_margin,2023Q3
+390,Suzano,Pulp,revenue,2023Q3
+416,Suzano,Paper and Packaging,revenue,2023Q3
+444,Suzano,Pulp,adjusted_ebitda,2023Q3
+470,Suzano,Paper and Packaging,adjusted_ebitda,2023Q3
+498,Suzano,,net_financial_debt,2023Q3
+524,Suzano,,pulp_sales,2023Q3
+550,Suzano,,pulp_cash_cost,2023Q3
+576,Suzano,,pulp_avg_price,2023Q3
+608,Suzano,,adjusted_ebitda,2023Q3
+636,Klabin,,revenue,2023Q3
+663,Klabin,Paper,revenue,2023Q3
+690,Klabin,Packaging,revenue,2023Q3
+717,Klabin,Pulp,revenue,2023Q3
+744,Klabin,,pulp_sales,2023Q3
+771,Klabin,,pulp_production,2023Q3
+798,Klabin,,paper_production,2023Q3
+825,Klabin,,total_assets,2023Q3
+852,Klabin,,adjusted_ebitda,2023Q3
+879,Klabin,,adjusted_ebitda_margin,2023Q3
+906,Klabin,,net_financial_debt,2023Q3
+933,Klabin,,capex,2023Q3
+960,Klabin,,total_liabilities,2023Q3
+987,Klabin,,total_equity,2023Q3
+343,Suzano,,revenue,2023Q2
+363,Suzano,,adjusted_ebitda_margin,2023Q2
+389,Suzano,Pulp,revenue,2023Q2
+415,Suzano,Paper and Packaging,revenue,2023Q2
+443,Suzano,Pulp,adjusted_ebitda,2023Q2
+469,Suzano,Paper and Packaging,adjusted_ebitda,2023Q2
+497,Suzano,,net_financial_debt,2023Q2
+523,Suzano,,pulp_sales,2023Q2
+549,Suzano,,pulp_cash_cost,2023Q2
+575,Suzano,,pulp_avg_price,2023Q2
+607,Suzano,,adjusted_ebitda,2023Q2
+635,Klabin,,revenue,2023Q2
+662,Klabin,Paper,revenue,2023Q2
+689,Klabin,Packaging,revenue,2023Q2
+716,Klabin,Pulp,revenue,2023Q2
+743,Klabin,,pulp_sales,2023Q2
+770,Klabin,,pulp_production,2023Q2
+797,Klabin,,paper_production,2023Q2
+824,Klabin,,total_assets,2023Q2
+851,Klabin,,adjusted_ebitda,2023Q2
+878,Klabin,,adjusted_ebitda_margin,2023Q2
+905,Klabin,,net_financial_debt,2023Q2
+932,Klabin,,capex,2023Q2
+959,Klabin,,total_liabilities,2023Q2
+986,Klabin,,total_equity,2023Q2
+342,Suzano,,revenue,2023Q1
+362,Suzano,,adjusted_ebitda_margin,2023Q1
+388,Suzano,Pulp,revenue,2023Q1
+414,Suzano,Paper and Packaging,revenue,2023Q1
+442,Suzano,Pulp,adjusted_ebitda,2023Q1
+468,Suzano,Paper and Packaging,adjusted_ebitda,2023Q1
+496,Suzano,,net_financial_debt,2023Q1
+522,Suzano,,pulp_sales,2023Q1
+548,Suzano,,pulp_cash_cost,2023Q1
+574,Suzano,,pulp_avg_price,2023Q1
+606,Suzano,,adjusted_ebitda,2023Q1
+634,Klabin,,revenue,2023Q1
+661,Klabin,Paper,revenue,2023Q1
+688,Klabin,Packaging,revenue,2023Q1
+715,Klabin,Pulp,revenue,2023Q1
+742,Klabin,,pulp_sales,2023Q1
+769,Klabin,,pulp_production,2023Q1
+796,Klabin,,paper_production,2023Q1
+823,Klabin,,total_assets,2023Q1
+850,Klabin,,adjusted_ebitda,2023Q1
+877,Klabin,,adjusted_ebitda_margin,2023Q1
+904,Klabin,,net_financial_debt,2023Q1
+931,Klabin,,capex,2023Q1
+958,Klabin,,total_liabilities,2023Q1
+985,Klabin,,total_equity,2023Q1
+341,Suzano,,revenue,2022Q4
+361,Suzano,,adjusted_ebitda_margin,2022Q4
+387,Suzano,Pulp,revenue,2022Q4
+413,Suzano,Paper and Packaging,revenue,2022Q4
+441,Suzano,Pulp,adjusted_ebitda,2022Q4
+467,Suzano,Paper and Packaging,adjusted_ebitda,2022Q4
+495,Suzano,,net_financial_debt,2022Q4
+521,Suzano,,pulp_sales,2022Q4
+547,Suzano,,pulp_cash_cost,2022Q4
+573,Suzano,,pulp_avg_price,2022Q4
+605,Suzano,,adjusted_ebitda,2022Q4
+633,Klabin,,revenue,2022Q4
+660,Klabin,Paper,revenue,2022Q4
+687,Klabin,Packaging,revenue,2022Q4
+714,Klabin,Pulp,revenue,2022Q4
+741,Klabin,,pulp_sales,2022Q4
+768,Klabin,,pulp_production,2022Q4
+795,Klabin,,paper_production,2022Q4
+822,Klabin,,total_assets,2022Q4
+849,Klabin,,adjusted_ebitda,2022Q4
+876,Klabin,,adjusted_ebitda_margin,2022Q4
+903,Klabin,,net_financial_debt,2022Q4
+930,Klabin,,capex,2022Q4
+957,Klabin,,total_liabilities,2022Q4
+984,Klabin,,total_equity,2022Q4
+340,Suzano,,revenue,2022Q3
+360,Suzano,,adjusted_ebitda_margin,2022Q3
+386,Suzano,Pulp,revenue,2022Q3
+412,Suzano,Paper and Packaging,revenue,2022Q3
+440,Suzano,Pulp,adjusted_ebitda,2022Q3
+466,Suzano,Paper and Packaging,adjusted_ebitda,2022Q3
+494,Suzano,,net_financial_debt,2022Q3
+520,Suzano,,pulp_sales,2022Q3
+546,Suzano,,pulp_cash_cost,2022Q3
+572,Suzano,,pulp_avg_price,2022Q3
+604,Suzano,,adjusted_ebitda,2022Q3
+632,Klabin,,revenue,2022Q3
+659,Klabin,Paper,revenue,2022Q3
+686,Klabin,Packaging,revenue,2022Q3
+713,Klabin,Pulp,revenue,2022Q3
+740,Klabin,,pulp_sales,2022Q3
+767,Klabin,,pulp_production,2022Q3
+794,Klabin,,paper_production,2022Q3
+821,Klabin,,total_assets,2022Q3
+848,Klabin,,adjusted_ebitda,2022Q3
+875,Klabin,,adjusted_ebitda_margin,2022Q3
+902,Klabin,,net_financial_debt,2022Q3
+929,Klabin,,capex,2022Q3
+956,Klabin,,total_liabilities,2022Q3
+983,Klabin,,total_equity,2022Q3
+339,Suzano,,revenue,2022Q2
+359,Suzano,,adjusted_ebitda_margin,2022Q2
+385,Suzano,Pulp,revenue,2022Q2
+411,Suzano,Paper and Packaging,revenue,2022Q2
+439,Suzano,Pulp,adjusted_ebitda,2022Q2
+465,Suzano,Paper and Packaging,adjusted_ebitda,2022Q2
+493,Suzano,,net_financial_debt,2022Q2
+519,Suzano,,pulp_sales,2022Q2
+545,Suzano,,pulp_cash_cost,2022Q2
+571,Suzano,,pulp_avg_price,2022Q2
+603,Suzano,,adjusted_ebitda,2022Q2
+631,Klabin,,revenue,2022Q2
+658,Klabin,Paper,revenue,2022Q2
+685,Klabin,Packaging,revenue,2022Q2
+712,Klabin,Pulp,revenue,2022Q2
+739,Klabin,,pulp_sales,2022Q2
+766,Klabin,,pulp_production,2022Q2
+793,Klabin,,paper_production,2022Q2
+820,Klabin,,total_assets,2022Q2
+847,Klabin,,adjusted_ebitda,2022Q2
+874,Klabin,,adjusted_ebitda_margin,2022Q2
+901,Klabin,,net_financial_debt,2022Q2
+928,Klabin,,capex,2022Q2
+955,Klabin,,total_liabilities,2022Q2
+982,Klabin,,total_equity,2022Q2
+338,Suzano,,revenue,2022Q1
+358,Suzano,,adjusted_ebitda_margin,2022Q1
+384,Suzano,Pulp,revenue,2022Q1
+410,Suzano,Paper and Packaging,revenue,2022Q1
+438,Suzano,Pulp,adjusted_ebitda,2022Q1
+464,Suzano,Paper and Packaging,adjusted_ebitda,2022Q1
+492,Suzano,,net_financial_debt,2022Q1
+518,Suzano,,pulp_sales,2022Q1
+544,Suzano,,pulp_cash_cost,2022Q1
+570,Suzano,,pulp_avg_price,2022Q1
+602,Suzano,,adjusted_ebitda,2022Q1
+630,Klabin,,revenue,2022Q1
+657,Klabin,Paper,revenue,2022Q1
+684,Klabin,Packaging,revenue,2022Q1
+711,Klabin,Pulp,revenue,2022Q1
+738,Klabin,,pulp_sales,2022Q1
+765,Klabin,,pulp_production,2022Q1
+792,Klabin,,paper_production,2022Q1
+819,Klabin,,total_assets,2022Q1
+846,Klabin,,adjusted_ebitda,2022Q1
+873,Klabin,,adjusted_ebitda_margin,2022Q1
+900,Klabin,,net_financial_debt,2022Q1
+927,Klabin,,capex,2022Q1
+954,Klabin,,total_liabilities,2022Q1
+981,Klabin,,total_equity,2022Q1
+337,Suzano,,revenue,2021Q4
+357,Suzano,,adjusted_ebitda_margin,2021Q4
+383,Suzano,Pulp,revenue,2021Q4
+409,Suzano,Paper and Packaging,revenue,2021Q4
+437,Suzano,Pulp,adjusted_ebitda,2021Q4
+463,Suzano,Paper and Packaging,adjusted_ebitda,2021Q4
+491,Suzano,,net_financial_debt,2021Q4
+517,Suzano,,pulp_sales,2021Q4
+543,Suzano,,pulp_cash_cost,2021Q4
+569,Suzano,,pulp_avg_price,2021Q4
+601,Suzano,,adjusted_ebitda,2021Q4
+629,Klabin,,revenue,2021Q4
+656,Klabin,Paper,revenue,2021Q4
+683,Klabin,Packaging,revenue,2021Q4
+710,Klabin,Pulp,revenue,2021Q4
+737,Klabin,,pulp_sales,2021Q4
+764,Klabin,,pulp_production,2021Q4
+791,Klabin,,paper_production,2021Q4
+818,Klabin,,total_assets,2021Q4
+845,Klabin,,adjusted_ebitda,2021Q4
+872,Klabin,,adjusted_ebitda_margin,2021Q4
+899,Klabin,,net_financial_debt,2021Q4
+926,Klabin,,capex,2021Q4
+953,Klabin,,total_liabilities,2021Q4
+980,Klabin,,total_equity,2021Q4
+336,Suzano,,revenue,2021Q3
+356,Suzano,,adjusted_ebitda_margin,2021Q3
+382,Suzano,Pulp,revenue,2021Q3
+408,Suzano,Paper and Packaging,revenue,2021Q3
+436,Suzano,Pulp,adjusted_ebitda,2021Q3
+462,Suzano,Paper and Packaging,adjusted_ebitda,2021Q3
+490,Suzano,,net_financial_debt,2021Q3
+516,Suzano,,pulp_sales,2021Q3
+542,Suzano,,pulp_cash_cost,2021Q3
+568,Suzano,,pulp_avg_price,2021Q3
+600,Suzano,,adjusted_ebitda,2021Q3
+628,Klabin,,revenue,2021Q3
+655,Klabin,Paper,revenue,2021Q3
+682,Klabin,Packaging,revenue,2021Q3
+709,Klabin,Pulp,revenue,2021Q3
+736,Klabin,,pulp_sales,2021Q3
+763,Klabin,,pulp_production,2021Q3
+790,Klabin,,paper_production,2021Q3
+817,Klabin,,total_assets,2021Q3
+844,Klabin,,adjusted_ebitda,2021Q3
+871,Klabin,,adjusted_ebitda_margin,2021Q3
+898,Klabin,,net_financial_debt,2021Q3
+925,Klabin,,capex,2021Q3
+952,Klabin,,total_liabilities,2021Q3
+979,Klabin,,total_equity,2021Q3
+335,Suzano,,revenue,2021Q2
+355,Suzano,,adjusted_ebitda_margin,2021Q2
+381,Suzano,Pulp,revenue,2021Q2
+407,Suzano,Paper and Packaging,revenue,2021Q2
+435,Suzano,Pulp,adjusted_ebitda,2021Q2
+461,Suzano,Paper and Packaging,adjusted_ebitda,2021Q2
+489,Suzano,,net_financial_debt,2021Q2
+515,Suzano,,pulp_sales,2021Q2
+541,Suzano,,pulp_cash_cost,2021Q2
+567,Suzano,,pulp_avg_price,2021Q2
+599,Suzano,,adjusted_ebitda,2021Q2
+627,Klabin,,revenue,2021Q2
+654,Klabin,Paper,revenue,2021Q2
+681,Klabin,Packaging,revenue,2021Q2
+708,Klabin,Pulp,revenue,2021Q2
+735,Klabin,,pulp_sales,2021Q2
+762,Klabin,,pulp_production,2021Q2
+789,Klabin,,paper_production,2021Q2
+816,Klabin,,total_assets,2021Q2
+843,Klabin,,adjusted_ebitda,2021Q2
+870,Klabin,,adjusted_ebitda_margin,2021Q2
+897,Klabin,,net_financial_debt,2021Q2
+924,Klabin,,capex,2021Q2
+951,Klabin,,total_liabilities,2021Q2
+978,Klabin,,total_equity,2021Q2
+334,Suzano,,revenue,2021Q1
+354,Suzano,,adjusted_ebitda_margin,2021Q1
+380,Suzano,Pulp,revenue,2021Q1
+406,Suzano,Paper and Packaging,revenue,2021Q1
+434,Suzano,Pulp,adjusted_ebitda,2021Q1
+460,Suzano,Paper and Packaging,adjusted_ebitda,2021Q1
+488,Suzano,,net_financial_debt,2021Q1
+514,Suzano,,pulp_sales,2021Q1
+540,Suzano,,pulp_cash_cost,2021Q1
+566,Suzano,,pulp_avg_price,2021Q1
+598,Suzano,,adjusted_ebitda,2021Q1
+626,Klabin,,revenue,2021Q1
+653,Klabin,Paper,revenue,2021Q1
+680,Klabin,Packaging,revenue,2021Q1
+707,Klabin,Pulp,revenue,2021Q1
+734,Klabin,,pulp_sales,2021Q1
+761,Klabin,,pulp_production,2021Q1
+788,Klabin,,paper_production,2021Q1
+815,Klabin,,total_assets,2021Q1
+842,Klabin,,adjusted_ebitda,2021Q1
+869,Klabin,,adjusted_ebitda_margin,2021Q1
+896,Klabin,,net_financial_debt,2021Q1
+923,Klabin,,capex,2021Q1
+950,Klabin,,total_liabilities,2021Q1
+977,Klabin,,total_equity,2021Q1
+333,Suzano,,revenue,2020Q4
+353,Suzano,,adjusted_ebitda_margin,2020Q4
+379,Suzano,Pulp,revenue,2020Q4
+405,Suzano,Paper and Packaging,revenue,2020Q4
+433,Suzano,Pulp,adjusted_ebitda,2020Q4
+459,Suzano,Paper and Packaging,adjusted_ebitda,2020Q4
+487,Suzano,,net_financial_debt,2020Q4
+513,Suzano,,pulp_sales,2020Q4
+539,Suzano,,pulp_cash_cost,2020Q4
+565,Suzano,,pulp_avg_price,2020Q4
+597,Suzano,,adjusted_ebitda,2020Q4
+625,Klabin,,revenue,2020Q4
+652,Klabin,Paper,revenue,2020Q4
+679,Klabin,Packaging,revenue,2020Q4
+706,Klabin,Pulp,revenue,2020Q4
+733,Klabin,,pulp_sales,2020Q4
+760,Klabin,,pulp_production,2020Q4
+787,Klabin,,paper_production,2020Q4
+814,Klabin,,total_assets,2020Q4
+841,Klabin,,adjusted_ebitda,2020Q4
+868,Klabin,,adjusted_ebitda_margin,2020Q4
+895,Klabin,,net_financial_debt,2020Q4
+922,Klabin,,capex,2020Q4
+949,Klabin,,total_liabilities,2020Q4
+976,Klabin,,total_equity,2020Q4
+332,Suzano,,revenue,2020Q3
+352,Suzano,,adjusted_ebitda_margin,2020Q3
+378,Suzano,Pulp,revenue,2020Q3
+404,Suzano,Paper and Packaging,revenue,2020Q3
+432,Suzano,Pulp,adjusted_ebitda,2020Q3
+458,Suzano,Paper and Packaging,adjusted_ebitda,2020Q3
+486,Suzano,,net_financial_debt,2020Q3
+512,Suzano,,pulp_sales,2020Q3
+538,Suzano,,pulp_cash_cost,2020Q3
+564,Suzano,,pulp_avg_price,2020Q3
+596,Suzano,,adjusted_ebitda,2020Q3
+624,Klabin,,revenue,2020Q3
+651,Klabin,Paper,revenue,2020Q3
+678,Klabin,Packaging,revenue,2020Q3
+705,Klabin,Pulp,revenue,2020Q3
+732,Klabin,,pulp_sales,2020Q3
+759,Klabin,,pulp_production,2020Q3
+786,Klabin,,paper_production,2020Q3
+813,Klabin,,total_assets,2020Q3
+840,Klabin,,adjusted_ebitda,2020Q3
+867,Klabin,,adjusted_ebitda_margin,2020Q3
+894,Klabin,,net_financial_debt,2020Q3
+921,Klabin,,capex,2020Q3
+948,Klabin,,total_liabilities,2020Q3
+975,Klabin,,total_equity,2020Q3
+377,Suzano,Pulp,revenue,2020Q2
+403,Suzano,Paper and Packaging,revenue,2020Q2
+431,Suzano,Pulp,adjusted_ebitda,2020Q2
+457,Suzano,Paper and Packaging,adjusted_ebitda,2020Q2
+485,Suzano,,net_financial_debt,2020Q2
+511,Suzano,,pulp_sales,2020Q2
+537,Suzano,,pulp_cash_cost,2020Q2
+563,Suzano,,pulp_avg_price,2020Q2
+589,Suzano,,revenue,2020Q2
+595,Suzano,,adjusted_ebitda,2020Q2
+621,Suzano,,adjusted_ebitda_margin,2020Q2
+623,Klabin,,revenue,2020Q2
+650,Klabin,Paper,revenue,2020Q2
+677,Klabin,Packaging,revenue,2020Q2
+704,Klabin,Pulp,revenue,2020Q2
+731,Klabin,,pulp_sales,2020Q2
+758,Klabin,,pulp_production,2020Q2
+785,Klabin,,paper_production,2020Q2
+812,Klabin,,total_assets,2020Q2
+839,Klabin,,adjusted_ebitda,2020Q2
+866,Klabin,,adjusted_ebitda_margin,2020Q2
+893,Klabin,,net_financial_debt,2020Q2
+920,Klabin,,capex,2020Q2
+947,Klabin,,total_liabilities,2020Q2
+974,Klabin,,total_equity,2020Q2
+376,Suzano,Pulp,revenue,2020Q1
+402,Suzano,Paper and Packaging,revenue,2020Q1
+430,Suzano,Pulp,adjusted_ebitda,2020Q1
+456,Suzano,Paper and Packaging,adjusted_ebitda,2020Q1
+484,Suzano,,net_financial_debt,2020Q1
+510,Suzano,,pulp_sales,2020Q1
+536,Suzano,,pulp_cash_cost,2020Q1
+562,Suzano,,pulp_avg_price,2020Q1
+588,Suzano,,revenue,2020Q1
+594,Suzano,,adjusted_ebitda,2020Q1
+620,Suzano,,adjusted_ebitda_margin,2020Q1
+622,Klabin,,revenue,2020Q1
+649,Klabin,Paper,revenue,2020Q1
+676,Klabin,Packaging,revenue,2020Q1
+703,Klabin,Pulp,revenue,2020Q1
+730,Klabin,,pulp_sales,2020Q1
+757,Klabin,,pulp_production,2020Q1
+784,Klabin,,paper_production,2020Q1
+811,Klabin,,total_assets,2020Q1
+838,Klabin,,adjusted_ebitda,2020Q1
+865,Klabin,,adjusted_ebitda_margin,2020Q1
+892,Klabin,,net_financial_debt,2020Q1
+919,Klabin,,capex,2020Q1
+946,Klabin,,total_liabilities,2020Q1
+973,Klabin,,total_equity,2020Q1
+375,Suzano,Pulp,revenue,2019Q4
+401,Suzano,Paper and Packaging,revenue,2019Q4
+429,Suzano,Pulp,adjusted_ebitda,2019Q4
+455,Suzano,Paper and Packaging,adjusted_ebitda,2019Q4
+483,Suzano,,net_financial_debt,2019Q4
+509,Suzano,,pulp_sales,2019Q4
+535,Suzano,,pulp_cash_cost,2019Q4
+561,Suzano,,pulp_avg_price,2019Q4
+587,Suzano,,revenue,2019Q4
+593,Suzano,,adjusted_ebitda,2019Q4
+619,Suzano,,adjusted_ebitda_margin,2019Q4
+374,Suzano,Pulp,revenue,2019Q3
+400,Suzano,Paper and Packaging,revenue,2019Q3
+428,Suzano,Pulp,adjusted_ebitda,2019Q3
+454,Suzano,Paper and Packaging,adjusted_ebitda,2019Q3
+482,Suzano,,net_financial_debt,2019Q3
+508,Suzano,,pulp_sales,2019Q3
+534,Suzano,,pulp_cash_cost,2019Q3
+560,Suzano,,pulp_avg_price,2019Q3
+586,Suzano,,revenue,2019Q3
+592,Suzano,,adjusted_ebitda,2019Q3
+618,Suzano,,adjusted_ebitda_margin,2019Q3
+373,Suzano,Pulp,revenue,2019Q2
+399,Suzano,Paper and Packaging,revenue,2019Q2
+427,Suzano,Pulp,adjusted_ebitda,2019Q2
+453,Suzano,Paper and Packaging,adjusted_ebitda,2019Q2
+481,Suzano,,net_financial_debt,2019Q2
+507,Suzano,,pulp_sales,2019Q2
+533,Suzano,,pulp_cash_cost,2019Q2
+559,Suzano,,pulp_avg_price,2019Q2
+585,Suzano,,revenue,2019Q2
+591,Suzano,,adjusted_ebitda,2019Q2
+617,Suzano,,adjusted_ebitda_margin,2019Q2
+372,Suzano,Pulp,revenue,2019Q1
+398,Suzano,Paper and Packaging,revenue,2019Q1
+426,Suzano,Pulp,adjusted_ebitda,2019Q1
+452,Suzano,Paper and Packaging,adjusted_ebitda,2019Q1
+480,Suzano,,net_financial_debt,2019Q1
+506,Suzano,,pulp_sales,2019Q1
+532,Suzano,,pulp_cash_cost,2019Q1
+558,Suzano,,pulp_avg_price,2019Q1
+584,Suzano,,revenue,2019Q1
+590,Suzano,,adjusted_ebitda,2019Q1
+616,Suzano,,adjusted_ebitda_margin,2019Q1

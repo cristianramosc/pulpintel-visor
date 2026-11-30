@@ -1,0 +1,813 @@
+metric,company,period,fiscal_label,value,original_value,original_currency,fx_rate,data_class,source,document,page,qoq,yoy
+revenue,CMPC,2025Q3,2025Q3,1865.0,1865.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,,
+revenue,CMPC,2026Q2,2026Q2,1916.0,1916.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,,
+revenue,CMPC,2026Q3,2026Q3,1932.0,1932.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,0.84,3.59
+revenue,ARAUCO,2025Q3,2025Q3,1509.5,1509.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+revenue,ARAUCO,2026Q2,2026Q2,1598.6,1598.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+revenue,ARAUCO,2026Q3,2026Q3,1599.7,1599.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,0.07,5.98
+revenue,Suzano,2019Q1,2019Q1,1512.3127,5698.999,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+revenue,Suzano,2019Q2,2019Q2,1699.3656,6665.082,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,16.95,
+revenue,Suzano,2019Q3,2019Q3,1663.1159,6599.909,BRL,3.9684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.98,
+revenue,Suzano,2019Q4,2019Q4,1712.6583,7048.959,BRL,4.1158,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.8,
+revenue,Suzano,2020Q1,2020Q1,1563.2024,6980.793,BRL,4.4657,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.97,22.49
+revenue,Suzano,2020Q2,2020Q2,1484.6944,7995.673,BRL,5.3854,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,14.54,19.96
+revenue,Suzano,2020Q3,2020Q3,1389.3541,7470.835,BRL,5.3772,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.56,13.2
+revenue,Suzano,2020Q4,2020Q4,1486.0585,8012.976,BRL,5.3921,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.26,13.68
+revenue,Suzano,2021Q1,2021Q1,1621.1344,8889.166,BRL,5.4833,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,10.93,27.34
+revenue,Suzano,2021Q2,2021Q2,1860.7063,9844.439,BRL,5.2907,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,10.75,23.12
+revenue,Suzano,2021Q3,2021Q3,2058.267,10761.855,BRL,5.2286,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,9.32,44.05
+revenue,Suzano,2021Q4,2021Q4,2053.3425,11469.971,BRL,5.586,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.58,43.14
+revenue,Suzano,2022Q1,2022Q1,1862.9104,9742.835,BRL,5.2299,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-15.06,9.6
+revenue,Suzano,2022Q2,2022Q2,2338.2566,11519.655,BRL,4.9266,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,18.24,17.02
+revenue,Suzano,2022Q3,2022Q3,2706.4826,14198.749,BRL,5.2462,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,23.26,31.94
+revenue,Suzano,2022Q4,2022Q4,2734.2747,14369.707,BRL,5.2554,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.2,25.28
+revenue,Suzano,2023Q1,2023Q1,2170.0793,11276.383,BRL,5.1963,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-21.53,15.74
+revenue,Suzano,2023Q2,2023Q2,1850.992,9159.634,BRL,4.9485,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-18.77,-20.49
+revenue,Suzano,2023Q3,2023Q3,1833.4965,8948.013,BRL,4.8803,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.31,-36.98
+revenue,Suzano,2023Q4,2023Q4,2093.0206,10371.545,BRL,4.9553,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,15.91,-27.82
+revenue,Suzano,2024Q1,2024Q1,1910.2498,9458.602,BRL,4.9515,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-8.8,-16.12
+revenue,Suzano,2024Q2,2024Q2,2204.9408,11494.136,BRL,5.2129,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,21.52,25.49
+revenue,Suzano,2024Q3,2024Q3,2213.2842,12273.546,BRL,5.5454,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.78,37.16
+revenue,Suzano,2024Q4,2024Q4,2428.8574,14176.998,BRL,5.8369,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,15.51,36.69
+revenue,Suzano,2025Q1,2025Q1,1974.1159,11552.921,BRL,5.8522,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-18.51,22.14
+revenue,Suzano,2025Q2,2025Q2,2346.5691,13295.895,BRL,5.6661,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,15.09,15.68
+revenue,Suzano,2025Q3,2025Q3,2230.426,12153.1449,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-8.59,-0.98
+revenue,Suzano,2025Q4,2025Q4,2430.4917,13113.718,BRL,5.3955,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.9,-7.5
+revenue,Suzano,2026Q1,2026Q1,2085.6071,10968.4162,BRL,5.2591,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-16.36,-5.06
+revenue,Suzano,2026Q2,2026Q2,2295.3485,11590.1326,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.67,-12.83
+revenue,Suzano,2026Q3,2026Q3,3215.2677,16515.544,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,42.5,35.9
+revenue,Klabin,2020Q1,2020Q1,580.2868,2591.3867,BRL,4.4657,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+revenue,Klabin,2020Q2,2020Q2,548.9651,2956.3965,BRL,5.3854,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.09,
+revenue,Klabin,2020Q3,2020Q3,578.15,3108.8281,BRL,5.3772,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.16,
+revenue,Klabin,2020Q4,2020Q4,610.5565,3292.1819,BRL,5.3921,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.9,
+revenue,Klabin,2021Q1,2021Q1,632.2009,3466.547,BRL,5.4833,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.3,33.77
+revenue,Klabin,2021Q2,2021Q2,770.324,4075.553,BRL,5.2907,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,17.57,37.86
+revenue,Klabin,2021Q3,2021Q3,833.5369,4358.231,BRL,5.2286,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.94,40.19
+revenue,Klabin,2021Q4,2021Q4,820.0961,4581.057,BRL,5.586,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.11,39.15
+revenue,Klabin,2022Q1,2022Q1,845.5477,4422.13,BRL,5.2299,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.47,27.57
+revenue,Klabin,2022Q2,2022Q2,1022.8058,5038.955,BRL,4.9266,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,13.95,23.64
+revenue,Klabin,2022Q3,2022Q3,1046.134,5488.228,BRL,5.2462,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.92,25.93
+revenue,Klabin,2022Q4,2022Q4,967.2691,5083.3858,BRL,5.2554,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.38,10.97
+revenue,Klabin,2023Q1,2023Q1,929.654,4830.761,BRL,5.1963,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.97,9.24
+revenue,Klabin,2023Q2,2023Q2,867.4505,4292.579,BRL,4.9485,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-11.14,-14.81
+revenue,Klabin,2023Q3,2023Q3,901.6673,4400.407,BRL,4.8803,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.51,-19.82
+revenue,Klabin,2023Q4,2023Q4,908.119,4500.002,BRL,4.9553,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.26,-11.48
+revenue,Klabin,2024Q1,2024Q1,894.5943,4429.5836,BRL,4.9515,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.56,-8.3
+revenue,Klabin,2024Q2,2024Q2,949.3242,4948.732,BRL,5.2129,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,11.72,15.29
+revenue,Klabin,2024Q3,2024Q3,901.4189,4998.7283,BRL,5.5454,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.01,13.6
+revenue,Klabin,2024Q4,2024Q4,902.5716,5268.22,BRL,5.8369,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.39,17.07
+revenue,Klabin,2025Q1,2025Q1,830.2064,4858.534,BRL,5.8522,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.78,9.68
+revenue,Klabin,2025Q2,2025Q2,926.0694,5247.202,BRL,5.6661,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.0,6.03
+revenue,Klabin,2025Q3,2025Q3,995.9014,5426.4674,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.42,8.56
+revenue,Klabin,2025Q4,2025Q4,957.3242,5165.2428,BRL,5.3955,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.81,-1.95
+revenue,Klabin,2026Q1,2026Q1,940.4568,4945.9565,BRL,5.2591,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.25,1.8
+revenue,Klabin,2026Q2,2026Q2,1020.0511,5150.6462,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.14,-1.84
+revenue,Klabin,2026Q3,2026Q3,1083.596,5565.9993,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.06,2.57
+revenue,UPM,2025Q1,2025Q1,2707.6743,2573.0,EUR,0.950262,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,,
+revenue,UPM,2025Q2,2025Q2,2654.2341,2341.0,EUR,0.881987,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-9.02,
+revenue,UPM,2025Q3,2025Q3,2600.1605,2226.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-4.91,
+revenue,UPM,2025Q4,2025Q4,2620.0152,2252.0,EUR,0.859537,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,1.17,
+revenue,UPM,2026Q1,2026Q1,2837.8837,2425.0,EUR,0.85451,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,7.68,-5.75
+revenue,UPM,2026Q2,2026Q2,2738.5918,2355.0,EUR,0.859931,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-2.89,0.6
+revenue,UPM,2026Q3,2026Q3,2533.4602,2202.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-6.5,-1.08
+revenue,SCA,2025Q2,2025Q2,556.6138,5380.0,SEK,9.665589,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,,
+revenue,SCA,2025Q3,2025Q3,524.42,4993.0,SEK,9.520994,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-7.19,
+revenue,SCA,2025Q4,2025Q4,519.3281,4893.0,SEK,9.42179,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-2.0,
+revenue,SCA,2026Q1,2026Q1,518.6143,4740.0,SEK,9.139741,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-3.13,
+revenue,SCA,2026Q2,2026Q2,550.5425,5153.0,SEK,9.359859,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,8.71,-4.22
+revenue,SCA,2026Q3,2026Q3,543.8684,5248.0,SEK,9.649393,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,1.84,5.11
+revenue,Stora Enso,2025Q1,2025Q1,2485.6303,2362.0,EUR,0.950262,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,19,,
+revenue,Stora Enso,2025Q2,2025Q2,2750.6074,2426.0,EUR,0.881987,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,19,2.71,
+revenue,Stora Enso,2025Q3,2025Q3,2666.7414,2283.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,-5.89,
+revenue,Stora Enso,2025Q4,2025Q4,2622.342,2254.0,EUR,0.859537,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,19,-1.27,
+revenue,Stora Enso,2026Q1,2026Q1,2759.4762,2358.0,EUR,0.85451,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,19,4.61,-0.17
+revenue,Stora Enso,2026Q2,2026Q2,2817.6679,2423.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,2.76,-0.12
+revenue,Stora Enso,2026Q3,2026Q3,2577.1802,2240.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,-7.55,-1.88
+revenue,International Paper,2025Q3,2025Q3,6222.0,6222.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,,
+revenue,International Paper,2026Q2,2026Q2,6004.0,6004.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,,
+revenue,International Paper,2026Q3,2026Q3,6197.0,6197.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,3.21,-0.4
+revenue,Billerud,2025Q3,2025Q3,1040.3326,9905.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+revenue,Billerud,2026Q2,2026Q2,1050.6569,9834.0,SEK,9.359859,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+revenue,Billerud,2026Q3,2026Q3,1053.5378,10166.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,3.38,2.63
+revenue,Metsä Board,2025Q3,2025Q3,515.3598,441.2,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+revenue,Metsä Board,2026Q3,2026Q3,462.857,402.3,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,-8.82
+revenue,Smurfit Westrock,2025Q3,2025Q3,8003.0,8003.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,
+revenue,Smurfit Westrock,2026Q3,2026Q3,8161.0,8161.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,1.97
+revenue,Navigator,2025Q3,2025Q3,549.2343,470.2,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+revenue,Navigator,2026Q2,2026Q2,513.8784,441.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+revenue,Navigator,2026Q3,2026Q3,534.6498,464.7,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,5.16,-1.17
+revenue,Metsä Group,2025Q3,2025Q3,1681.5773,1439.6,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+revenue,Metsä Group,2026Q3,2026Q3,1457.9477,1267.2,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,-11.98
+ebitda,ARAUCO,2025Q3,2025Q3,289.4,289.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,7,,
+ebitda,ARAUCO,2026Q2,2026Q2,395.9,395.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,7,,
+ebitda,ARAUCO,2026Q3,2026Q3,272.6,272.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,7,-31.14,-5.81
+ebitda,SCA,2025Q2,2025Q2,210.3338,2033.0,SEK,9.665589,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,,
+ebitda,SCA,2025Q3,2025Q3,172.671,1644.0,SEK,9.520994,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-19.13,
+ebitda,SCA,2025Q4,2025Q4,131.1853,1236.0,SEK,9.42179,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-24.82,
+ebitda,SCA,2026Q1,2026Q1,121.1194,1107.0,SEK,9.139741,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-10.44,
+ebitda,SCA,2026Q2,2026Q2,139.2115,1303.0,SEK,9.359859,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,17.71,-35.91
+ebitda,SCA,2026Q3,2026Q3,169.0262,1631.0,SEK,9.649393,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,25.17,-0.79
+ebitda,Billerud,2025Q3,2025Q3,74.362,708.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+ebitda,Billerud,2026Q2,2026Q2,70.6207,661.0,SEK,9.359859,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+ebitda,Billerud,2026Q3,2026Q3,106.9497,1032.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,56.13,45.76
+ebitda,Metsä Board,2025Q3,2025Q3,-20.3247,-17.4,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+ebitda,Metsä Board,2026Q3,2026Q3,29.4535,25.6,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,247.13
+ebitda,Navigator,2025Q3,2025Q3,98.0025,83.9,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda,Navigator,2026Q2,2026Q2,91.2864,78.5,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda,Navigator,2026Q3,2026Q3,79.2713,68.9,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-12.23,-17.88
+ebitda,Metsä Group,2025Q3,2025Q3,75.2248,64.4,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+ebitda,Metsä Group,2026Q3,2026Q3,111.0258,96.5,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,49.84
+adjusted_ebitda,CMPC,2025Q3,2025Q3,260.0,260.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,,
+adjusted_ebitda,CMPC,2026Q2,2026Q2,270.0,270.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,,
+adjusted_ebitda,CMPC,2026Q3,2026Q3,252.0,252.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,-6.67,-3.08
+adjusted_ebitda,ARAUCO,2025Q3,2025Q3,281.4,281.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda,ARAUCO,2026Q2,2026Q2,420.4,420.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda,ARAUCO,2026Q3,2026Q3,317.7,317.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-24.43,12.9
+adjusted_ebitda,Suzano,2019Q1,2019Q1,732.7354,2761.24,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+adjusted_ebitda,Suzano,2019Q2,2019Q2,790.5257,3100.521,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,12.29,
+adjusted_ebitda,Suzano,2019Q3,2019Q3,603.8771,2396.426,BRL,3.9684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-22.71,
+adjusted_ebitda,Suzano,2019Q4,2019Q4,599.0043,2465.382,BRL,4.1158,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.88,
+adjusted_ebitda,Suzano,2020Q1,2020Q1,677.6474,3026.17,BRL,4.4657,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,22.75,9.59
+adjusted_ebitda,Suzano,2020Q2,2020Q2,776.1425,4179.838,BRL,5.3854,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,38.12,34.81
+adjusted_ebitda,Suzano,2020Q3,2020Q3,702.6955,3778.534,BRL,5.3772,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-9.6,57.67
+adjusted_ebitda,Suzano,2020Q4,2020Q4,735.3213,3964.926,BRL,5.3921,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.93,60.82
+adjusted_ebitda,Suzano,2021Q1,2021Q1,887.1114,4864.298,BRL,5.4833,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,22.68,60.74
+adjusted_ebitda,Suzano,2021Q2,2021Q2,1123.0556,5941.75,BRL,5.2907,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,22.15,42.15
+adjusted_ebitda,Suzano,2021Q3,2021Q3,1206.7393,6309.557,BRL,5.2286,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.19,66.98
+adjusted_ebitda,Suzano,2021Q4,2021Q4,1137.7223,6355.317,BRL,5.586,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.73,60.29
+adjusted_ebitda,Suzano,2022Q1,2022Q1,979.1962,5121.098,BRL,5.2299,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-19.42,5.28
+adjusted_ebitda,Suzano,2022Q2,2022Q2,1279.3243,6302.719,BRL,4.9266,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,23.07,6.08
+adjusted_ebitda,Suzano,2022Q3,2022Q3,1638.5168,8595.987,BRL,5.2462,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,36.39,36.24
+adjusted_ebitda,Suzano,2022Q4,2022Q4,1555.5611,8175.096,BRL,5.2554,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-4.9,28.63
+adjusted_ebitda,Suzano,2023Q1,2023Q1,1184.4033,6154.515,BRL,5.1963,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-24.72,20.18
+adjusted_ebitda,Suzano,2023Q2,2023Q2,791.9531,3918.98,BRL,4.9485,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-36.32,-37.82
+adjusted_ebitda,Suzano,2023Q3,2023Q3,757.1186,3694.966,BRL,4.8803,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-5.72,-57.02
+adjusted_ebitda,Suzano,2023Q4,2023Q4,909.0277,4504.505,BRL,4.9553,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,21.91,-44.9
+adjusted_ebitda,Suzano,2024Q1,2024Q1,920.5101,4557.906,BRL,4.9515,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.19,-25.94
+adjusted_ebitda,Suzano,2024Q2,2024Q2,1206.213,6287.868,BRL,5.2129,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,37.96,60.45
+adjusted_ebitda,Suzano,2024Q3,2024Q3,1176.2015,6522.508,BRL,5.5454,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.73,76.52
+adjusted_ebitda,Suzano,2024Q4,2024Q4,1110.3358,6480.919,BRL,5.8369,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.64,43.88
+adjusted_ebitda,Suzano,2025Q1,2025Q1,831.4436,4865.774,BRL,5.8522,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-24.92,6.75
+adjusted_ebitda,Suzano,2025Q2,2025Q2,1074.3577,6087.418,BRL,5.6661,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,25.11,-3.19
+adjusted_ebitda,Suzano,2025Q3,2025Q3,954.3929,5200.296,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-14.57,-20.27
+adjusted_ebitda,Suzano,2025Q4,2025Q4,1034.72,5582.832,BRL,5.3955,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.36,-13.86
+adjusted_ebitda,Suzano,2026Q1,2026Q1,870.899,4580.145,BRL,5.2591,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-17.96,-5.87
+adjusted_ebitda,Suzano,2026Q2,2026Q2,931.7155,4704.6042,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.72,-22.72
+adjusted_ebitda,Suzano,2026Q3,2026Q3,1104.6579,5674.186,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,20.61,9.11
+adjusted_ebitda,Klabin,2020Q1,2020Q1,230.0921,1027.5223,BRL,4.4657,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+adjusted_ebitda,Klabin,2020Q2,2020Q2,247.5512,1333.162,BRL,5.3854,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,29.75,
+adjusted_ebitda,Klabin,2020Q3,2020Q3,229.3203,1233.101,BRL,5.3772,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.51,
+adjusted_ebitda,Klabin,2020Q4,2020Q4,243.3894,1312.38,BRL,5.3921,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.43,
+adjusted_ebitda,Klabin,2021Q1,2021Q1,232.3986,1274.311,BRL,5.4833,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.9,24.02
+adjusted_ebitda,Klabin,2021Q2,2021Q2,339.903,1798.325,BRL,5.2907,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,41.12,34.89
+adjusted_ebitda,Klabin,2021Q3,2021Q3,368.7054,1927.8131,BRL,5.2286,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.2,56.34
+adjusted_ebitda,Klabin,2021Q4,2021Q4,337.3527,1884.4519,BRL,5.586,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.25,43.59
+adjusted_ebitda,Klabin,2022Q1,2022Q1,329.9589,1725.652,BRL,5.2299,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.43,35.42
+adjusted_ebitda,Klabin,2022Q2,2022Q2,403.9684,1990.1906,BRL,4.9266,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,15.33,10.67
+adjusted_ebitda,Klabin,2022Q3,2022Q3,440.4916,2310.9068,BRL,5.2462,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,16.11,19.87
+adjusted_ebitda,Klabin,2022Q4,2022Q4,362.4301,1904.715,BRL,5.2554,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-17.58,1.08
+adjusted_ebitda,Klabin,2023Q1,2023Q1,373.7671,1942.206,BRL,5.1963,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.97,12.55
+adjusted_ebitda,Klabin,2023Q2,2023Q2,271.6887,1344.4515,BRL,4.9485,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-30.78,-32.45
+adjusted_ebitda,Klabin,2023Q3,2023Q3,277.0856,1352.261,BRL,4.8803,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.58,-41.48
+adjusted_ebitda,Klabin,2023Q4,2023Q4,339.6303,1682.97,BRL,4.9553,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,24.46,-11.64
+adjusted_ebitda,Klabin,2024Q1,2024Q1,333.6791,1652.2122,BRL,4.9515,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.83,-14.93
+adjusted_ebitda,Klabin,2024Q2,2024Q2,393.6554,2052.086,BRL,5.2129,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,24.2,52.63
+adjusted_ebitda,Klabin,2024Q3,2024Q3,325.5276,1805.181,BRL,5.5454,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-12.03,33.49
+adjusted_ebitda,Klabin,2024Q4,2024Q4,312.3487,1823.1482,BRL,5.8369,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.0,8.33
+adjusted_ebitda,Klabin,2025Q1,2025Q1,317.626,1858.811,BRL,5.8522,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.96,12.5
+adjusted_ebitda,Klabin,2025Q2,2025Q2,360.1869,2040.855,BRL,5.6661,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.79,-0.55
+adjusted_ebitda,Klabin,2025Q3,2025Q3,388.5152,2116.9415,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.73,17.27
+adjusted_ebitda,Klabin,2025Q4,2025Q4,339.4512,1831.5091,BRL,5.3955,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.48,0.46
+adjusted_ebitda,Klabin,2026Q1,2026Q1,317.2805,1668.61,BRL,5.2591,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.89,-10.23
+adjusted_ebitda,Klabin,2026Q2,2026Q2,388.541,1961.899,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,17.58,-3.87
+adjusted_ebitda,Klabin,2026Q3,2026Q3,361.3645,1856.185,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.39,-12.32
+adjusted_ebitda,Stora Enso,2025Q3,2025Q3,339.9132,291.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+adjusted_ebitda,Stora Enso,2026Q2,2026Q2,372.1229,320.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+adjusted_ebitda,Stora Enso,2026Q3,2026Q3,368.1686,320.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,0.0,9.97
+adjusted_ebitda,International Paper,2025Q3,2025Q3,859.0,859.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,,
+adjusted_ebitda,International Paper,2026Q2,2026Q2,587.0,587.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,,
+adjusted_ebitda,International Paper,2026Q3,2026Q3,843.0,843.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,43.61,-1.86
+adjusted_ebitda,Billerud,2025Q3,2025Q3,111.1229,1058.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+adjusted_ebitda,Billerud,2026Q2,2026Q2,70.6207,661.0,SEK,9.359859,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,,
+adjusted_ebitda,Billerud,2026Q3,2026Q3,106.9497,1032.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,16,56.13,-2.46
+adjusted_ebitda,Smurfit Westrock,2025Q3,2025Q3,1302.0,1302.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,
+adjusted_ebitda,Smurfit Westrock,2026Q3,2026Q3,1205.0,1205.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,-7.45
+comparable_ebitda,UPM,2025Q1,2025Q1,429.3553,408.0,EUR,0.950262,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,,
+comparable_ebitda,UPM,2025Q2,2025Q2,283.4509,250.0,EUR,0.881987,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-38.73,
+comparable_ebitda,UPM,2025Q3,2025Q3,274.5003,235.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-6.0,
+comparable_ebitda,UPM,2025Q4,2025Q4,419.9936,361.0,EUR,0.859537,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,53.62,
+comparable_ebitda,UPM,2026Q1,2026Q1,438.848,375.0,EUR,0.85451,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,3.88,-8.09
+comparable_ebitda,UPM,2026Q2,2026Q2,413.9867,356.0,EUR,0.859931,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-5.07,42.4
+comparable_ebitda,UPM,2026Q3,2026Q3,307.1907,267.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,27,-25.0,13.62
+comparable_ebitda,Metsä Board,2025Q3,2025Q3,-21.2592,-18.2,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+comparable_ebitda,Metsä Board,2026Q3,2026Q3,34.6309,30.1,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,265.38
+comparable_ebitda,Metsä Group,2025Q3,2025Q3,46.1394,39.5,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+comparable_ebitda,Metsä Group,2026Q3,2026Q3,114.8226,99.8,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,152.66
+ebitda_margin,ARAUCO,2025Q3,2025Q3,19.1719,19.1719,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
+ebitda_margin,ARAUCO,2026Q2,2026Q2,24.7654,24.7654,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
+ebitda_margin,ARAUCO,2026Q3,2026Q3,17.0407,17.0407,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-7.72,-2.13
+ebitda_margin,SCA,2025Q2,2025Q2,37.8,37.8,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,,
+ebitda_margin,SCA,2025Q3,2025Q3,32.9,32.9,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-4.9,
+ebitda_margin,SCA,2025Q4,2025Q4,25.2,25.2,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-7.7,
+ebitda_margin,SCA,2026Q1,2026Q1,23.4,23.4,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-1.8,
+ebitda_margin,SCA,2026Q2,2026Q2,25.3,25.3,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,1.9,-12.5
+ebitda_margin,SCA,2026Q3,2026Q3,31.1,31.1,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,5.8,-1.8
+ebitda_margin,Billerud,2025Q3,2025Q3,7.1479,7.1479,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
+ebitda_margin,Billerud,2026Q2,2026Q2,6.7216,6.7216,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
+ebitda_margin,Billerud,2026Q3,2026Q3,10.1515,10.1515,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,3.43,3.0
+ebitda_margin,Metsä Board,2025Q3,2025Q3,-4.0,-4.0,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+ebitda_margin,Metsä Board,2026Q3,2026Q3,6.4,6.4,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,10.4
+ebitda_margin,Navigator,2025Q3,2025Q3,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda_margin,Navigator,2026Q2,2026Q2,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda_margin,Navigator,2026Q3,2026Q3,14.8,14.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-3.0,-3.0
+ebitda_margin,Metsä Group,2025Q3,2025Q3,4.4735,4.4735,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
+ebitda_margin,Metsä Group,2026Q3,2026Q3,7.6152,7.6152,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,3.14
+adjusted_ebitda_margin,CMPC,2025Q3,2025Q3,13.941,13.941,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
+adjusted_ebitda_margin,CMPC,2026Q2,2026Q2,14.1,14.1,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,,
+adjusted_ebitda_margin,CMPC,2026Q3,2026Q3,13.0,13.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,-1.1,-0.94
+adjusted_ebitda_margin,ARAUCO,2025Q3,2025Q3,18.6,18.6,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda_margin,ARAUCO,2026Q2,2026Q2,26.3,26.3,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda_margin,ARAUCO,2026Q3,2026Q3,19.9,19.9,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-6.4,1.3
+adjusted_ebitda_margin,Suzano,2019Q1,2019Q1,48.5,48.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+adjusted_ebitda_margin,Suzano,2019Q2,2019Q2,46.5,46.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.0,
+adjusted_ebitda_margin,Suzano,2019Q3,2019Q3,38.1,38.1,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-8.4,
+adjusted_ebitda_margin,Suzano,2019Q4,2019Q4,35.0,35.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.1,
+adjusted_ebitda_margin,Suzano,2020Q1,2020Q1,43.3,43.3,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,8.3,-5.2
+adjusted_ebitda_margin,Suzano,2020Q2,2020Q2,52.9,52.9,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,9.6,6.4
+adjusted_ebitda_margin,Suzano,2020Q3,2020Q3,50.6,50.6,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.3,12.5
+adjusted_ebitda_margin,Suzano,2020Q4,2020Q4,49.5,49.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.1,14.5
+adjusted_ebitda_margin,Suzano,2021Q1,2021Q1,54.7,54.7,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.2,11.4
+adjusted_ebitda_margin,Suzano,2021Q2,2021Q2,60.4,60.4,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.7,7.5
+adjusted_ebitda_margin,Suzano,2021Q3,2021Q3,58.6,58.6,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.8,8.0
+adjusted_ebitda_margin,Suzano,2021Q4,2021Q4,55.4,55.4,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.2,5.9
+adjusted_ebitda_margin,Suzano,2022Q1,2022Q1,52.6,52.6,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.8,-2.1
+adjusted_ebitda_margin,Suzano,2022Q2,2022Q2,54.7,54.7,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.1,-5.7
+adjusted_ebitda_margin,Suzano,2022Q3,2022Q3,60.5,60.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.8,1.9
+adjusted_ebitda_margin,Suzano,2022Q4,2022Q4,56.9,56.9,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.6,1.5
+adjusted_ebitda_margin,Suzano,2023Q1,2023Q1,54.6,54.6,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.3,2.0
+adjusted_ebitda_margin,Suzano,2023Q2,2023Q2,42.8,42.8,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-11.8,-11.9
+adjusted_ebitda_margin,Suzano,2023Q3,2023Q3,41.3,41.3,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.5,-19.2
+adjusted_ebitda_margin,Suzano,2023Q4,2023Q4,43.4,43.4,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.1,-13.5
+adjusted_ebitda_margin,Suzano,2024Q1,2024Q1,48.2,48.2,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.8,-6.4
+adjusted_ebitda_margin,Suzano,2024Q2,2024Q2,54.7,54.7,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.5,11.9
+adjusted_ebitda_margin,Suzano,2024Q3,2024Q3,53.1,53.1,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.6,11.8
+adjusted_ebitda_margin,Suzano,2024Q4,2024Q4,45.7,45.7,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-7.4,2.3
+adjusted_ebitda_margin,Suzano,2025Q1,2025Q1,42.1173,42.1173,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.58,-6.08
+adjusted_ebitda_margin,Suzano,2025Q2,2025Q2,45.7842,45.7842,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.67,-8.92
+adjusted_ebitda_margin,Suzano,2025Q3,2025Q3,42.7897,42.7897,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.99,-10.31
+adjusted_ebitda_margin,Suzano,2025Q4,2025Q4,42.5725,42.5725,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.22,-3.13
+adjusted_ebitda_margin,Suzano,2026Q1,2026Q1,41.7576,41.7576,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.81,-0.36
+adjusted_ebitda_margin,Suzano,2026Q2,2026Q2,40.5915,40.5915,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.17,-5.19
+adjusted_ebitda_margin,Suzano,2026Q3,2026Q3,34.3566,34.3566,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.23,-8.43
+adjusted_ebitda_margin,Klabin,2020Q1,2020Q1,39.6514,39.6514,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+adjusted_ebitda_margin,Klabin,2020Q2,2020Q2,45.0941,45.0941,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.44,
+adjusted_ebitda_margin,Klabin,2020Q3,2020Q3,39.6645,39.6645,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.43,
+adjusted_ebitda_margin,Klabin,2020Q4,2020Q4,39.8635,39.8635,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.2,
+adjusted_ebitda_margin,Klabin,2021Q1,2021Q1,36.7602,36.7602,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.1,-2.89
+adjusted_ebitda_margin,Klabin,2021Q2,2021Q2,44.1247,44.1247,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.36,-0.97
+adjusted_ebitda_margin,Klabin,2021Q3,2021Q3,44.2338,44.2338,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.11,4.57
+adjusted_ebitda_margin,Klabin,2021Q4,2021Q4,41.1357,41.1357,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.1,1.27
+adjusted_ebitda_margin,Klabin,2022Q1,2022Q1,39.0231,39.0231,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.11,2.26
+adjusted_ebitda_margin,Klabin,2022Q2,2022Q2,39.4961,39.4961,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.47,-4.63
+adjusted_ebitda_margin,Klabin,2022Q3,2022Q3,42.1066,42.1066,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.61,-2.13
+adjusted_ebitda_margin,Klabin,2022Q4,2022Q4,37.4694,37.4694,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.64,-3.67
+adjusted_ebitda_margin,Klabin,2023Q1,2023Q1,40.205,40.205,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.74,1.18
+adjusted_ebitda_margin,Klabin,2023Q2,2023Q2,31.3204,31.3204,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.88,-8.18
+adjusted_ebitda_margin,Klabin,2023Q3,2023Q3,30.7304,30.7304,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.59,-11.38
+adjusted_ebitda_margin,Klabin,2023Q4,2023Q4,37.3993,37.3993,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.67,-0.07
+adjusted_ebitda_margin,Klabin,2024Q1,2024Q1,37.2994,37.2994,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.1,-2.91
+adjusted_ebitda_margin,Klabin,2024Q2,2024Q2,41.4669,41.4669,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.17,10.15
+adjusted_ebitda_margin,Klabin,2024Q3,2024Q3,36.1128,36.1128,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.35,5.38
+adjusted_ebitda_margin,Klabin,2024Q4,2024Q4,34.6065,34.6065,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.51,-2.79
+adjusted_ebitda_margin,Klabin,2025Q1,2025Q1,38.2587,38.2587,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.65,0.96
+adjusted_ebitda_margin,Klabin,2025Q2,2025Q2,38.8844,38.8844,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.63,-2.58
+adjusted_ebitda_margin,Klabin,2025Q3,2025Q3,39.0114,39.0114,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.13,2.9
+adjusted_ebitda_margin,Klabin,2025Q4,2025Q4,35.4579,35.4579,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.55,0.85
+adjusted_ebitda_margin,Klabin,2026Q1,2026Q1,34.0,34.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.46,-4.26
+adjusted_ebitda_margin,Klabin,2026Q2,2026Q2,38.0899,38.0899,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.09,-0.79
+adjusted_ebitda_margin,Klabin,2026Q3,2026Q3,33.3486,33.3486,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.74,-5.66
+adjusted_ebitda_margin,Stora Enso,2025Q3,2025Q3,12.7,12.7,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+adjusted_ebitda_margin,Stora Enso,2026Q2,2026Q2,13.2,13.2,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+adjusted_ebitda_margin,Stora Enso,2026Q3,2026Q3,14.3,14.3,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,1.1,1.6
+adjusted_ebitda_margin,International Paper,2025Q3,2025Q3,13.8058,13.8058,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
+adjusted_ebitda_margin,International Paper,2026Q2,2026Q2,9.7768,9.7768,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
+adjusted_ebitda_margin,International Paper,2026Q3,2026Q3,13.6034,13.6034,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,3.83,-0.2
+adjusted_ebitda_margin,Billerud,2025Q3,2025Q3,11.0,11.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+adjusted_ebitda_margin,Billerud,2026Q2,2026Q2,7.0,7.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+adjusted_ebitda_margin,Billerud,2026Q3,2026Q3,10.0,10.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,3.0,-1.0
+adjusted_ebitda_margin,Smurfit Westrock,2025Q3,2025Q3,16.3,16.3,,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,
+adjusted_ebitda_margin,Smurfit Westrock,2026Q3,2026Q3,14.8,14.8,,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,,-1.5
+capex,CMPC,2026Q3,2026Q3,208.0,208.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+capex,ARAUCO,2025Q3,2025Q3,896.5,896.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,,
+capex,ARAUCO,2026Q2,2026Q2,735.5,735.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,,
+capex,ARAUCO,2026Q3,2026Q3,777.9,777.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,5.76,-13.23
+capex,Suzano,2025Q3,2025Q3,671.524,3659.0,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,33,,
+capex,Suzano,2026Q2,2026Q2,502.832,2539.0,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,33,,
+capex,Suzano,2026Q3,2026Q3,567.496,2915.0,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,33,14.81,-20.33
+capex,Klabin,2020Q1,2020Q1,183.5132,819.515,BRL,4.4657,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+capex,Klabin,2020Q2,2020Q2,185.2461,997.6241,BRL,5.3854,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,21.73,
+capex,Klabin,2020Q3,2020Q3,250.6953,1348.039,BRL,5.3772,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,35.12,
+capex,Klabin,2020Q4,2020Q4,372.4287,2008.173,BRL,5.3921,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,48.97,
+capex,Klabin,2021Q1,2021Q1,148.6849,815.284,BRL,5.4833,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-59.4,-0.52
+capex,Klabin,2021Q2,2021Q2,170.853,903.9321,BRL,5.2907,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.87,-9.39
+capex,Klabin,2021Q3,2021Q3,191.2078,999.7493,BRL,5.2286,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.6,-25.84
+capex,Klabin,2021Q4,2021Q4,207.4335,1158.7237,BRL,5.586,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,15.9,-42.3
+capex,Klabin,2022Q1,2022Q1,191.0743,999.2994,BRL,5.2299,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.76,22.57
+capex,Klabin,2022Q2,2022Q2,313.5549,1544.7597,BRL,4.9266,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,54.58,70.89
+capex,Klabin,2022Q3,2022Q3,322.282,1690.7556,BRL,5.2462,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.45,69.12
+capex,Klabin,2022Q4,2022Q4,301.0003,1581.8767,BRL,5.2554,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-6.44,36.52
+capex,Klabin,2023Q1,2023Q1,226.0612,1174.6816,BRL,5.1963,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-25.74,17.55
+capex,Klabin,2023Q2,2023Q2,207.9202,1028.8929,BRL,4.9485,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-12.41,-33.39
+capex,Klabin,2023Q3,2023Q3,223.9312,1092.8516,BRL,4.8803,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.22,-35.36
+capex,Klabin,2023Q4,2023Q4,203.9599,1010.6827,BRL,4.9553,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.52,-36.11
+capex,Klabin,2024Q1,2024Q1,186.7533,924.7092,BRL,4.9515,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.51,-21.28
+capex,Klabin,2024Q2,2024Q2,164.6025,858.0564,BRL,5.2129,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.21,-16.6
+capex,Klabin,2024Q3,2024Q3,138.3021,766.9406,BRL,5.5454,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-10.62,-29.82
+capex,Klabin,2024Q4,2024Q4,135.9936,793.781,BRL,5.8369,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.5,-21.46
+capex,Klabin,2025Q1,2025Q1,103.32,604.6492,BRL,5.8522,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-23.83,-34.61
+capex,Klabin,2025Q2,2025Q2,114.5853,649.252,BRL,5.6661,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.38,-24.33
+capex,Klabin,2025Q3,2025Q3,101.61,553.6526,BRL,5.4488,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-14.72,-27.81
+capex,Klabin,2025Q4,2025Q4,189.8636,1024.4089,BRL,5.3955,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,85.03,29.05
+capex,Klabin,2026Q1,2026Q1,159.533,839.0,BRL,5.2591,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-18.1,38.76
+capex,Klabin,2026Q2,2026Q2,130.0346,656.5966,BRL,5.0494,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-21.74,1.13
+capex,Klabin,2026Q3,2026Q3,146.7677,753.8872,BRL,5.1366,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.82,36.17
+capex,UPM,2025Q1,2025Q1,266.2424,253.0,EUR,0.950262,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,,
+capex,UPM,2025Q2,2025Q2,133.7888,118.0,EUR,0.881987,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-53.36,
+capex,UPM,2025Q3,2025Q3,106.2959,91.0,EUR,0.856101,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-22.88,
+capex,UPM,2025Q4,2025Q4,175.676,151.0,EUR,0.859537,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,65.93,
+capex,UPM,2026Q1,2026Q1,67.8752,58.0,EUR,0.85451,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-61.59,-77.08
+capex,UPM,2026Q2,2026Q2,59.3071,51.0,EUR,0.859931,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-12.07,-56.78
+capex,UPM,2026Q3,2026Q3,62.1285,54.0,EUR,0.869167,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,5.88,-40.66
+capex,Stora Enso,2025Q3,2025Q3,168.2045,144.0,EUR,0.856101,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+capex,Stora Enso,2026Q2,2026Q2,111.6369,96.0,EUR,0.859931,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+capex,Stora Enso,2026Q3,2026Q3,128.859,112.0,EUR,0.869167,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,16.67,-22.22
+capex,International Paper,2025Q3,2025Q3,455.0,455.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",14,,
+capex,International Paper,2026Q3,2026Q3,606.0,606.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",14,,33.19
+capex,Billerud,2025Q3,2025Q3,74.8871,713.0,SEK,9.520994,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+capex,Billerud,2026Q2,2026Q2,62.3941,584.0,SEK,9.359859,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+capex,Billerud,2026Q3,2026Q3,61.5583,594.0,SEK,9.649393,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,1.71,-16.69
+capex,Metsä Board,2025Q3,2025Q3,33.5241,28.7,EUR,0.856101,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+capex,Metsä Board,2026Q3,2026Q3,2.9914,2.6,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,-90.94
+capex,Smurfit Westrock,2025Q3,2025Q3,610.0,610.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,
+capex,Smurfit Westrock,2026Q3,2026Q3,514.0,514.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,,-15.74
+capex,Navigator,2025Q3,2025Q3,77.0937,66.0,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+capex,Navigator,2026Q2,2026Q2,98.8451,85.0,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+capex,Navigator,2026Q3,2026Q3,53.6146,46.6,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-45.18,-29.39
+capex,Metsä Group,2025Q3,2025Q3,211.0732,180.7,EUR,0.856101,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+capex,Metsä Group,2026Q3,2026Q3,93.7679,81.5,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,-54.9
+comparable_ebitda_margin,UPM,2025Q1,2025Q1,15.9,15.9,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,,
+comparable_ebitda_margin,UPM,2025Q2,2025Q2,10.7,10.7,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-5.2,
+comparable_ebitda_margin,UPM,2025Q3,2025Q3,10.6,10.6,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-0.1,
+comparable_ebitda_margin,UPM,2025Q4,2025Q4,16.0,16.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,5.4,
+comparable_ebitda_margin,UPM,2026Q1,2026Q1,15.5,15.5,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-0.5,-0.4
+comparable_ebitda_margin,UPM,2026Q2,2026Q2,15.1,15.1,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-0.4,4.4
+comparable_ebitda_margin,UPM,2026Q3,2026Q3,12.1,12.1,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-3.0,1.5
+comparable_ebitda_margin,Metsä Board,2025Q3,2025Q3,-4.1,-4.1,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+comparable_ebitda_margin,Metsä Board,2026Q3,2026Q3,7.5,7.5,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,11.6
+comparable_ebitda_margin,Metsä Group,2025Q3,2025Q3,2.7,2.7,,,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+comparable_ebitda_margin,Metsä Group,2026Q3,2026Q3,7.9,7.9,,,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,5.2
+net_financial_debt,CMPC,2026Q2,2026Q2,5041.0,5041.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,7,,
+net_financial_debt,CMPC,2026Q3,2026Q3,5052.0,5052.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,7,0.22,
+net_financial_debt,ARAUCO,2025Q3,2025Q3,6859.4,6859.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+net_financial_debt,ARAUCO,2026Q2,2026Q2,8356.0,8356.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+net_financial_debt,ARAUCO,2026Q3,2026Q3,8586.8,8586.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,2.76,25.18
+net_financial_debt,Suzano,2019Q1,2019Q1,13808.094,53806.0,BRL,3.8967,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+net_financial_debt,Suzano,2019Q2,2019Q2,13701.7901,52508.0,BRL,3.8322,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.41,
+net_financial_debt,Suzano,2019Q3,2019Q3,13262.6549,55231.0,BRL,4.1644,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.19,
+net_financial_debt,Suzano,2019Q4,2019Q4,13423.4748,54106.0,BRL,4.0307,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.04,
+net_financial_debt,Suzano,2020Q1,2020Q1,12703.7529,66043.0,BRL,5.1987,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,22.06,22.74
+net_financial_debt,Suzano,2020Q2,2020Q2,12407.0489,67941.0,BRL,5.476,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.87,29.39
+net_financial_debt,Suzano,2020Q3,2020Q3,12184.8352,68731.0,BRL,5.6407,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.16,24.44
+net_financial_debt,Suzano,2020Q4,2020Q4,12251.6212,63668.0,BRL,5.1967,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-7.37,17.67
+net_financial_debt,Suzano,2021Q1,2021Q1,11639.7241,66315.0,BRL,5.6973,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.16,0.41
+net_financial_debt,Suzano,2021Q2,2021Q2,11436.1681,57206.0,BRL,5.0022,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-13.74,-15.8
+net_financial_debt,Suzano,2021Q3,2021Q3,10703.0187,58218.0,BRL,5.4394,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.77,-15.3
+net_financial_debt,Suzano,2021Q4,2021Q4,10443.5086,58280.0,BRL,5.5805,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.11,-8.46
+net_financial_debt,Suzano,2022Q1,2022Q1,10483.5578,49669.0,BRL,4.7378,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-14.78,-25.1
+net_financial_debt,Suzano,2022Q2,2022Q2,10480.9087,54899.0,BRL,5.238,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,10.53,-4.03
+net_financial_debt,Suzano,2022Q3,2022Q3,10688.4179,57788.0,BRL,5.4066,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.26,-0.74
+net_financial_debt,Suzano,2022Q4,2022Q4,10944.0941,57103.0,BRL,5.2177,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.19,-2.02
+net_financial_debt,Suzano,2023Q1,2023Q1,10870.6007,55227.0,BRL,5.0804,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.29,11.19
+net_financial_debt,Suzano,2023Q2,2023Q2,11270.9578,54317.0,BRL,4.8192,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.65,-1.06
+net_financial_debt,Suzano,2023Q3,2023Q3,11507.3089,57624.0,BRL,5.0076,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.09,-0.28
+net_financial_debt,Suzano,2023Q4,2023Q4,11476.2564,55560.0,BRL,4.8413,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.58,-2.7
+net_financial_debt,Suzano,2024Q1,2024Q1,11934.27,59626.0,BRL,4.9962,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.32,7.97
+net_financial_debt,Suzano,2024Q2,2024Q2,11974.1316,66563.0,BRL,5.5589,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,11.63,22.55
+net_financial_debt,Suzano,2024Q3,2024Q3,12880.6373,70175.0,BRL,5.4481,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.43,21.78
+net_financial_debt,Suzano,2024Q4,2024Q4,12766.3388,79053.0,BRL,6.1923,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,12.65,42.28
+net_financial_debt,Suzano,2025Q1,2025Q1,12923.4964,74209.3011,BRL,5.7422,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.13,24.46
+net_financial_debt,Suzano,2025Q2,2025Q2,12981.1837,70839.6177,BRL,5.4571,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-4.54,6.42
+net_financial_debt,Suzano,2025Q3,2025Q3,12986.7926,69071.555,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.5,-1.57
+net_financial_debt,Suzano,2025Q4,2025Q4,12607.0531,69369.0491,BRL,5.5024,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.43,-12.25
+net_financial_debt,Suzano,2026Q1,2026Q1,13039.0244,68055.884,BRL,5.2194,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.89,-8.29
+net_financial_debt,Suzano,2026Q2,2026Q2,12766.7851,66088.54,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.89,-6.71
+net_financial_debt,Suzano,2026Q3,2026Q3,14724.2322,76284.7744,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,15.43,10.44
+net_financial_debt,Klabin,2020Q1,2020Q1,3920.4264,20381.1207,BRL,5.1987,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+net_financial_debt,Klabin,2020Q2,2020Q2,3831.879,20983.3695,BRL,5.476,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.95,
+net_financial_debt,Klabin,2020Q3,2020Q3,3732.3015,21052.7932,BRL,5.6407,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.33,
+net_financial_debt,Klabin,2020Q4,2020Q4,3806.6969,19782.2617,BRL,5.1967,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-6.04,
+net_financial_debt,Klabin,2021Q1,2021Q1,3816.5728,21744.1601,BRL,5.6973,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.92,6.69
+net_financial_debt,Klabin,2021Q2,2021Q2,3752.4338,18770.4242,BRL,5.0022,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.68,-10.55
+net_financial_debt,Klabin,2021Q3,2021Q3,3667.6212,19949.6586,BRL,5.4394,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.28,-5.24
+net_financial_debt,Klabin,2021Q4,2021Q4,3748.0488,20915.9865,BRL,5.5805,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.84,5.73
+net_financial_debt,Klabin,2022Q1,2022Q1,3775.9628,17889.7566,BRL,4.7378,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-14.47,-17.73
+net_financial_debt,Klabin,2022Q2,2022Q2,3918.4073,20524.6176,BRL,5.238,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.73,9.35
+net_financial_debt,Klabin,2022Q3,2022Q3,3964.5356,21434.6583,BRL,5.4066,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.43,7.44
+net_financial_debt,Klabin,2022Q4,2022Q4,4032.1024,21038.3009,BRL,5.2177,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.85,0.58
+net_financial_debt,Klabin,2023Q1,2023Q1,4130.6103,20985.1523,BRL,5.0804,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.25,17.3
+net_financial_debt,Klabin,2023Q2,2023Q2,4049.3662,19514.7054,BRL,4.8192,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.01,-4.92
+net_financial_debt,Klabin,2023Q3,2023Q3,4169.9928,20881.6558,BRL,5.0076,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.0,-2.58
+net_financial_debt,Klabin,2023Q4,2023Q4,4170.9422,20192.7824,BRL,4.8413,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.3,-4.02
+net_financial_debt,Klabin,2024Q1,2024Q1,4273.2401,21349.9621,BRL,4.9962,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.73,1.74
+net_financial_debt,Klabin,2024Q2,2024Q2,4273.5258,23756.1025,BRL,5.5589,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,11.27,21.73
+net_financial_debt,Klabin,2024Q3,2024Q3,5415.3691,29503.4721,BRL,5.4481,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,24.19,41.29
+net_financial_debt,Klabin,2024Q4,2024Q4,5377.1393,33296.8598,BRL,6.1923,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,12.86,64.89
+net_financial_debt,Klabin,2025Q1,2025Q1,5308.478,30482.3425,BRL,5.7422,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.45,42.77
+net_financial_debt,Klabin,2025Q2,2025Q2,5122.0071,27951.3051,BRL,5.4571,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.3,17.66
+net_financial_debt,Klabin,2025Q3,2025Q3,4906.7709,26097.1516,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-6.63,-11.55
+net_financial_debt,Klabin,2025Q4,2025Q4,4707.3902,25901.944,BRL,5.5024,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.75,-22.21
+net_financial_debt,Klabin,2026Q1,2026Q1,4606.085,24041.0,BRL,5.2194,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.18,-21.13
+net_financial_debt,Klabin,2026Q2,2026Q2,4642.4338,24032.0228,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.04,-14.02
+net_financial_debt,Klabin,2026Q3,2026Q3,4628.0515,23977.4722,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.23,-8.12
+net_financial_debt,UPM,2025Q1,2025Q1,3194.75,2954.0,EUR,0.924642,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,,
+net_financial_debt,UPM,2025Q2,2025Q2,3879.3215,3310.0,EUR,0.853242,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,12.05,
+net_financial_debt,UPM,2025Q3,2025Q3,3778.2547,3218.0,EUR,0.851716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,-2.78,
+net_financial_debt,UPM,2025Q4,2025Q4,3529.6993,3004.0,EUR,0.851064,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,-6.65,
+net_financial_debt,UPM,2026Q1,2026Q1,3405.7094,2962.0,EUR,0.869716,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,-1.4,0.27
+net_financial_debt,UPM,2026Q2,2026Q2,3774.8318,3313.0,EUR,0.877655,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,11.85,0.09
+net_financial_debt,UPM,2026Q3,2026Q3,3398.5527,2993.0,EUR,0.880669,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,38,-9.66,-6.99
+net_financial_debt,SCA,2025Q4,2025Q4,1188.8499,10939.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,17,,
+net_financial_debt,SCA,2026Q3,2026Q3,1064.9513,10627.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,17,,
+net_financial_debt,Stora Enso,2025Q3,2025Q3,3774.7324,3215.0,EUR,0.851716,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+net_financial_debt,Stora Enso,2026Q2,2026Q2,2984.0883,2619.0,EUR,0.877655,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
+net_financial_debt,Stora Enso,2026Q3,2026Q3,2877.358,2534.0,EUR,0.880669,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,-3.25,-21.18
+net_financial_debt,Billerud,2025Q3,2025Q3,594.3506,5597.0,SEK,9.417,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+net_financial_debt,Billerud,2026Q2,2026Q2,676.6459,6588.0,SEK,9.73626,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,,
+net_financial_debt,Billerud,2026Q3,2026Q3,593.5548,5923.0,SEK,9.97886,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,-10.09,5.82
+net_financial_debt,Metsä Board,2025Q3,2025Q3,396.8459,338.0,EUR,0.851716,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,
+net_financial_debt,Metsä Board,2026Q3,2026Q3,353.7084,311.5,EUR,0.880669,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,,-7.84
+net_financial_debt,Navigator,2025Q3,2025Q3,903.5876,769.6,EUR,0.851716,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_financial_debt,Navigator,2026Q2,2026Q2,789.832,693.2,EUR,0.877655,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_financial_debt,Navigator,2026Q3,2026Q3,868.6578,765.0,EUR,0.880669,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,10.36,-0.6
+net_financial_debt,Metsä Group,2025Q3,2025Q3,1693.0526,1442.0,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,
+net_financial_debt,Metsä Group,2026Q3,2026Q3,1854.8399,1633.5,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,,13.28
+total_assets,CMPC,2025Q4,2025Q4,20578.401,20578.401,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_assets,CMPC,2026Q3,2026Q3,20829.452,20829.452,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_assets,ARAUCO,2025Q3,2025Q3,19931.5,19931.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_assets,ARAUCO,2026Q2,2026Q2,22497.3,22497.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_assets,ARAUCO,2026Q3,2026Q3,22773.9,22773.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.23,14.26
+total_assets,Suzano,2025Q3,2025Q3,30913.5709,164416.918,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_assets,Suzano,2026Q2,2026Q2,33042.1078,171045.775,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_assets,Suzano,2026Q3,2026Q3,36786.3622,190586.464,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,11.42,15.92
+total_assets,Klabin,2020Q1,2020Q1,6509.1559,33839.149,BRL,5.1987,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+total_assets,Klabin,2020Q2,2020Q2,6798.5875,37229.065,BRL,5.476,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.02,
+total_assets,Klabin,2020Q3,2020Q3,6353.5492,35838.465,BRL,5.6407,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.74,
+total_assets,Klabin,2020Q4,2020Q4,6787.0497,35270.261,BRL,5.1967,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.59,
+total_assets,Klabin,2021Q1,2021Q1,6772.2254,38583.3997,BRL,5.6973,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.39,14.02
+total_assets,Klabin,2021Q2,2021Q2,7652.6742,38280.207,BRL,5.0022,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.79,2.82
+total_assets,Klabin,2021Q3,2021Q3,7507.4567,40836.06,BRL,5.4394,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.68,13.94
+total_assets,Klabin,2021Q4,2021Q4,7539.7737,42075.707,BRL,5.5805,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.04,19.3
+total_assets,Klabin,2022Q1,2022Q1,8484.8497,40199.521,BRL,4.7378,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.46,4.19
+total_assets,Klabin,2022Q2,2022Q2,8455.4931,44289.873,BRL,5.238,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.18,15.7
+total_assets,Klabin,2022Q3,2022Q3,8531.2871,46125.257,BRL,5.4066,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.14,12.95
+total_assets,Klabin,2022Q4,2022Q4,9130.3505,47639.43,BRL,5.2177,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.28,13.22
+total_assets,Klabin,2023Q1,2023Q1,9774.8156,49659.973,BRL,5.0804,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.24,23.53
+total_assets,Klabin,2023Q2,2023Q2,10409.4696,50165.316,BRL,4.8192,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.02,13.27
+total_assets,Klabin,2023Q3,2023Q3,10466.1926,52410.506,BRL,5.0076,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.48,13.63
+total_assets,Klabin,2023Q4,2023Q4,11450.3728,55434.69,BRL,4.8413,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.77,16.36
+total_assets,Klabin,2024Q1,2024Q1,11367.5237,56794.422,BRL,4.9962,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.45,14.37
+total_assets,Klabin,2024Q2,2024Q2,10342.881,57495.041,BRL,5.5589,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.23,14.61
+total_assets,Klabin,2024Q3,2024Q3,10827.4052,58988.786,BRL,5.4481,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.6,12.55
+total_assets,Klabin,2024Q4,2024Q4,9591.078,59390.832,BRL,6.1923,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.68,7.14
+total_assets,Klabin,2025Q1,2025Q1,10008.9102,57473.164,BRL,5.7422,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.23,1.2
+total_assets,Klabin,2025Q2,2025Q2,11056.2832,60335.243,BRL,5.4571,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.98,4.94
+total_assets,Klabin,2025Q3,2025Q3,11687.9779,62163.679,BRL,5.3186,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.03,5.38
+total_assets,Klabin,2025Q4,2025Q4,11594.3546,63796.777,BRL,5.5024,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.63,7.42
+total_assets,Klabin,2026Q1,2026Q1,11896.1248,62090.634,BRL,5.2194,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.67,8.03
+total_assets,Klabin,2026Q2,2026Q2,12301.2375,63678.586,BRL,5.1766,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.56,5.54
+total_assets,Klabin,2026Q3,2026Q3,12440.5181,64453.08,BRL,5.1809,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.22,3.68
+total_assets,SCA,2025Q4,2025Q4,15916.9381,146457.0,SEK,9.20133,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_assets,SCA,2026Q3,2026Q3,14822.9357,147916.0,SEK,9.97886,official_reported,SCA — Investors,SCA — Interim report Q3 2026,12,,
+total_liabilities,CMPC,2025Q4,2025Q4,10476.429,10476.429,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_liabilities,CMPC,2026Q3,2026Q3,10611.821,10611.821,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_liabilities,ARAUCO,2025Q3,2025Q3,10729.4,10729.4,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_liabilities,ARAUCO,2026Q2,2026Q2,12500.1,12500.1,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_liabilities,ARAUCO,2026Q3,2026Q3,12763.3,12763.3,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.11,18.96
+total_liabilities,Suzano,2025Q3,2025Q3,22404.1088,119158.493,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_liabilities,Suzano,2026Q2,2026Q2,23411.9426,121194.262,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_liabilities,Suzano,2026Q3,2026Q3,25698.419,133140.939,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,9.86,11.73
+total_liabilities,Klabin,2020Q1,2020Q1,5851.1455,30418.35,BRL,5.1987,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+total_liabilities,Klabin,2020Q2,2020Q2,6182.4728,33855.221,BRL,5.476,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,11.3,
+total_liabilities,Klabin,2020Q3,2020Q3,5790.674,32663.455,BRL,5.6407,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.52,
+total_liabilities,Klabin,2020Q4,2020Q4,5943.2909,30885.5,BRL,5.1967,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.44,
+total_liabilities,Klabin,2021Q1,2021Q1,6108.0101,34799.166,BRL,5.6973,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,12.67,14.4
+total_liabilities,Klabin,2021Q2,2021Q2,6389.945,31963.783,BRL,5.0022,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.15,-5.59
+total_liabilities,Klabin,2021Q3,2021Q3,6320.3493,34378.908,BRL,5.4394,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.56,5.25
+total_liabilities,Klabin,2021Q4,2021Q4,6269.9543,34989.48,BRL,5.5805,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.78,13.29
+total_liabilities,Klabin,2022Q1,2022Q1,6403.848,30340.151,BRL,4.7378,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.29,-12.81
+total_liabilities,Klabin,2022Q2,2022Q2,6605.9792,34602.119,BRL,5.238,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.05,8.25
+total_liabilities,Klabin,2022Q3,2022Q3,6499.902,35142.37,BRL,5.4066,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.56,2.22
+total_liabilities,Klabin,2022Q4,2022Q4,6913.2302,36071.161,BRL,5.2177,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.64,3.09
+total_liabilities,Klabin,2023Q1,2023Q1,7262.6527,36897.181,BRL,5.0804,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.29,21.61
+total_liabilities,Klabin,2023Q2,2023Q2,7453.4058,35919.453,BRL,4.8192,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.65,3.81
+total_liabilities,Klabin,2023Q3,2023Q3,7750.8581,38813.197,BRL,5.0076,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.06,10.45
+total_liabilities,Klabin,2023Q4,2023Q4,8613.8351,41702.16,BRL,4.8413,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.44,15.61
+total_liabilities,Klabin,2024Q1,2024Q1,8656.2341,43248.277,BRL,4.9962,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.71,17.21
+total_liabilities,Klabin,2024Q2,2024Q2,8252.8403,45876.714,BRL,5.5589,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.08,27.72
+total_liabilities,Klabin,2024Q3,2024Q3,8634.7861,47043.178,BRL,5.4481,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.54,21.2
+total_liabilities,Klabin,2024Q4,2024Q4,8196.2489,50753.632,BRL,6.1923,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,7.89,21.7
+total_liabilities,Klabin,2025Q1,2025Q1,8039.5852,46164.906,BRL,5.7422,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-9.04,6.74
+total_liabilities,Klabin,2025Q2,2025Q2,8602.8358,46946.535,BRL,5.4571,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.69,2.33
+total_liabilities,Klabin,2025Q3,2025Q3,8929.4333,47492.084,BRL,5.3186,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.16,0.95
+total_liabilities,Klabin,2025Q4,2025Q4,8977.1145,49395.675,BRL,5.5024,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.01,-2.68
+total_liabilities,Klabin,2026Q1,2026Q1,8911.3053,46511.667,BRL,5.2194,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.84,0.75
+total_liabilities,Klabin,2026Q2,2026Q2,9215.4567,47704.733,BRL,5.1766,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.57,1.61
+total_liabilities,Klabin,2026Q3,2026Q3,9255.0323,47949.397,BRL,5.1809,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.51,0.96
+net_debt_to_ebitda,Suzano,2019Q4,2019Q4,5.0455,5.0455,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
+net_debt_to_ebitda,Suzano,2020Q1,2020Q1,6.0102,6.0102,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.96,
+net_debt_to_ebitda,Suzano,2020Q2,2020Q2,5.6299,5.6299,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.38,
+net_debt_to_ebitda,Suzano,2020Q3,2020Q3,5.1101,5.1101,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.52,
+net_debt_to_ebitda,Suzano,2020Q4,2020Q4,4.2589,4.2589,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.85,-0.79
+net_debt_to_ebitda,Suzano,2021Q1,2021Q1,3.9502,3.9502,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.31,-2.06
+net_debt_to_ebitda,Suzano,2021Q2,2021Q2,3.084,3.084,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.87,-2.55
+net_debt_to_ebitda,Suzano,2021Q3,2021Q3,2.7617,2.7617,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.32,-2.35
+net_debt_to_ebitda,Suzano,2021Q4,2021Q4,2.4831,2.4831,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.28,-1.78
+net_debt_to_ebitda,Suzano,2022Q1,2022Q1,2.0933,2.0933,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.39,-1.86
+net_debt_to_ebitda,Suzano,2022Q2,2022Q2,2.279,2.279,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.19,-0.8
+net_debt_to_ebitda,Suzano,2022Q3,2022Q3,2.191,2.191,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.09,-0.57
+net_debt_to_ebitda,Suzano,2022Q4,2022Q4,2.0253,2.0253,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.17,-0.46
+net_debt_to_ebitda,Suzano,2023Q1,2023Q1,1.8895,1.8895,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.14,-0.2
+net_debt_to_ebitda,Suzano,2023Q2,2023Q2,2.0234,2.0234,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.13,-0.26
+net_debt_to_ebitda,Suzano,2023Q3,2023Q3,2.626,2.626,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.6,0.43
+net_debt_to_ebitda,Suzano,2023Q4,2023Q4,3.0406,3.0406,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.41,1.02
+net_debt_to_ebitda,Suzano,2024Q1,2024Q1,3.5755,3.5755,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.53,1.69
+net_debt_to_ebitda,Suzano,2024Q2,2024Q2,3.495,3.495,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.08,1.47
+net_debt_to_ebitda,Suzano,2024Q3,2024Q3,3.2083,3.2083,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.29,0.58
+net_debt_to_ebitda,Suzano,2024Q4,2024Q4,3.3147,3.3147,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.11,0.27
+net_debt_to_ebitda,Suzano,2025Q1,2025Q1,3.072,3.072,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.24,-0.5
+net_debt_to_ebitda,Suzano,2025Q2,2025Q2,2.957,2.957,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.12,-0.54
+net_debt_to_ebitda,Suzano,2025Q3,2025Q3,3.0516,3.0516,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.09,-0.16
+net_debt_to_ebitda,Suzano,2025Q4,2025Q4,3.1914,3.1914,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.14,-0.12
+net_debt_to_ebitda,Suzano,2026Q1,2026Q1,3.1727,3.1727,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.02,0.1
+net_debt_to_ebitda,Suzano,2026Q2,2026Q2,3.2933,3.2933,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.12,0.34
+net_debt_to_ebitda,Suzano,2026Q3,2026Q3,3.7136,3.7136,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.42,0.66
+net_debt_to_ebitda,Klabin,2020Q4,2020Q4,4.0321,4.0321,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
+net_debt_to_ebitda,Klabin,2021Q1,2021Q1,4.2197,4.2197,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.19,
+net_debt_to_ebitda,Klabin,2021Q2,2021Q2,3.3411,3.3411,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.88,
+net_debt_to_ebitda,Klabin,2021Q3,2021Q3,3.1602,3.1602,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.18,
+net_debt_to_ebitda,Klabin,2021Q4,2021Q4,3.0379,3.0379,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.12,-0.99
+net_debt_to_ebitda,Klabin,2022Q1,2022Q1,2.4385,2.4385,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.6,-1.78
+net_debt_to_ebitda,Klabin,2022Q2,2022Q2,2.7264,2.7264,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.29,-0.61
+net_debt_to_ebitda,Klabin,2022Q3,2022Q3,2.7094,2.7094,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.02,-0.45
+net_debt_to_ebitda,Klabin,2022Q4,2022Q4,2.6525,2.6525,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.06,-0.39
+net_debt_to_ebitda,Klabin,2023Q1,2023Q1,2.5755,2.5755,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.08,0.14
+net_debt_to_ebitda,Klabin,2023Q2,2023Q2,2.6012,2.6012,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.03,-0.13
+net_debt_to_ebitda,Klabin,2023Q3,2023Q3,3.1911,3.1911,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.59,0.48
+net_debt_to_ebitda,Klabin,2023Q4,2023Q4,3.1941,3.1941,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.0,0.54
+net_debt_to_ebitda,Klabin,2024Q1,2024Q1,3.5395,3.5395,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.35,0.96
+net_debt_to_ebitda,Klabin,2024Q2,2024Q2,3.5249,3.5249,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.01,0.92
+net_debt_to_ebitda,Klabin,2024Q3,2024Q3,4.102,4.102,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.58,0.91
+net_debt_to_ebitda,Klabin,2024Q4,2024Q4,4.5409,4.5409,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.44,1.35
+net_debt_to_ebitda,Klabin,2025Q1,2025Q1,4.0432,4.0432,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.5,0.5
+net_debt_to_ebitda,Klabin,2025Q2,2025Q2,3.713,3.713,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.33,0.19
+net_debt_to_ebitda,Klabin,2025Q3,2025Q3,3.3288,3.3288,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.38,-0.77
+net_debt_to_ebitda,Klabin,2025Q4,2025Q4,3.3004,3.3004,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.03,-1.24
+net_debt_to_ebitda,Klabin,2026Q1,2026Q1,3.1394,3.1394,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.16,-0.9
+net_debt_to_ebitda,Klabin,2026Q2,2026Q2,3.1709,3.1709,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.03,-0.54
+net_debt_to_ebitda,Klabin,2026Q3,2026Q3,3.2764,3.2764,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.11,-0.05
+net_debt_to_ebitda,UPM,2025Q4,2025Q4,2.3955,2.3955,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,
+net_debt_to_ebitda,UPM,2026Q1,2026Q1,2.4259,2.4259,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,0.03,
+net_debt_to_ebitda,UPM,2026Q2,2026Q2,2.4966,2.4966,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,0.07,
+net_debt_to_ebitda,UPM,2026Q3,2026Q3,2.2024,2.2024,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,-0.29,
+net_debt_to_ebitda,SCA,2026Q3,2026Q3,2.0138,2.0138,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de EBITDA (reported),,,,
+total_equity,CMPC,2025Q4,2025Q4,10101.972,10101.972,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_equity,CMPC,2026Q3,2026Q3,10217.631,10217.631,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
+total_equity,ARAUCO,2025Q3,2025Q3,9202.0,9202.0,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_equity,ARAUCO,2026Q2,2026Q2,9997.1,9997.1,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_equity,ARAUCO,2026Q3,2026Q3,10010.7,10010.7,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,0.14,8.79
+total_equity,Suzano,2025Q3,2025Q3,8509.4621,45258.425,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_equity,Suzano,2026Q2,2026Q2,9630.1652,49851.513,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
+total_equity,Suzano,2026Q3,2026Q3,11087.9432,57445.525,BRL,5.1809,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,15.23,26.93
+total_equity,Klabin,2020Q1,2020Q1,658.0105,3420.799,BRL,5.1987,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+total_equity,Klabin,2020Q2,2020Q2,616.1147,3373.844,BRL,5.476,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.37,
+total_equity,Klabin,2020Q3,2020Q3,562.8752,3175.01,BRL,5.6407,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.89,
+total_equity,Klabin,2020Q4,2020Q4,843.7587,4384.761,BRL,5.1967,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,38.1,
+total_equity,Klabin,2021Q1,2021Q1,664.2153,3784.234,BRL,5.6973,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.7,10.62
+total_equity,Klabin,2021Q2,2021Q2,1262.7292,6316.424,BRL,5.0022,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,66.91,87.22
+total_equity,Klabin,2021Q3,2021Q3,1187.1074,6457.152,BRL,5.4394,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.23,103.37
+total_equity,Klabin,2021Q4,2021Q4,1269.8194,7086.227,BRL,5.5805,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.74,61.61
+total_equity,Klabin,2022Q1,2022Q1,2081.0017,9859.3697,BRL,4.7378,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,39.13,160.54
+total_equity,Klabin,2022Q2,2022Q2,1849.514,9687.7543,BRL,5.238,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.74,53.37
+total_equity,Klabin,2022Q3,2022Q3,2031.3851,10982.8868,BRL,5.4066,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,13.37,70.09
+total_equity,Klabin,2022Q4,2022Q4,2217.1197,11568.2657,BRL,5.2177,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.33,63.25
+total_equity,Klabin,2023Q1,2023Q1,2512.1627,12762.7916,BRL,5.0804,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.33,29.45
+total_equity,Klabin,2023Q2,2023Q2,2956.0639,14245.8631,BRL,4.8192,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,11.62,47.05
+total_equity,Klabin,2023Q3,2023Q3,2715.3344,13597.3088,BRL,5.0076,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.55,23.8
+total_equity,Klabin,2023Q4,2023Q4,2836.5377,13732.53,BRL,4.8413,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.99,18.71
+total_equity,Klabin,2024Q1,2024Q1,2711.2896,13546.145,BRL,4.9962,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.36,6.14
+total_equity,Klabin,2024Q2,2024Q2,2090.0407,11618.327,BRL,5.5589,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-14.23,-18.44
+total_equity,Klabin,2024Q3,2024Q3,2192.6191,11945.608,BRL,5.4481,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.82,-12.15
+total_equity,Klabin,2024Q4,2024Q4,1394.8291,8637.2,BRL,6.1923,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-27.7,-37.1
+total_equity,Klabin,2025Q1,2025Q1,1969.325,11308.258,BRL,5.7422,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,30.93,-16.52
+total_equity,Klabin,2025Q2,2025Q2,2453.4474,13388.708,BRL,5.4571,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,18.4,15.24
+total_equity,Klabin,2025Q3,2025Q3,2758.5445,14671.595,BRL,5.3186,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.58,22.82
+total_equity,Klabin,2025Q4,2025Q4,2617.2399,14401.101,BRL,5.5024,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.84,66.73
+total_equity,Klabin,2026Q1,2026Q1,2984.8195,15578.967,BRL,5.2194,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,8.18,37.77
+total_equity,Klabin,2026Q2,2026Q2,3085.7808,15973.853,BRL,5.1766,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.53,19.31
+total_equity,Klabin,2026Q3,2026Q3,3185.4857,16503.683,BRL,5.1809,calculated,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.32,12.49
+pulp_production,CMPC,2025Q3,2025Q3,1093.0,1093.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+pulp_production,CMPC,2026Q2,2026Q2,1083.0,1083.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+pulp_production,CMPC,2026Q3,2026Q3,1088.0,1088.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,0.46,-0.46
+pulp_production,Klabin,2020Q1,2020Q1,396.4288,396.4288,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+pulp_production,Klabin,2020Q2,2020Q2,412.5663,412.5663,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.07,
+pulp_production,Klabin,2020Q3,2020Q3,414.6784,414.6784,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.51,
+pulp_production,Klabin,2020Q4,2020Q4,321.7475,321.7475,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-22.41,
+pulp_production,Klabin,2021Q1,2021Q1,412.8104,412.8104,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,28.3,4.13
+pulp_production,Klabin,2021Q2,2021Q2,416.2441,416.2441,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.83,0.89
+pulp_production,Klabin,2021Q3,2021Q3,413.2981,413.2981,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.71,-0.33
+pulp_production,Klabin,2021Q4,2021Q4,413.229,413.229,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.02,28.43
+pulp_production,Klabin,2022Q1,2022Q1,355.8418,355.8418,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.89,-13.8
+pulp_production,Klabin,2022Q2,2022Q2,418.7315,418.7315,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,17.67,0.6
+pulp_production,Klabin,2022Q3,2022Q3,418.1648,418.1648,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.14,1.18
+pulp_production,Klabin,2022Q4,2022Q4,393.7268,393.7268,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.84,-4.72
+pulp_production,Klabin,2023Q1,2023Q1,408.0256,408.0256,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.63,14.66
+pulp_production,Klabin,2023Q2,2023Q2,320.7977,320.7977,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-21.38,-23.39
+pulp_production,Klabin,2023Q3,2023Q3,422.0003,422.0003,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,31.55,0.92
+pulp_production,Klabin,2023Q4,2023Q4,405.0,405.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.03,2.86
+pulp_production,Klabin,2024Q1,2024Q1,381.7976,381.7976,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.73,-6.43
+pulp_production,Klabin,2024Q2,2024Q2,403.9435,403.9435,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,5.8,25.92
+pulp_production,Klabin,2024Q3,2024Q3,319.7896,319.7896,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-20.83,-24.22
+pulp_production,Klabin,2024Q4,2024Q4,399.3454,399.3454,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,24.88,-1.4
+pulp_production,Klabin,2025Q1,2025Q1,365.4041,365.4041,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-8.5,-4.29
+pulp_production,Klabin,2025Q2,2025Q2,405.3908,405.3908,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,10.94,0.36
+pulp_production,Klabin,2025Q3,2025Q3,423.0,423.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.34,32.27
+pulp_production,Klabin,2025Q4,2025Q4,363.2089,363.2089,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-14.13,-9.05
+pulp_production,Klabin,2026Q1,2026Q1,409.3459,409.3459,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,12.7,12.03
+pulp_production,Klabin,2026Q2,2026Q2,394.8288,394.8288,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.55,-2.61
+pulp_production,Klabin,2026Q3,2026Q3,413.4981,413.4981,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.73,-2.25
+pulp_sales,CMPC,2025Q3,2025Q3,989.0,989.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+pulp_sales,CMPC,2026Q2,2026Q2,934.0,934.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+pulp_sales,CMPC,2026Q3,2026Q3,956.0,956.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,2.36,-3.34
+pulp_sales,Suzano,2019Q1,2019Q1,1729.0,1729.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+pulp_sales,Suzano,2019Q2,2019Q2,2214.0,2214.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,28.05,
+pulp_sales,Suzano,2019Q3,2019Q3,2549.0,2549.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,15.13,
+pulp_sales,Suzano,2019Q4,2019Q4,2920.0,2920.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,14.55,
+pulp_sales,Suzano,2020Q1,2020Q1,2856.0,2856.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.19,65.18
+pulp_sales,Suzano,2020Q2,2020Q2,2778.0,2778.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.73,25.47
+pulp_sales,Suzano,2020Q3,2020Q3,2527.0,2527.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-9.04,-0.86
+pulp_sales,Suzano,2020Q4,2020Q4,2663.0,2663.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.38,-8.8
+pulp_sales,Suzano,2021Q1,2021Q1,2653.0,2653.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.38,-7.11
+pulp_sales,Suzano,2021Q2,2021Q2,2537.0,2537.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-4.37,-8.68
+pulp_sales,Suzano,2021Q3,2021Q3,2673.0,2673.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.36,5.78
+pulp_sales,Suzano,2021Q4,2021Q4,2722.0,2722.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.83,2.22
+pulp_sales,Suzano,2022Q1,2022Q1,2382.0,2382.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-12.49,-10.21
+pulp_sales,Suzano,2022Q2,2022Q2,2663.0,2663.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,11.8,4.97
+pulp_sales,Suzano,2022Q3,2022Q3,2797.0,2797.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.03,4.64
+pulp_sales,Suzano,2022Q4,2022Q4,2759.0,2759.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.36,1.36
+pulp_sales,Suzano,2023Q1,2023Q1,2455.0,2455.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-11.02,3.06
+pulp_sales,Suzano,2023Q2,2023Q2,2513.0,2513.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.36,-5.63
+pulp_sales,Suzano,2023Q3,2023Q3,2486.0,2486.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.07,-11.12
+pulp_sales,Suzano,2023Q4,2023Q4,2761.0,2761.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,11.06,0.07
+pulp_sales,Suzano,2024Q1,2024Q1,2401.0,2401.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-13.04,-2.2
+pulp_sales,Suzano,2024Q2,2024Q2,2545.0,2545.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.0,1.27
+pulp_sales,Suzano,2024Q3,2024Q3,2635.0,2635.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.54,5.99
+pulp_sales,Suzano,2024Q4,2024Q4,3284.0,3284.0,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,24.63,18.94
+pulp_sales,Suzano,2025Q1,2025Q1,2710.08,2710.08,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-17.48,12.87
+pulp_sales,Suzano,2025Q2,2025Q2,3331.884,3331.884,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,22.94,30.92
+pulp_sales,Suzano,2025Q3,2025Q3,3227.29,3227.29,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.14,22.48
+pulp_sales,Suzano,2025Q4,2025Q4,3472.196,3472.196,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.59,5.73
+pulp_sales,Suzano,2026Q1,2026Q1,2896.502,2896.502,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-16.58,6.88
+pulp_sales,Suzano,2026Q2,2026Q2,2957.802,2957.802,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.12,-11.23
+pulp_sales,Suzano,2026Q3,2026Q3,3190.146,3190.146,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.86,-1.15
+pulp_sales,Klabin,2020Q1,2020Q1,383.0434,383.0434,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+pulp_sales,Klabin,2020Q2,2020Q2,380.0746,380.0746,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.78,
+pulp_sales,Klabin,2020Q3,2020Q3,397.8985,397.8985,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.69,
+pulp_sales,Klabin,2020Q4,2020Q4,368.7257,368.7257,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-7.33,
+pulp_sales,Klabin,2021Q1,2021Q1,373.0664,373.0664,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.18,-2.6
+pulp_sales,Klabin,2021Q2,2021Q2,398.6575,398.6575,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.86,4.89
+pulp_sales,Klabin,2021Q3,2021Q3,407.2225,407.2225,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.15,2.34
+pulp_sales,Klabin,2021Q4,2021Q4,385.0602,385.0602,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.44,4.43
+pulp_sales,Klabin,2022Q1,2022Q1,333.8109,333.8109,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.31,-10.52
+pulp_sales,Klabin,2022Q2,2022Q2,424.4537,424.4537,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,27.15,6.47
+pulp_sales,Klabin,2022Q3,2022Q3,411.2264,411.2264,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.12,0.98
+pulp_sales,Klabin,2022Q4,2022Q4,374.1957,374.1957,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-9.0,-2.82
+pulp_sales,Klabin,2023Q1,2023Q1,373.0715,373.0715,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.3,11.76
+pulp_sales,Klabin,2023Q2,2023Q2,334.4294,334.4294,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-10.36,-21.21
+pulp_sales,Klabin,2023Q3,2023Q3,425.9154,425.9154,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,27.36,3.57
+pulp_sales,Klabin,2023Q4,2023Q4,412.2423,412.2423,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.21,10.17
+pulp_sales,Klabin,2024Q1,2024Q1,361.6203,361.6203,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-12.28,-3.07
+pulp_sales,Klabin,2024Q2,2024Q2,370.784,370.784,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.53,10.87
+pulp_sales,Klabin,2024Q3,2024Q3,321.4964,321.4964,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.29,-24.52
+pulp_sales,Klabin,2024Q4,2024Q4,399.7191,399.7191,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,24.33,-3.04
+pulp_sales,Klabin,2025Q1,2025Q1,344.9508,344.9508,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-13.7,-4.61
+pulp_sales,Klabin,2025Q2,2025Q2,394.706,394.706,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.42,6.45
+pulp_sales,Klabin,2025Q3,2025Q3,401.0,401.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,1.59,24.73
+pulp_sales,Klabin,2025Q4,2025Q4,403.7638,403.7638,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.69,1.01
+pulp_sales,Klabin,2026Q1,2026Q1,400.9253,400.9253,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.7,16.23
+pulp_sales,Klabin,2026Q2,2026Q2,385.7233,385.7233,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.79,-2.28
+pulp_sales,Klabin,2026Q3,2026Q3,402.7454,402.7454,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.41,0.44
+pulp_sales,UPM,2025Q1,2025Q1,1433.0,1433.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,,
+pulp_sales,UPM,2025Q2,2025Q2,1192.0,1192.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,-16.82,
+pulp_sales,UPM,2025Q3,2025Q3,1262.0,1262.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,5.87,
+pulp_sales,UPM,2025Q4,2025Q4,1276.0,1276.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,1.11,
+pulp_sales,UPM,2026Q1,2026Q1,1413.0,1413.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,10.74,-1.4
+pulp_sales,UPM,2026Q2,2026Q2,1320.0,1320.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,-6.58,10.74
+pulp_sales,UPM,2026Q3,2026Q3,1190.0,1190.0,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,14,-9.85,-5.71
+paper_production,CMPC,2025Q3,2025Q3,32.0,32.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+paper_production,CMPC,2026Q2,2026Q2,19.0,19.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,,
+paper_production,CMPC,2026Q3,2026Q3,26.0,26.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,14,36.84,-18.75
+paper_production,Klabin,2020Q1,2020Q1,501.8188,501.8188,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,,
+paper_production,Klabin,2020Q2,2020Q2,503.6619,503.6619,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.37,
+paper_production,Klabin,2020Q3,2020Q3,488.1373,488.1373,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.08,
+paper_production,Klabin,2020Q4,2020Q4,573.6425,573.6425,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,17.52,
+paper_production,Klabin,2021Q1,2021Q1,502.3347,502.3347,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-12.43,0.1
+paper_production,Klabin,2021Q2,2021Q2,549.4097,549.4097,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.37,9.08
+paper_production,Klabin,2021Q3,2021Q3,554.5624,554.5624,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.94,13.61
+paper_production,Klabin,2021Q4,2021Q4,635.0593,635.0593,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,14.52,10.71
+paper_production,Klabin,2022Q1,2022Q1,601.7292,601.7292,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.25,19.79
+paper_production,Klabin,2022Q2,2022Q2,583.372,583.372,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.05,6.18
+paper_production,Klabin,2022Q3,2022Q3,635.9423,635.9423,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,9.01,14.67
+paper_production,Klabin,2022Q4,2022Q4,615.0,615.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.29,-3.16
+paper_production,Klabin,2023Q1,2023Q1,554.1212,554.1212,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-9.9,-7.91
+paper_production,Klabin,2023Q2,2023Q2,549.8487,549.8487,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.77,-5.75
+paper_production,Klabin,2023Q3,2023Q3,611.0,611.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,11.12,-3.92
+paper_production,Klabin,2023Q4,2023Q4,632.0,632.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.44,2.76
+paper_production,Klabin,2024Q1,2024Q1,671.7704,671.7704,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,6.29,21.23
+paper_production,Klabin,2024Q2,2024Q2,686.7523,686.7523,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.23,24.9
+paper_production,Klabin,2024Q3,2024Q3,664.4823,664.4823,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-3.24,8.75
+paper_production,Klabin,2024Q4,2024Q4,658.3493,658.3493,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-0.92,4.17
+paper_production,Klabin,2025Q1,2025Q1,677.6845,677.6845,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,2.94,0.88
+paper_production,Klabin,2025Q2,2025Q2,701.4268,701.4268,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,3.5,2.14
+paper_production,Klabin,2025Q3,2025Q3,707.8865,707.8865,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,0.92,6.53
+paper_production,Klabin,2025Q4,2025Q4,674.827,674.827,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.67,2.5
+paper_production,Klabin,2026Q1,2026Q1,637.8317,637.8317,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-5.48,-5.88
+paper_production,Klabin,2026Q2,2026Q2,725.4911,725.4911,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,13.74,3.43
+paper_production,Klabin,2026Q3,2026Q3,706.3846,706.3846,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.63,-0.21
+pulp_cash_cost,CMPC,2025Q3,2025Q3,230.0,230.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
+pulp_cash_cost,CMPC,2026Q2,2026Q2,254.0,254.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
+pulp_cash_cost,CMPC,2026Q3,2026Q3,253.0,253.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,-0.39,10.0
+pulp_cash_cost,Suzano,2019Q1,2019Q1,172.2216,649.0,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+pulp_cash_cost,Suzano,2019Q2,2019Q2,177.7109,697.0,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,7.4,
+pulp_cash_cost,Suzano,2019Q3,2019Q3,164.8019,654.0,BRL,3.9684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.17,
+pulp_cash_cost,Suzano,2019Q4,2019Q4,153.3116,631.0,BRL,4.1158,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.52,
+pulp_cash_cost,Suzano,2020Q1,2020Q1,133.4617,596.0,BRL,4.4657,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-5.55,-8.17
+pulp_cash_cost,Suzano,2020Q2,2020Q2,111.2266,599.0,BRL,5.3854,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.5,-14.06
+pulp_cash_cost,Suzano,2020Q3,2020Q3,111.5822,600.0,BRL,5.3772,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.17,-8.26
+pulp_cash_cost,Suzano,2020Q4,2020Q4,115.3539,622.0,BRL,5.3921,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.67,-1.43
+pulp_cash_cost,Suzano,2021Q1,2021Q1,113.6177,623.0,BRL,5.4833,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.16,4.53
+pulp_cash_cost,Suzano,2021Q2,2021Q2,128.5274,680.0,BRL,5.2907,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,9.15,13.52
+pulp_cash_cost,Suzano,2021Q3,2021Q3,135.9829,711.0,BRL,5.2286,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.56,18.5
+pulp_cash_cost,Suzano,2021Q4,2021Q4,133.7272,747.0,BRL,5.586,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.06,20.1
+pulp_cash_cost,Suzano,2022Q1,2022Q1,165.9688,868.0,BRL,5.2299,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,16.2,39.33
+pulp_cash_cost,Suzano,2022Q2,2022Q2,173.3447,854.0,BRL,4.9266,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.61,25.59
+pulp_cash_cost,Suzano,2022Q3,2022Q3,168.3123,883.0,BRL,5.2462,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.4,24.19
+pulp_cash_cost,Suzano,2022Q4,2022Q4,178.2928,937.0,BRL,5.2554,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.12,25.44
+pulp_cash_cost,Suzano,2023Q1,2023Q1,180.3206,937.0,BRL,5.1963,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.0,7.95
+pulp_cash_cost,Suzano,2023Q2,2023Q2,185.5108,918.0,BRL,4.9485,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.03,7.49
+pulp_cash_cost,Suzano,2023Q3,2023Q3,176.4236,861.0,BRL,4.8803,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.21,-2.49
+pulp_cash_cost,Suzano,2023Q4,2023Q4,164.6722,816.0,BRL,4.9553,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-5.23,-12.91
+pulp_cash_cost,Suzano,2024Q1,2024Q1,163.9907,812.0,BRL,4.9515,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-0.49,-13.34
+pulp_cash_cost,Suzano,2024Q2,2024Q2,158.8367,828.0,BRL,5.2129,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.97,-9.8
+pulp_cash_cost,Suzano,2024Q3,2024Q3,155.6245,863.0,BRL,5.5454,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.23,0.23
+pulp_cash_cost,Suzano,2024Q4,2024Q4,138.2583,807.0,BRL,5.8369,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-6.49,-1.1
+pulp_cash_cost,Suzano,2025Q1,2025Q1,146.7783,858.9757,BRL,5.8522,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.44,5.79
+pulp_cash_cost,Suzano,2025Q2,2025Q2,146.8239,831.919,BRL,5.6661,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.15,0.47
+pulp_cash_cost,Suzano,2025Q3,2025Q3,147.0843,801.4331,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.66,-7.13
+pulp_cash_cost,Suzano,2025Q4,2025Q4,144.1949,778.0034,BRL,5.3955,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.92,-3.59
+pulp_cash_cost,Suzano,2026Q1,2026Q1,152.4976,802.0,BRL,5.2591,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.08,-6.63
+pulp_cash_cost,Suzano,2026Q2,2026Q2,166.8757,842.6222,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,5.07,1.29
+pulp_cash_cost,Suzano,2026Q3,2026Q3,160.6901,825.4009,BRL,5.1366,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.04,2.99
+pulp_avg_price,Suzano,2019Q1,2019Q1,705.0,705.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
+pulp_avg_price,Suzano,2019Q2,2019Q2,628.0,628.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-10.92,
+pulp_avg_price,Suzano,2019Q3,2019Q3,527.0,527.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-16.08,
+pulp_avg_price,Suzano,2019Q4,2019Q4,469.0,469.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-11.01,
+pulp_avg_price,Suzano,2020Q1,2020Q1,462.0,462.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.49,-34.47
+pulp_avg_price,Suzano,2020Q2,2020Q2,466.0,466.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.87,-25.8
+pulp_avg_price,Suzano,2020Q3,2020Q3,454.0,454.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.58,-13.85
+pulp_avg_price,Suzano,2020Q4,2020Q4,455.0,455.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.22,-2.99
+pulp_avg_price,Suzano,2021Q1,2021Q1,523.0,523.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,14.95,13.2
+pulp_avg_price,Suzano,2021Q2,2021Q2,628.0,628.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,20.08,34.76
+pulp_avg_price,Suzano,2021Q3,2021Q3,651.0,651.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,3.66,43.39
+pulp_avg_price,Suzano,2021Q4,2021Q4,630.0,630.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.23,38.46
+pulp_avg_price,Suzano,2022Q1,2022Q1,641.0,641.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.75,22.56
+pulp_avg_price,Suzano,2022Q2,2022Q2,726.0,726.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,13.26,15.61
+pulp_avg_price,Suzano,2022Q3,2022Q3,812.0,812.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,11.85,24.73
+pulp_avg_price,Suzano,2022Q4,2022Q4,826.0,826.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,1.72,31.11
+pulp_avg_price,Suzano,2023Q1,2023Q1,721.0,721.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-12.71,12.48
+pulp_avg_price,Suzano,2023Q2,2023Q2,571.0,571.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-20.8,-21.35
+pulp_avg_price,Suzano,2023Q3,2023Q3,544.0,544.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-4.73,-33.0
+pulp_avg_price,Suzano,2023Q4,2023Q4,568.0,568.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.41,-31.23
+pulp_avg_price,Suzano,2024Q1,2024Q1,619.0,619.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,8.98,-14.15
+pulp_avg_price,Suzano,2024Q2,2024Q2,696.0,696.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,12.44,21.89
+pulp_avg_price,Suzano,2024Q3,2024Q3,671.0,671.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-3.59,23.35
+pulp_avg_price,Suzano,2024Q4,2024Q4,584.0,584.0,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-12.97,2.82
+pulp_avg_price,Suzano,2025Q1,2025Q1,554.752,554.752,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-5.01,-10.38
+pulp_avg_price,Suzano,2025Q2,2025Q2,555.8256,555.8256,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,0.19,-20.14
+pulp_avg_price,Suzano,2025Q3,2025Q3,524.9524,524.9524,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-5.55,-21.77
+pulp_avg_price,Suzano,2025Q4,2025Q4,536.2485,536.2485,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,2.15,-8.18
+pulp_avg_price,Suzano,2026Q1,2026Q1,558.6087,558.6087,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,4.17,0.7
+pulp_avg_price,Suzano,2026Q2,2026Q2,597.6167,597.6167,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,6.98,7.52
+pulp_avg_price,Suzano,2026Q3,2026Q3,588.3161,588.3161,USD,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-1.56,12.07
+pulp_cash_cost_bskp,CMPC,2025Q3,2025Q3,381.0,381.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
+pulp_cash_cost_bskp,CMPC,2026Q2,2026Q2,419.0,419.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,,
+pulp_cash_cost_bskp,CMPC,2026Q3,2026Q3,409.0,409.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,16,-2.39,7.35

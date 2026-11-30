@@ -1,0 +1,5 @@
+id,facility_id,period,shutdown_type,line,description
+2,4,2026Q2,unplanned,Línea 2,Parada no programada de planta (PNP)
+3,1,2026Q2,planned,,Parada general de planta; elevó el cash cost BSKP del 2T26
+1,2,2026Q3,planned,Línea 2,Parada general de planta (PGP); redujo la producción de BHKP 1% t/t
+4,26,2025Q3,planned,L3,Parada anual programada de mantenimiento (afectó la producción del 3T25)

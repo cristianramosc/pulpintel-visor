@@ -1,0 +1,8 @@
+id,project_id,as_of,status,progress_pct,capex,capex_currency,expected_startup_label,note,document,page,source_url
+3,3,2026-09-30,under_construction,92,,,Primer panel entre última semana de nov. y 10-dic-2026; siding a fines de enero 2027,Registro inicial,ARAUCO — Press Release 3T 2026,18,
+2,2,2026-09-30,under_construction,93,,,Primer panel a fines de enero 2027,Registro inicial,ARAUCO — Press Release 3T 2026,18,
+1,1,2026-09-30,under_construction,81.1,4.6,USD,4T 2027,Registro inicial,ARAUCO — Press Release 3T 2026,16,https://sucuriu.arauco.com/
+7,7,2026-09-30,approved,,,,,Registro inicial,Suzano — Earnings Release 3Q26,33,
+6,6,2026-09-30,approved,,,,,Registro inicial,Suzano — Earnings Release 3Q26,33,
+4,4,2026-11-06,permitting,,,,,Registro inicial,CMPC — Informe Financiero 3T26,9,
+5,5,2026-09-30,approved,,,,,Registro inicial,CMPC — Informe Financiero 3T26,8,

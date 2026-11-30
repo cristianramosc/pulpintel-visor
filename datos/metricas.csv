@@ -1,0 +1,24 @@
+id,code,name,kind,nature,category,unit,formula,description,higher_is_better
+1,revenue,Revenue / Net Sales,financial,flow,income,{ccy} m,,Ingresos o ventas netas según reporte de la empresa.,True
+2,ebitda,EBITDA (reported),financial,flow,profitability,{ccy} m,,"EBITDA tal como lo informa la empresa, sin ajustes.",True
+3,adjusted_ebitda,Adjusted EBITDA,financial,flow,profitability,{ccy} m,,EBITDA ajustado por partidas que la empresa considera no recurrentes. La definición varía por empresa.,True
+4,comparable_ebitda,Comparable EBITDA,financial,flow,profitability,{ccy} m,,"Término usado por algunas empresas nórdicas (p. ej. UPM, Stora Enso). No es idéntico a Adjusted EBITDA.",True
+5,ebitda_margin,EBITDA Margin,financial,ratio,profitability,%,ratio:ebitda:revenue,"EBITDA (reported) / Revenue. Si no está reportado, se calcula.",True
+6,adjusted_ebitda_margin,Adjusted EBITDA Margin,financial,ratio,profitability,%,ratio:adjusted_ebitda:revenue,"Adjusted EBITDA / Revenue. Si no está reportado, se calcula.",True
+7,capex,CAPEX,financial,flow,investment,{ccy} m,,Inversión en activo fijo del período.,True
+22,comparable_ebitda_margin,Comparable EBITDA Margin,financial,ratio,profitability,%,ratio:comparable_ebitda:revenue,"Comparable EBITDA / Revenue (término de UPM y Stora Enso). Si no está reportado, se calcula.",True
+8,net_financial_debt,Net Financial Debt,financial,stock,balance,{ccy} m,,Deuda financiera neta al cierre del período.,False
+9,total_assets,Total Assets,financial,stock,balance,{ccy} m,,,True
+10,total_liabilities,Total Liabilities,financial,stock,balance,{ccy} m,,,False
+23,net_debt_to_ebitda,Net Debt / EBITDA (LTM),financial,ratio,balance,x,ltm_ratio:net_financial_debt:adjusted_ebitda|comparable_ebitda|ebitda,"Apalancamiento. Deuda financiera neta al cierre / suma del EBITDA de los últimos 4 trimestres, ambos en moneda de reporte. Usa Adjusted EBITDA, o Comparable o EBITDA reportado si la empresa no informa el primero. Si no está reportado, se calcula y solo cuando hay 4 trimestres seguidos. Puede diferir del apalancamiento que publica cada empresa (p. ej. calculado en dólares).",False
+11,total_equity,Total Equity,financial,stock,balance,{ccy} m,,,True
+12,pulp_production,Pulp production,operational,flow,pulp,kt,,,True
+13,pulp_sales,Pulp sales volume,operational,flow,pulp,kt,,,True
+14,pulp_capacity,Pulp installed capacity,operational,stock,pulp,kt/año,,Capacidad nominal anual al cierre del período.,True
+15,paper_production,Paper production,operational,flow,paper,kt,,,True
+16,packaging_production,Packaging production,operational,flow,packaging,kt,,,True
+17,pulp_cash_cost,Pulp cash cost (hardwood / BHKP),operational,flow,pulp,{ccy}/t,,Costo caja de producción de celulosa de fibra corta. Las empresas difieren en qué incluyen (p. ej. con o sin paradas).,False
+18,pulp_avg_price,Average pulp net price,operational,flow,pulp,{ccy}/t,,,True
+21,pulp_cash_cost_bskp,Pulp cash cost (softwood / BSKP),operational,flow,pulp,{ccy}/t,,Costo caja de producción de celulosa de fibra larga.,False
+19,capacity_utilization,Pulp capacity utilization,operational,ratio,operations,%,annualized_ratio:pulp_production:pulp_capacity,"Producción de celulosa del período / capacidad anual prorrateada a los días del período. Si no está reportada, se calcula.",True
+20,maintenance_downtime,Maintenance downtime,operational,flow,operations,días,,Días de parada programada de mantenimiento en el período.,False

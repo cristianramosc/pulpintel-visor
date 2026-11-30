@@ -1,0 +1,20 @@
+metric,name,kind,category,unit,growth_unit,higher_is_better,description,fx_rate_type,scenario
+revenue,Revenue / Net Sales,financial,income,USD m,%,True,Ingresos o ventas netas según reporte de la empresa.,average,Base
+ebitda,EBITDA (reported),financial,profitability,USD m,%,True,"EBITDA tal como lo informa la empresa, sin ajustes.",average,Base
+adjusted_ebitda,Adjusted EBITDA,financial,profitability,USD m,%,True,EBITDA ajustado por partidas que la empresa considera no recurrentes. La definición varía por empresa.,average,Base
+comparable_ebitda,Comparable EBITDA,financial,profitability,USD m,%,True,"Término usado por algunas empresas nórdicas (p. ej. UPM, Stora Enso). No es idéntico a Adjusted EBITDA.",average,Base
+ebitda_margin,EBITDA Margin,financial,profitability,%,pp,True,"EBITDA (reported) / Revenue. Si no está reportado, se calcula.",,
+adjusted_ebitda_margin,Adjusted EBITDA Margin,financial,profitability,%,pp,True,"Adjusted EBITDA / Revenue. Si no está reportado, se calcula.",,
+capex,CAPEX,financial,investment,USD m,%,True,Inversión en activo fijo del período.,average,Base
+comparable_ebitda_margin,Comparable EBITDA Margin,financial,profitability,%,pp,True,"Comparable EBITDA / Revenue (término de UPM y Stora Enso). Si no está reportado, se calcula.",,
+net_financial_debt,Net Financial Debt,financial,balance,USD m,%,False,Deuda financiera neta al cierre del período.,closing,Base
+total_assets,Total Assets,financial,balance,USD m,%,True,,closing,Base
+total_liabilities,Total Liabilities,financial,balance,USD m,%,False,,closing,Base
+net_debt_to_ebitda,Net Debt / EBITDA (LTM),financial,balance,x,x,False,"Apalancamiento. Deuda financiera neta al cierre / suma del EBITDA de los últimos 4 trimestres, ambos en moneda de reporte. Usa Adjusted EBITDA, o Comparable o EBITDA reportado si la empresa no informa el primero. Si no está reportado, se calcula y solo cuando hay 4 trimestres seguidos. Puede diferir del apalancamiento que publica cada empresa (p. ej. calculado en dólares).",,
+total_equity,Total Equity,financial,balance,USD m,%,True,,closing,Base
+pulp_production,Pulp production,operational,pulp,kt,%,True,,,
+pulp_sales,Pulp sales volume,operational,pulp,kt,%,True,,,
+paper_production,Paper production,operational,paper,kt,%,True,,,
+pulp_cash_cost,Pulp cash cost (hardwood / BHKP),operational,pulp,USD/t,%,False,Costo caja de producción de celulosa de fibra corta. Las empresas difieren en qué incluyen (p. ej. con o sin paradas).,average,Base
+pulp_avg_price,Average pulp net price,operational,pulp,USD/t,%,True,,average,Base
+pulp_cash_cost_bskp,Pulp cash cost (softwood / BSKP),operational,pulp,USD/t,%,False,Costo caja de producción de celulosa de fibra larga.,average,Base

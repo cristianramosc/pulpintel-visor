@@ -1,0 +1,1929 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+@font-face { font-family: "Plus Jakarta Sans Variable"; src: url("_blob/68b2c34543c4e439345f1607276db973") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+#dash-root { --dash-gutter: 0; }
+/* Copia del sistema visual de la app local: barra lateral verde bosque, acento lima, tarjetas muy redondeadas. */
+.pi {
+  --shell: #eceee9; --surface: #ffffff; --surface2: #f7f8f5; --fg: #0f172a; --text2: #475569; --muted: #64748b; --faint: #94a3b8;
+  --line: rgba(0,0,0,.05); --line2: rgba(0,0,0,.10); --tint: rgba(0,0,0,.04); --grid: #e2e8f0; --cursor: #cbd5e1;
+  --side: #0b2210; --brand: #215c27; --brand-ink: #1a4a20; --brand-deep: #133619; --brand-950: #0b2210; --brand-600: #2c7330;
+  --accent: #cdee94; --accent-200: #e3f6c2; --accent-400: #b5e06d;
+  --barfill: #215c27; --barmuted: #cbd5e1;
+  --good-bg: #e3f6c2; --good-fg: #1a4a20; --bad-bg: #ffe4e6; --bad-fg: #be123c;
+  --amber-bg: #fffbeb; --amber-line: #fde68a; --amber-fg: #78350f;
+  --review-bg: #cdee94; --review-fg: #0b2210; --review-tile: rgba(255,255,255,.45); --review-tile-h: rgba(255,255,255,.7); --review-chip-bg: #0b2210; --review-chip-fg: #cdee94; --review-star: rgba(255,255,255,.3);
+  --primary-bg: #1a4a20; --primary-fg: #ffffff; --primary-h: #215c27;
+  --hero-glow: rgba(227,246,194,.5); --cal: #2c7330; --link: #2c7330;
+  --pick-on-bg: #e3f6c2; --pick-on-line: #cdee94; --pick-on-fg: #133619;
+  --seg-on-bg: #133619; --seg-on-fg: #cdee94;
+  --def-bg: #f8fafc; --strong: #334155;
+  --pend-bg: #fef3c7; --pend-fg: #92400e; --soft-bg: #f1f5f9; --row-sel: #f2f8ef; --row-hover: #f8fafc;
+  --card-shadow: 0 1px 2px rgb(16 24 16 / .04), 0 12px 32px -18px rgb(16 24 16 / .18);
+  --card-shadow-h: 0 2px 4px rgb(16 24 16 / .05), 0 20px 40px -18px rgb(16 24 16 / .25);
+  --ps-slate-bg: #f1f5f9; --ps-slate-fg: #334155; --ps-violet-bg: #ede9fe; --ps-violet-fg: #5b21b6; --ps-sky-bg: #e0f2fe; --ps-sky-fg: #075985;
+  --ps-amber-bg: #fef3c7; --ps-amber-fg: #92400e; --ps-orange-bg: #ffedd5; --ps-orange-fg: #9a3412; --ps-emerald-bg: #d1fae5; --ps-emerald-fg: #065f46;
+  --ps-rose-bg: #ffe4e6; --ps-rose-fg: #9f1239; --progress-track: #e2e8f0;
+  --sky-bg: #f0f9ff; --sky-line: #bae6fd; --sky-fg: #0c4a6e; --bad-line: #fda4af; --mark-bg: #fde68a;
+  --tab-on-bg: #ffffff; --tab-on-fg: #0f172a;
+  color-scheme: light;
+}
+.pi.dark { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+  --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
+  --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
+  --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
+  --amber-bg: rgba(69,26,3,.3); --amber-line: rgba(120,53,15,.6); --amber-fg: #fde68a;
+  --review-bg: #133619; --review-fg: #e3f6c2; --review-tile: rgba(255,255,255,.06); --review-tile-h: rgba(255,255,255,.1); --review-chip-bg: #cdee94; --review-chip-fg: #0b2210; --review-star: rgba(255,255,255,.05);
+  --primary-bg: #b5e06d; --primary-fg: #0b2210; --primary-h: #cdee94;
+  --hero-glow: rgba(147,197,72,.1); --cal: #b5e06d; --link: #b5e06d;
+  --pick-on-bg: rgba(19,54,25,.7); --pick-on-line: #215c27; --pick-on-fg: #e3f6c2;
+  --seg-on-bg: #cdee94; --seg-on-fg: #0b2210;
+  --def-bg: rgba(255,255,255,.04); --strong: #e2e8f0;
+  --pend-bg: rgba(120,53,15,.5); --pend-fg: #fde68a; --soft-bg: #1a231b; --row-sel: #1a231b; --row-hover: rgba(255,255,255,.04);
+  --card-shadow: none; --card-shadow-h: none;
+  --ps-slate-bg: #1e293b; --ps-slate-fg: #e2e8f0; --ps-violet-bg: rgba(76,29,149,.5); --ps-violet-fg: #ddd6fe; --ps-sky-bg: rgba(12,74,110,.5); --ps-sky-fg: #bae6fd;
+  --ps-amber-bg: rgba(120,53,15,.5); --ps-amber-fg: #fde68a; --ps-orange-bg: rgba(124,45,18,.5); --ps-orange-fg: #fed7aa; --ps-emerald-bg: rgba(6,78,59,.5); --ps-emerald-fg: #a7f3d0;
+  --ps-rose-bg: rgba(136,19,55,.5); --ps-rose-fg: #fecdd3; --progress-track: #334155;
+  --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
+  --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
+  color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+  --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
+  --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
+  --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
+  --amber-bg: rgba(69,26,3,.3); --amber-line: rgba(120,53,15,.6); --amber-fg: #fde68a;
+  --review-bg: #133619; --review-fg: #e3f6c2; --review-tile: rgba(255,255,255,.06); --review-tile-h: rgba(255,255,255,.1); --review-chip-bg: #cdee94; --review-chip-fg: #0b2210; --review-star: rgba(255,255,255,.05);
+  --primary-bg: #b5e06d; --primary-fg: #0b2210; --primary-h: #cdee94;
+  --hero-glow: rgba(147,197,72,.1); --cal: #b5e06d; --link: #b5e06d;
+  --pick-on-bg: rgba(19,54,25,.7); --pick-on-line: #215c27; --pick-on-fg: #e3f6c2;
+  --seg-on-bg: #cdee94; --seg-on-fg: #0b2210;
+  --def-bg: rgba(255,255,255,.04); --strong: #e2e8f0;
+  --pend-bg: rgba(120,53,15,.5); --pend-fg: #fde68a; --soft-bg: #1a231b; --row-sel: #1a231b; --row-hover: rgba(255,255,255,.04);
+  --card-shadow: none; --card-shadow-h: none;
+  --ps-slate-bg: #1e293b; --ps-slate-fg: #e2e8f0; --ps-violet-bg: rgba(76,29,149,.5); --ps-violet-fg: #ddd6fe; --ps-sky-bg: rgba(12,74,110,.5); --ps-sky-fg: #bae6fd;
+  --ps-amber-bg: rgba(120,53,15,.5); --ps-amber-fg: #fde68a; --ps-orange-bg: rgba(124,45,18,.5); --ps-orange-fg: #fed7aa; --ps-emerald-bg: rgba(6,78,59,.5); --ps-emerald-fg: #a7f3d0;
+  --ps-rose-bg: rgba(136,19,55,.5); --ps-rose-fg: #fecdd3; --progress-track: #334155;
+  --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
+  --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
+  color-scheme: dark; } }
+:root[data-theme="dark"] .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+  --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
+  --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
+  --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
+  --amber-bg: rgba(69,26,3,.3); --amber-line: rgba(120,53,15,.6); --amber-fg: #fde68a;
+  --review-bg: #133619; --review-fg: #e3f6c2; --review-tile: rgba(255,255,255,.06); --review-tile-h: rgba(255,255,255,.1); --review-chip-bg: #cdee94; --review-chip-fg: #0b2210; --review-star: rgba(255,255,255,.05);
+  --primary-bg: #b5e06d; --primary-fg: #0b2210; --primary-h: #cdee94;
+  --hero-glow: rgba(147,197,72,.1); --cal: #b5e06d; --link: #b5e06d;
+  --pick-on-bg: rgba(19,54,25,.7); --pick-on-line: #215c27; --pick-on-fg: #e3f6c2;
+  --seg-on-bg: #cdee94; --seg-on-fg: #0b2210;
+  --def-bg: rgba(255,255,255,.04); --strong: #e2e8f0;
+  --pend-bg: rgba(120,53,15,.5); --pend-fg: #fde68a; --soft-bg: #1a231b; --row-sel: #1a231b; --row-hover: rgba(255,255,255,.04);
+  --card-shadow: none; --card-shadow-h: none;
+  --ps-slate-bg: #1e293b; --ps-slate-fg: #e2e8f0; --ps-violet-bg: rgba(76,29,149,.5); --ps-violet-fg: #ddd6fe; --ps-sky-bg: rgba(12,74,110,.5); --ps-sky-fg: #bae6fd;
+  --ps-amber-bg: rgba(120,53,15,.5); --ps-amber-fg: #fde68a; --ps-orange-bg: rgba(124,45,18,.5); --ps-orange-fg: #fed7aa; --ps-emerald-bg: rgba(6,78,59,.5); --ps-emerald-fg: #a7f3d0;
+  --ps-rose-bg: rgba(136,19,55,.5); --ps-rose-fg: #fecdd3; --progress-track: #334155;
+  --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
+  --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
+  color-scheme: dark; }
+
+.pi { background: var(--shell); color: var(--fg); font-family: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-feature-settings: "tnum" 1, "ss01" 1; -webkit-font-smoothing: antialiased; font-size: 14px; line-height: 1.5;
+  display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100vh; position: relative; padding: 12px max(12px, env(safe-area-inset-right, 0px)) 12px max(12px, env(safe-area-inset-left, 0px)); }
+.pi *, .pi *::before, .pi *::after { box-sizing: border-box; }
+.pi [hidden], .pi[hidden] { display: none !important; }
+.pi button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.pi h1, .pi h2, .pi h3, .pi p, .pi ul, .pi dl, .pi dd { margin: 0; }
+.pi ul { padding: 0; list-style: none; }
+.pi .ic { width: 16px; height: 16px; flex-shrink: 0; display: block; }
+.pi ::selection { background: var(--accent); color: var(--brand-deep); }
+.pi button:focus-visible, .pi select:focus-visible { outline: 2px solid var(--accent-400); outline-offset: 2px; }
+
+/* Barra lateral */
+.pi-side { display: none; flex-direction: column; background: var(--side); border-radius: 2rem; padding-bottom: 24px; box-shadow: 0 24px 48px -24px rgb(11 34 16 / .6); overflow-y: auto; }
+.pi-brand { display: flex; align-items: center; gap: 12px; padding: 28px 24px 24px; }
+.pi-logo { width: 40px; height: 40px; border-radius: 16px; background: #cdee94; color: #0b2210; display: grid; place-items: center; box-shadow: 0 8px 20px -8px rgb(205 238 148 / .7); }
+.pi-logo svg { width: 20px; height: 20px; }
+.pi-brand-name { font-size: 15px; font-weight: 700; letter-spacing: -.01em; color: #fff; }
+.pi-brand-sub { font-size: 11px; color: rgba(255,255,255,.45); }
+.pi-nav { display: flex; flex-direction: column; gap: 20px; padding: 0 12px; }
+.pi-nav-group-label { margin-bottom: 6px; padding: 0 12px; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: rgba(255,255,255,.35); }
+.pi-nav-list { display: flex; flex-direction: column; gap: 2px; }
+.pi .pi-nav-item { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border-radius: 999px; padding: 10px 12px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,.7); transition: background .3s, color .3s, box-shadow .3s; }
+.pi .pi-nav-item:hover { background: rgba(255,255,255,.07); color: #fff; }
+.pi-nav-ic { width: 28px; height: 28px; border-radius: 999px; display: grid; place-items: center; background: rgba(255,255,255,.06); flex-shrink: 0; transition: background .3s; }
+.pi-nav-ic .ic { width: 14px; height: 14px; }
+.pi-nav-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pi-nav-badge { margin-left: auto; border-radius: 999px; padding: 2px 8px; font-size: 10px; font-weight: 600; background: rgba(255,255,255,.1); color: rgba(255,255,255,.8); }
+.pi-nav-badge:empty { display: none; }
+.pi .pi-nav-item.is-active { background: #cdee94; color: #0b2210; box-shadow: 0 8px 20px -10px rgb(205 238 148 / .8); }
+.pi .pi-nav-item.is-active .pi-nav-ic { background: #133619; color: #cdee94; }
+.pi .pi-nav-item.is-active .pi-nav-badge { background: rgba(19,54,25,.1); color: #0b2210; }
+.pi-side-foot { margin-top: auto; padding: 24px 24px 0; font-size: 11px; color: rgba(255,255,255,.35); }
+.pi-backdrop { display: none; }
+.pi.menu-open .pi-backdrop { display: block; position: absolute; inset: 0; background: rgba(0,0,0,.4); z-index: 40; border-radius: 0; }
+.pi.menu-open .pi-side { display: flex; position: absolute; top: 12px; left: 12px; width: 18rem; max-width: calc(100% - 24px); z-index: 50; max-height: calc(100vh - 24px); }
+.pi-side-close { display: none; }
+.pi.menu-open .pi-side-close { display: grid; position: absolute; top: 30px; right: 16px; color: rgba(255,255,255,.7); width: 32px; height: 32px; place-items: center; }
+
+/* Zona principal */
+.pi-main { min-width: 0; width: 100%; max-width: 1440px; margin: 0 auto; padding: 4px 4px 64px; }
+.pi-top { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.pi-crumb { min-width: 0; }
+.pi-crumb-group { font-size: 12px; color: var(--muted); }
+.pi-crumb-label { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pi-top-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.pi-cal { display: none; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line2); background: var(--surface); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pi-cal .ic { width: 14px; height: 14px; color: var(--cal); }
+.pi-cal strong { font-weight: 700; }
+
+/* Componentes */
+.pi-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; transition: all .2s; text-decoration: none; }
+.pi-btn:active { transform: scale(.97); }
+.pi .pi-btn-primary { background: var(--primary-bg); color: var(--primary-fg); box-shadow: 0 6px 16px -8px rgb(26 74 32 / .7); }
+.pi .pi-btn-primary:hover { background: var(--primary-h); }
+.pi .pi-btn-ghost { border: 1px solid var(--line2); background: var(--surface); color: var(--text2); }
+.pi .pi-btn-ghost:hover { border-color: rgba(0,0,0,.2); background: var(--surface2); }
+.pi-btn-sm { height: 32px; padding: 0 12px; font-size: 12px; }
+.pi-icon-btn { width: 40px; padding: 0; }
+.pi-chip { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; }
+.pi-chip .ic { width: 12px; height: 12px; }
+.pi-chip-good { background: var(--good-bg); color: var(--good-fg); }
+.pi-chip-bad { background: var(--bad-bg); color: var(--bad-fg); }
+.pi-chip-none { background: var(--tint); color: var(--faint); }
+.pi-card { border-radius: 1.75rem; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--card-shadow); transition: box-shadow .3s, transform .3s; min-width: 0; }
+.pi-card-hover:hover { transform: translateY(-2px); box-shadow: var(--card-shadow-h); }
+.pi-ph { margin-bottom: 32px; max-width: 48rem; }
+.pi-h1 { font-size: 28px; font-weight: 700; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
+.pi-sub { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.pi-ct { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.pi-ct-ic { width: 40px; height: 40px; border-radius: 999px; border: 1px solid rgba(0,0,0,.06); display: grid; place-items: center; color: var(--text2); flex-shrink: 0; }
+.pi-ct-title { font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pi-ct-hint { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pi-ct > div { min-width: 0; }
+.pi-ct .pi-btn { margin-left: auto; }
+.pi-label { display: block; margin-bottom: 6px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.pi-input { height: 44px; width: 100%; border-radius: 12px; border: 1px solid var(--line2); background-color: var(--surface); color: var(--fg); padding: 0 40px 0 14px; font: inherit; font-size: 14px; outline: none; appearance: none; -webkit-appearance: none; text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%2364748b'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z' clip-rule='evenodd'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right .85rem center; background-size: 1.1rem; transition: border-color .2s, box-shadow .2s; }
+.pi-input:focus { border-color: #3f8a3a; box-shadow: 0 0 0 4px rgb(205 238 148 / .5); }
+.pi-input:disabled { opacity: .5; }
+.pi-note { display: flex; align-items: flex-start; gap: 12px; border-radius: 16px; border: 1px solid var(--amber-line); background: var(--amber-bg); color: var(--amber-fg); padding: 14px 20px; font-size: 14px; line-height: 1.6; margin-bottom: 24px; }
+.pi-warn { display: block; }
+.pi-warn summary { min-width: 0; display: flex; align-items: center; gap: 12px; cursor: pointer; list-style: none; }
+.pi-warn summary::-webkit-details-marker { display: none; }
+.pi-warn summary > span { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pi-warn .chev { transition: transform .3s; }
+.pi-warn[open] .chev { transform: rotate(180deg); }
+.pi-warn ul { list-style: disc; margin-top: 12px; padding-left: 48px; display: flex; flex-direction: column; gap: 4px; }
+.pi-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 64px 32px; text-align: center; }
+.pi-empty-ic { width: 48px; height: 48px; border-radius: 999px; display: grid; place-items: center; background: var(--good-bg); color: var(--good-fg); }
+.pi-empty-ic .ic { width: 20px; height: 20px; }
+.pi-empty-title { font-size: 16px; font-weight: 600; }
+.pi-empty-text { max-width: 28rem; font-size: 14px; line-height: 1.6; color: var(--muted); }
+.pi-foot { font-size: 12px; color: var(--faint); }
+.pi-loading { padding: 80px 0; text-align: center; font-size: 14px; color: var(--muted); }
+
+/* Overview */
+.pi-stack { display: grid; gap: 24px; }
+.ov-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.ov-hero { position: relative; overflow: hidden; padding: 28px; }
+.ov-glow { position: absolute; right: -64px; top: -80px; width: 256px; height: 256px; border-radius: 999px; background: var(--hero-glow); filter: blur(48px); pointer-events: none; }
+.ov-hero > *:not(.ov-glow) { position: relative; }
+.ov-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ov-chip-latest { height: 32px; padding: 0 12px; background: #133619; color: #cdee94; }
+.ov-chip-soft { height: 32px; padding: 0 12px; background: var(--tint); color: var(--text2); }
+.ov-kicker { margin-top: 32px; font-size: 14px; color: var(--muted); }
+.ov-big { margin-top: 4px; display: flex; align-items: baseline; gap: 12px; }
+.ov-big-num { font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.ov-big-num small { margin-right: 8px; font-size: .55em; font-weight: 600; color: var(--faint); letter-spacing: 0; }
+.ov-big-unit { font-size: 18px; font-weight: 600; color: var(--faint); }
+.ov-split { margin-top: 28px; }
+.ov-split-bar { display: flex; height: 12px; width: 100%; gap: 4px; overflow: hidden; border-radius: 999px; }
+.ov-split-bar > div { height: 100%; border-radius: 999px; }
+.ov-split-legend { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 12px; color: var(--muted); }
+.ov-split-legend > span { display: flex; align-items: center; gap: 6px; }
+.ov-split-legend i { width: 8px; height: 8px; border-radius: 999px; display: inline-block; }
+.ov-split-legend strong { font-weight: 600; color: var(--strong); }
+.ov-actions { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ov-arrow { margin-left: auto; width: 56px; height: 56px; border-radius: 999px; background: #cdee94; color: #0b2210; display: none; place-items: center; transition: transform .3s, background .3s; }
+.ov-arrow .ic { width: 24px; height: 24px; }
+.ov-arrow:hover { transform: rotate(45deg); background: #b5e06d; }
+.ov-note { margin-top: 20px; font-size: 12px; color: var(--faint); }
+.ov-review { position: relative; overflow: hidden; border-radius: 1.75rem; background: var(--review-bg); color: var(--review-fg); padding: 28px; box-shadow: 0 20px 40px -24px rgb(147 197 72 / .9); }
+.ov-star { position: absolute; right: -40px; top: -40px; width: 192px; height: 192px; color: var(--review-star); pointer-events: none; }
+.ov-review > *:not(.ov-star) { position: relative; }
+.ov-review-chip { height: 32px; padding: 0 12px; background: var(--review-chip-bg); color: var(--review-chip-fg); }
+.ov-review-label { margin-top: 24px; font-size: 14px; opacity: .7; }
+.ov-review-num { margin-top: 4px; font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.ov-tiles { margin-top: 24px; display: grid; gap: 10px; }
+.pi .ov-tile { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border-radius: 16px; background: var(--review-tile); padding: 12px 16px; font-size: 14px; transition: background .2s; }
+.pi .ov-tile:hover { background: var(--review-tile-h); }
+.ov-tile > span { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ov-tile strong { font-variant-numeric: tabular-nums; }
+.ov-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.ov-card { display: flex; flex-direction: column; padding: 24px; }
+.ov-list { display: flex; flex-direction: column; gap: 20px; min-height: 120px; }
+.ov-row-top { margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ov-row-name { display: flex; min-width: 0; align-items: center; gap: 8px; font-size: 14px; color: var(--text2); }
+.ov-row-name i { width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; }
+.ov-row-name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ov-row-val { display: flex; align-items: center; gap: 8px; }
+.ov-row-val > span:first-child { font-size: 18px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.pi-track { height: 8px; width: 100%; overflow: hidden; border-radius: 999px; background: var(--tint); }
+.pi-fill { height: 100%; border-radius: 999px; width: 0; transition: width .9s cubic-bezier(.22,1,.36,1); }
+.ov-nodata { padding: 24px 0; font-size: 14px; color: var(--faint); }
+.ov-warns { padding: 16px 24px; font-size: 14px; }
+.ov-warns summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; color: var(--muted); }
+.ov-warns summary::-webkit-details-marker { display: none; }
+.ov-warns .chev { transition: transform .3s; }
+.ov-warns[open] .chev { transform: rotate(180deg); }
+.ov-warns ul { list-style: disc; margin-top: 12px; padding-left: 24px; display: flex; flex-direction: column; gap: 4px; color: var(--text2); }
+
+/* Benchmarking */
+.bm-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 20px; margin-bottom: 24px; }
+.bm-span2 { grid-column: span 2; }
+.bm-full { grid-column: 1 / -1; }
+.bm-pick-head { margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; }
+.bm-pick-head .pi-label { margin-bottom: 0; }
+.bm-pick-links { display: flex; gap: 8px; font-size: 12px; }
+.pi .bm-pick-links button:first-child { color: var(--link); }
+.pi .bm-pick-links button:last-child { color: var(--muted); }
+.pi .bm-pick-links button:hover { text-decoration: underline; }
+.bm-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pi .bm-chipbtn { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; border: 1px solid var(--line2); background: var(--surface); padding: 6px 12px; font-size: 12px; font-weight: 500; color: var(--text2); transition: all .2s; }
+.pi .bm-chipbtn:hover { border-color: rgba(0,0,0,.25); }
+.pi .bm-chipbtn.on { border-color: var(--pick-on-line); background: var(--pick-on-bg); color: var(--pick-on-fg); }
+.bm-chipbtn i { width: 8px; height: 8px; border-radius: 999px; }
+.bm-desc { margin: -12px 0 16px; font-size: 12px; color: var(--muted); }
+.bm-desc:empty { display: none; }
+.bm-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.bm-chartcard { padding: 24px; }
+.bm-chart-title { margin-bottom: 12px; font-size: 14px; font-weight: 500; }
+.bm-chart-title span { color: var(--faint); }
+.bm-trend { position: relative; min-height: 340px; }
+.bm-rank { position: relative; min-height: 160px; }
+.pi svg text { font-family: inherit; }
+.bm-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; font-size: 12px; margin-top: 4px; }
+.bm-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.pi-tip { position: absolute; z-index: 5; pointer-events: none; max-width: 20rem; border-radius: 12px; border: 1px solid rgba(0,0,0,.06); background: var(--surface); padding: 12px; font-size: 12px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1); }
+.pi-tip-h { margin-bottom: 8px; font-weight: 600; }
+.pi-tip-row { margin-bottom: 6px; }
+.pi-tip-row:last-child { margin-bottom: 0; }
+.pi-tip-main { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.pi-tip-main > span:first-child { display: flex; align-items: center; gap: 6px; }
+.pi-tip-main i { width: 8px; height: 8px; border-radius: 999px; }
+.pi-tip-main b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.pi-tip-sub { padding-left: 14px; color: var(--muted); }
+.bm-tablecard { margin-top: 24px; overflow: hidden; }
+.bm-tablehead { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid rgba(0,0,0,.06); padding: 12px 16px; }
+.bm-tablehead > span { font-size: 14px; font-weight: 500; }
+.bm-seg { display: flex; border-radius: 999px; background: var(--tint); padding: 4px; font-size: 12px; }
+.pi .bm-seg button { border-radius: 999px; padding: 6px 12px; color: var(--muted); transition: all .3s; }
+.pi .bm-seg button.on { background: var(--seg-on-bg); color: var(--seg-on-fg); box-shadow: 0 1px 2px rgb(0 0 0 / .05); }
+.bm-scroll { overflow-x: auto; }
+.bm-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.bm-table thead { background: var(--tint); }
+.bm-table th { padding: 12px 16px; text-align: right; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
+.bm-table th:first-child { text-align: left; position: sticky; left: 0; background: var(--surface2); }
+.bm-table td { padding: 12px 16px; font-size: 14px; text-align: right; border-top: 1px solid var(--line); white-space: nowrap; }
+.bm-table td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); font-weight: 500; }
+.bm-table td:first-child i { display: inline-block; width: 8px; height: 8px; border-radius: 999px; margin-right: 8px; }
+.bm-table td.na { color: var(--cursor); }
+.bm-table td.pend { font-style: italic; }
+.bm-table sup { margin-left: 2px; }
+.sup-c { color: #0284c7; }
+.sup-e { color: #d97706; }
+.bm-tablefoot { border-top: 1px solid rgba(0,0,0,.06); padding: 8px 16px; font-size: 11px; color: var(--muted); }
+.bm-defs-card { margin-top: 24px; padding: 24px; }
+.bm-defs-title { margin-bottom: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; }
+.bm-defs-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.bm-def { border-radius: 12px; background: var(--def-bg); padding: 12px; font-size: 14px; }
+.bm-def dt { font-weight: 500; }
+.bm-def dt span { font-weight: 400; color: var(--muted); }
+.bm-def dd { margin-top: 4px; color: var(--text2); }
+.bm-def dd.src { font-size: 12px; color: var(--muted); }
+.bm-defs-missing { margin-top: 12px; font-size: 12px; color: var(--muted); }
+.bm-footnote { margin-top: 12px; font-size: 12px; color: var(--muted); }
+
+/* Companies */
+.co-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.co-ticker { font-size: 12px; color: var(--muted); }
+.co-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.co-card { padding: 24px; }
+.co-head { display: flex; align-items: center; gap: 12px; }
+.co-logo { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+.co-name { font-weight: 600; }
+.co-meta { font-size: 12px; color: var(--muted); }
+.co-segs { margin-top: 12px; font-size: 12px; color: var(--muted); }
+
+/* Global Map */
+.map-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px; margin-bottom: 24px; }
+.map-full { grid-column: 1 / -1; }
+.pi-text { padding-right: 14px; background-image: none; }
+.pi-text::placeholder { color: var(--faint); }
+.map-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.map-card { overflow: hidden; }
+.map-canvas { position: relative; height: 560px; background: #e5e7eb; overflow: hidden; user-select: none; touch-action: none; cursor: grab; }
+.map-canvas:active { cursor: grabbing; }
+.map-canvas svg { display: block; width: 100%; height: 560px; }
+.map-canvas circle { cursor: pointer; }
+.map-zoom { position: absolute; top: 10px; left: 10px; display: flex; flex-direction: column; gap: 4px; z-index: 3; border-radius: 999px; box-shadow: 0 4px 16px -6px rgb(0 0 0 / .25); }
+.pi .map-zoom button { width: 30px; height: 30px; border-radius: 999px; background: #fff; color: #333; display: grid; place-items: center; margin: 2px; }
+.pi .map-zoom button:hover { background: #f4f4f4; }
+.map-attr { position: absolute; right: 0; bottom: 0; z-index: 3; background: rgba(255,255,255,.8); color: #333; font-size: 12px; padding: 0 5px; line-height: 1.6; }
+.map-tip { position: absolute; z-index: 4; pointer-events: none; background: #fff; color: #222; border-radius: 12px; box-shadow: 0 8px 24px -8px rgb(0 0 0 / .25); padding: 6px 10px; font-size: 12px; white-space: nowrap; }
+.map-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; border-top: 1px solid rgba(0,0,0,.06); padding: 8px 16px; font-size: 12px; color: var(--muted); }
+.map-legend label, .map-legend > span { display: flex; align-items: center; gap: 6px; }
+.map-legend input { accent-color: #215c27; width: 16px; height: 16px; margin: 0; }
+.lg-proj { width: 12px; height: 12px; border-radius: 999px; border: 3px solid #475569; background: #fff; }
+.lg-exact { width: 12px; height: 12px; border-radius: 999px; background: #475569; }
+.lg-city { width: 12px; height: 12px; border-radius: 999px; border: 1px dashed #475569; background: rgba(71,85,105,.4); }
+.lg-region { width: 16px; height: 16px; border-radius: 999px; border: 1px dashed #475569; background: rgba(71,85,105,.1); }
+.map-legend .map-counts { margin-left: auto; }
+.map-detail { padding: 24px; min-width: 0; }
+.md-empty { font-size: 14px; color: var(--muted); }
+.md-stack { display: flex; flex-direction: column; gap: 16px; }
+.md-title { display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 600; }
+.md-title i { width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; }
+.md-sub { font-size: 14px; color: var(--muted); }
+.md-chips { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.pi-badge-pend { background: var(--pend-bg); color: var(--pend-fg); }
+.pi-badge-ok { background: var(--good-bg); color: var(--good-fg); }
+.md-soft { border-radius: 999px; background: var(--soft-bg); padding: 2px 8px; font-size: 11px; }
+.md-rows > div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; font-size: 14px; border-top: 1px solid var(--line); }
+.md-rows > div:first-child { border-top: 0; }
+.md-rows > div > span:first-child { color: var(--muted); }
+.md-rows > div > span:last-child { text-align: right; }
+.md-hint { border-radius: 4px; background: var(--amber-bg); color: var(--amber-fg); padding: 8px 12px; font-size: 12px; }
+.md-notes { font-size: 12px; color: var(--text2); }
+.md-links { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.md-links a { display: flex; align-items: center; gap: 4px; color: var(--link); text-decoration: none; }
+.md-links a:hover { text-decoration: underline; }
+.md-links .ic { width: 12px; height: 12px; }
+.md-h { margin-bottom: 4px; font-size: 14px; font-weight: 500; }
+.md-list { display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
+.md-proj { display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.md-kicker { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.pi .md-proj button { text-align: left; color: var(--link); padding: 0; }
+.pi .md-proj button:hover { text-decoration: underline; }
+.map-tablecard { margin-top: 24px; overflow: hidden; }
+.map-tablehead { border-bottom: 1px solid rgba(0,0,0,.06); padding: 12px 16px; font-size: 14px; font-weight: 500; }
+.map-table { width: 100%; border-collapse: collapse; }
+.map-table thead { background: var(--tint); }
+.map-table th { padding: 12px 16px; text-align: left; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
+.map-table td { padding: 12px 16px; font-size: 14px; border-top: 1px solid var(--line); vertical-align: middle; }
+.map-table tbody tr { cursor: pointer; }
+.map-table tbody tr:hover { background: var(--row-hover); }
+.map-table tbody tr.sel { background: var(--row-sel); }
+.map-table td.nw { white-space: nowrap; }
+.map-table td.xs { font-size: 12px; }
+.map-table td.prod { font-size: 12px; color: var(--text2); min-width: 10rem; }
+.map-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.map-table td i { display: inline-block; width: 8px; height: 8px; border-radius: 999px; margin-right: 6px; }
+.map-table .faint { color: var(--faint); }
+.map-table .nopin { display: flex; align-items: center; gap: 4px; color: var(--faint); }
+.map-table .nopin .ic { width: 12px; height: 12px; }
+.map-unplaced { border-top: 1px solid rgba(0,0,0,.06); padding: 8px 16px; font-size: 12px; color: var(--muted); }
+.map-unplaced:empty { display: none; }
+
+/* ---------- Secciones de lectura (News, Documents, Data, Assistant, Settings) ---------- */
+.ro-banner { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 16px; border-radius: 12px; border: 1px solid var(--sky-line); background: var(--sky-bg); color: var(--sky-fg); padding: 8px 16px; font-size: 14px; }
+.ro-banner .ic { width: 16px; height: 16px; margin-top: 3px; flex-shrink: 0; }
+.ro-tabs { display: inline-flex; flex-wrap: wrap; max-width: 100%; gap: 4px; margin-bottom: 32px; border-radius: 999px; background: var(--tint); padding: 4px; }
+.pi .ro-tabs button { border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 500; color: var(--muted); transition: all .3s; }
+.pi .ro-tabs button:hover { color: var(--fg); }
+.pi .ro-tabs button.on { background: var(--tab-on-bg); color: var(--tab-on-fg); box-shadow: 0 2px 8px -2px rgb(0 0 0 / .15); }
+.ro-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px; margin-bottom: 24px; }
+.ro-filters .ro-full { grid-column: 1 / -1; }
+.ro-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-bottom: 16px; }
+.ro-row > div { min-width: 11rem; }
+.ro-muted { font-size: 12px; color: var(--muted); }
+.ro-link { color: var(--link); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+.ro-link:hover { text-decoration: underline; }
+.ro-link .ic { width: 12px; height: 12px; }
+.pi .ro-linkbtn { color: var(--link); font-size: 12px; display: inline-flex; align-items: center; gap: 4px; }
+.pi .ro-linkbtn:hover { text-decoration: underline; }
+.pi .ro-linkbtn .ic { width: 12px; height: 12px; }
+.ro-pill { display: inline-flex; white-space: nowrap; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 500; }
+.ro-empty { padding: 40px 16px; text-align: center; font-size: 14px; color: var(--muted); }
+.ro-list { display: flex; flex-direction: column; }
+.ro-list > * + * { border-top: 1px solid var(--line); }
+.ro-table { width: 100%; border-collapse: collapse; }
+.ro-table thead { background: var(--tint); }
+.ro-table th { padding: 12px 16px; text-align: left; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
+.ro-table td { padding: 10px 16px; font-size: 14px; border-top: 1px solid var(--line); vertical-align: top; }
+.ro-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ro-table td.nw { white-space: nowrap; }
+.ro-table td.xs { font-size: 12px; color: var(--muted); }
+.ro-table tbody tr:hover { background: var(--row-hover); }
+.ro-scroll { overflow: auto; }
+.ro-scroll.tall { max-height: 520px; }
+.ro-scroll.mid { max-height: 420px; }
+.ro-cardhead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); padding: 12px 16px; font-size: 14px; font-weight: 500; }
+.ro-cardhead .ro-right { margin-left: auto; }
+.ro-stack { display: flex; flex-direction: column; gap: 16px; }
+.nw-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.nw-card { padding: 24px; }
+.nw-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 12px; color: var(--muted); }
+.nw-meta i { width: 8px; height: 8px; border-radius: 999px; display: inline-block; margin-right: 4px; }
+.nw-title { font-weight: 500; line-height: 1.4; }
+.nw-title a { color: inherit; text-decoration: none; }
+.nw-title a:hover { color: var(--link); text-decoration: underline; }
+.nw-title .ic { width: 12px; height: 12px; vertical-align: -1px; }
+.nw-sum { margin-top: 4px; font-size: 14px; color: var(--text2); }
+.nw-foot { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.nw-note { margin-bottom: 12px; font-size: 12px; color: var(--muted); }
+.nw-note:empty { display: none; }
+.feed { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 16px; font-size: 14px; }
+.feed .ic { width: 16px; height: 16px; color: #f97316; }
+.feed.off .ic { color: var(--faint); }
+.feed-body { min-width: 0; flex: 1; }
+.feed-url { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--muted); }
+.feed-err { color: var(--bad-fg); }
+.dc-search { padding: 24px; margin-bottom: 24px; }
+.dc-form { display: flex; gap: 8px; }
+.dc-input { position: relative; flex: 1; }
+.dc-input .ic { position: absolute; left: 12px; top: 14px; width: 16px; height: 16px; color: var(--faint); }
+.dc-input input { padding-left: 36px; }
+.dc-hits { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.dc-hits:empty { display: none; }
+.dc-hit-t { font-size: 14px; font-weight: 500; }
+.dc-hit-t span { font-weight: 400; color: var(--muted); }
+.dc-hit-s { font-size: 12px; color: var(--text2); }
+.dc-hit-s mark { background: var(--mark-bg); color: inherit; border-radius: 2px; }
+.dc-doc { padding: 16px 20px; }
+.dc-doc-top { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.dc-doc-top > .ic { width: 20px; height: 20px; color: var(--faint); flex-shrink: 0; }
+.dc-doc-main { min-width: 0; flex: 1; }
+.dc-doc-title { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dc-links { margin-top: 12px; border-radius: 12px; background: var(--def-bg); padding: 12px; font-size: 12px; }
+.dc-links-row { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.dc-links .ro-muted { margin-top: 8px; }
+.dm-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; background: rgba(0,0,0,.4); padding: 8vh 16px 16px; }
+.dm-modal-card { width: 100%; max-width: 42rem; padding: 28px; }
+.dm-modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.dm-modal-head h2 { font-size: 18px; font-weight: 600; }
+.pi .dm-close .ic { width: 20px; height: 20px; color: var(--muted); }
+.dm-hist { margin: 0; padding: 0 0 0 16px; list-style: none; border-left: 1px solid var(--line2); display: flex; flex-direction: column; gap: 8px; }
+.dm-hist li { font-size: 14px; }
+.dm-hist s { color: var(--muted); }
+.dm-hist .ro-muted { font-size: 12px; }
+.dm-pend { font-style: italic; }
+.dm-metric { padding: 12px 16px; }
+.pi .dm-metric-head { display: flex; width: 100%; flex-wrap: wrap; align-items: center; gap: 4px 12px; text-align: left; color: inherit; }
+.dm-metric-head code { font-size: 12px; color: var(--muted); }
+.dm-def { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; }
+.dm-def > span:first-child { width: 7rem; flex-shrink: 0; font-weight: 500; }
+.dm-def em { font-style: italic; }
+.dm-runs details { padding: 8px 16px; font-size: 14px; }
+.dm-runs summary { cursor: pointer; }
+.dm-runs pre { margin: 4px 0 0; white-space: pre-wrap; font-size: 12px; color: var(--text2); font-family: inherit; }
+.dm-raw summary { cursor: pointer; }
+.dm-raw div { white-space: pre-wrap; word-break: break-word; }
+.dm-mon { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px 16px; font-size: 14px; }
+.dm-mon a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--link); text-decoration: none; }
+.dm-flags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.as-card { display: flex; flex-direction: column; min-height: 60vh; }
+.as-body { flex: 1; display: flex; flex-direction: column; gap: 24px; padding: 20px; }
+.as-ex { padding: 24px 0; text-align: center; }
+.as-ex > .ic { width: 32px; height: 32px; color: var(--faint); margin: 0 auto 8px; display: block; }
+.as-ex-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.pi .as-ex-chips button { border-radius: 999px; border: 1px solid var(--line2); padding: 6px 12px; font-size: 12px; color: var(--text2); }
+.pi .as-ex-chips button:hover { border-color: var(--brand-600); color: var(--link); }
+.as-turn { display: flex; flex-direction: column; gap: 12px; }
+.as-q, .as-a { display: flex; align-items: flex-start; gap: 12px; }
+.as-q > .ic, .as-a > .ic { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; color: var(--faint); }
+.as-a > .ic { color: var(--link); }
+.as-q p { font-size: 14px; font-weight: 500; margin: 0; }
+.as-ans { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 12px; }
+.as-text { white-space: pre-wrap; font-size: 14px; line-height: 1.6; margin: 0; }
+.as-warn { display: flex; align-items: flex-start; gap: 8px; border-radius: 12px; border: 1px solid var(--bad-line); background: var(--bad-bg); color: var(--bad-fg); padding: 8px 12px; font-size: 12px; }
+.as-miss { border-radius: 12px; background: var(--amber-bg); color: var(--amber-fg); padding: 8px 12px; font-size: 12px; }
+.as-miss ul { margin: 4px 0 0; padding-left: 20px; }
+.as-block { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); }
+.as-block-title { background: var(--def-bg); padding: 6px 12px; font-size: 12px; font-weight: 500; }
+.as-chart { padding: 12px; }
+.as-chart .as-block-title { background: none; padding: 0 0 8px; }
+.as-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); margin-top: 6px; }
+.as-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 999px; margin-right: 4px; vertical-align: -1px; }
+.as-src { font-size: 12px; color: var(--muted); }
+.as-src summary { cursor: pointer; }
+.as-src ul { margin: 4px 0 0; padding-left: 16px; }
+.as-src code { font-size: 11px; }
+.as-form { display: flex; gap: 8px; border-top: 1px solid var(--line); padding: 12px; }
+.as-tip { position: absolute; pointer-events: none; z-index: 5; background: var(--surface); color: var(--fg); border: 1px solid var(--line2); border-radius: 10px; padding: 6px 10px; font-size: 12px; box-shadow: 0 8px 24px -8px rgb(0 0 0 / .25); white-space: nowrap; }
+.st-card { max-width: 42rem; }
+.st-card > * + * { border-top: 1px solid var(--line); }
+.st-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px; }
+.st-title { font-weight: 500; }
+.st-desc { font-size: 14px; color: var(--muted); }
+.st-block { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.st-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.st-tile { border-radius: 12px; background: var(--def-bg); padding: 12px; }
+.st-tile div:first-child { font-size: 12px; color: var(--muted); }
+.st-tile div:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+.st-mode { display: flex; gap: 12px; border-radius: 12px; border: 1px solid var(--line2); padding: 12px; }
+.st-mode.on { border-color: var(--brand-600); }
+.st-mode.off { opacity: .5; }
+.st-bk summary { cursor: pointer; font-size: 12px; color: var(--muted); }
+.st-bk ul { margin: 4px 0 0; padding-left: 16px; max-height: 12rem; overflow: auto; font-size: 12px; color: var(--muted); }
+@media (min-width: 640px) { .st-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .ro-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .nw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dm-mon { grid-template-columns: minmax(0, 1fr) auto; } }
+@media (min-width: 1280px) { .dm-fx { grid-template-columns: 1fr 2fr; } }
+
+.ov-calc { border-radius: 999px; background: var(--tint); padding: 1px 8px; font-size: 10px; color: var(--muted); }
+.pj-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px; margin-bottom: 24px; }
+.pj-filters .pj-full { grid-column: 1 / -1; }
+.pj-kpis { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; margin-bottom: 24px; }
+.pj-kpi { padding: 24px; }
+.pj-kpi-num { margin-top: 4px; font-size: 32px; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.pj-kpi-num small { font-size: 14px; font-weight: 400; color: var(--muted); }
+.pj-kpi-hint { font-size: 11px; color: var(--muted); }
+.pj-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.pj-tablecard { overflow: hidden; }
+.pj-name { font-weight: 500; }
+.pj-subtle { font-size: 12px; color: var(--muted); }
+.pj-detail { padding: 24px; min-width: 0; }
+.ps-badge { display: inline-flex; white-space: nowrap; border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 500; }
+.ps-slate { background: var(--ps-slate-bg); color: var(--ps-slate-fg); } .ps-violet { background: var(--ps-violet-bg); color: var(--ps-violet-fg); }
+.ps-sky { background: var(--ps-sky-bg); color: var(--ps-sky-fg); } .ps-amber { background: var(--ps-amber-bg); color: var(--ps-amber-fg); }
+.ps-orange { background: var(--ps-orange-bg); color: var(--ps-orange-fg); } .ps-emerald { background: var(--ps-emerald-bg); color: var(--ps-emerald-fg); }
+.ps-rose { background: var(--ps-rose-bg); color: var(--ps-rose-fg); }
+.pj-prog { display: flex; align-items: center; gap: 8px; }
+.pj-prog-track { height: 6px; width: 80px; border-radius: 999px; background: var(--progress-track); overflow: hidden; }
+.pj-prog-fill { height: 6px; border-radius: 999px; background: var(--brand-600); }
+.pj-prog span { font-size: 12px; font-variant-numeric: tabular-nums; }
+.pj-dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; font-size: 14px; margin: 0; }
+.pj-dl dt { margin-bottom: 2px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.pj-dl dd { margin: 0; }
+.pj-dl .span2 { grid-column: span 2; }
+.pj-tl { margin: 0; padding: 0 0 0 16px; list-style: none; border-left: 1px solid var(--line2); display: flex; flex-direction: column; gap: 12px; }
+.pj-tl li { position: relative; font-size: 14px; }
+.pj-tl li::before { content: ""; position: absolute; left: -21px; top: 7px; width: 8px; height: 8px; border-radius: 999px; background: var(--brand-600); }
+.pj-tl-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pj-tl-head strong { font-weight: 500; }
+.pj-src { font-size: 12px; color: var(--muted); }
+.pj-src a { color: var(--link); text-decoration: none; } .pj-src a:hover { text-decoration: underline; }
+@media (min-width: 768px) { .map-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .map-grid { grid-template-columns: minmax(0, 1fr) 360px; } }
+
+/* Animación */
+@media (prefers-reduced-motion: no-preference) {
+  .pi-page:not([hidden]) { animation: pi-page-in .5s cubic-bezier(.22,1,.36,1) both; }
+  .pi-stagger > * { animation: pi-fade-up .55s cubic-bezier(.22,1,.36,1) both; }
+  .pi-stagger > *:nth-child(2) { animation-delay: 60ms; }
+  .pi-stagger > *:nth-child(3) { animation-delay: 120ms; }
+  .pi-stagger > *:nth-child(4) { animation-delay: 180ms; }
+  .pi-stagger > *:nth-child(n + 5) { animation-delay: 240ms; }
+}
+@keyframes pi-page-in { from { opacity: .001; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes pi-fade-up { from { opacity: .001; transform: translateY(14px) scale(.99); } to { opacity: 1; transform: none; } }
+
+@media (min-width: 640px) {
+  .pi-cal { display: inline-flex; }
+  .ov-arrow { display: grid; }
+  .pi-h1 { font-size: 32px; }
+  .ov-big-num { font-size: 56px; }
+  .bm-filters { gap: 20px; padding: 24px; }
+  .co-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pi-main { padding: 4px 12px 64px; }
+}
+@media (min-width: 768px) {
+  .ov-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bm-defs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .pi { grid-template-columns: 17rem minmax(0, 1fr); column-gap: 24px; padding: 16px; }
+  .pi-side { display: flex; position: sticky; top: 16px; height: calc(100vh - 32px); }
+  .pi-menu-btn { display: none; }
+  .pi-main { padding: 16px 16px 64px; }
+  .pi-top { margin-bottom: 32px; }
+  .ov-top { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ov-hero { grid-column: span 3; padding: 32px; }
+}
+@media (min-width: 1280px) {
+  .bm-filters { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .bm-filters .bm-span2-xl1 { grid-column: span 1; }
+  .bm-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bm-grid .bm-chartcard:first-child { grid-column: span 2; }
+  .co-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .ov-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pj-grid { grid-template-columns: minmax(0, 1fr) 420px; }
+}
+@media (min-width: 768px) {
+  .pj-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pj-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+</style>
+
+<div class="pi" id="app">
+  <div class="pi-backdrop" data-close-menu></div>
+  <aside class="pi-side" aria-label="Navegación">
+    <div class="pi-brand">
+      <div class="pi-logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5c-4.2 4.6-6.3 8.2-6.3 11a6.3 6.3 0 0 0 12.6 0c0-2.8-2.1-6.4-6.3-11Zm0 17.2a4.2 4.2 0 0 1-4.2-4.2c0-.6.5-1 1-1s1 .4 1 1a2.2 2.2 0 0 0 2.2 2.2c.6 0 1 .4 1 1s-.4 1-1 1Z"/></svg></div>
+      <div><div class="pi-brand-name">PulpIntel</div><div class="pi-brand-sub">Pulp, Paper &amp; Packaging</div></div>
+    </div>
+    <button class="pi-side-close" data-close-menu aria-label="Cerrar menú"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <nav class="pi-nav">
+      <div><div class="pi-nav-group-label">Análisis</div><div class="pi-nav-list">
+        <button class="pi-nav-item is-active" data-page="overview"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg></span><span class="pi-nav-label">Overview</span></button>
+        <button class="pi-nav-item" data-page="financial"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><span class="pi-nav-label">Financial Benchmarking</span></button>
+        <button class="pi-nav-item" data-page="operational"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></span><span class="pi-nav-label">Operational Benchmarking</span></button>
+        <button class="pi-nav-item" data-page="companies"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></span><span class="pi-nav-label">Companies</span></button>
+      </div></div>
+      <div><div class="pi-nav-group-label">Activos</div><div class="pi-nav-list">
+        <button class="pi-nav-item" data-page="map"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg></span><span class="pi-nav-label">Global Map</span></button>
+        <button class="pi-nav-item" data-page="projects"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16h.01"/><path d="M16 16h.01"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 16h.01"/></svg></span><span class="pi-nav-label">Investment Projects</span></button>
+      </div></div>
+      <div><div class="pi-nav-group-label">Inteligencia</div><div class="pi-nav-list">
+        <button class="pi-nav-item" data-page="news"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg></span><span class="pi-nav-label">News &amp; Intelligence</span></button>
+        <button class="pi-nav-item" data-page="documents"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="pi-nav-label">Documents</span></button>
+        <button class="pi-nav-item" data-page="assistant"><span class="pi-nav-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span><span class="pi-nav-label">AI Assistant</span></button>
+      </div></div>
+    </nav>
+    <div class="pi-side-foot">Visor público · datos de los reportes de cada empresa</div>
+  </aside>
+
+  <main class="pi-main">
+    <header class="pi-top">
+      <button class="pi-btn pi-btn-ghost pi-icon-btn pi-menu-btn" data-open-menu aria-label="Abrir menú"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+      <div class="pi-crumb" data-draw="crumb">—</div>
+      <div class="pi-top-right">
+        <span class="pi-cal"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></svg> Último trimestre <strong data-draw="latest-chip" data-source="valores" data-field="period">—</strong></span>
+        <button class="pi-btn pi-btn-ghost pi-icon-btn" data-theme-toggle aria-label="Cambiar tema"><span data-theme-icon="moon"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span><span data-theme-icon="sun" hidden><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span></button>
+      </div>
+    </header>
+
+    <!-- OVERVIEW -->
+    <section class="pi-page" data-section="overview" id="overview">
+      <div style="margin-bottom:32px">
+        <h1 class="pi-h1">Celulosa, papel y packaging</h1>
+        <p class="pi-sub">Así va la industria según los últimos reportes publicados por cada empresa.</p>
+      </div>
+      <div class="pi-stack pi-stagger">
+        <div class="ov-top">
+          <div class="pi-card ov-hero" id="ventas-combinadas">
+            <div class="ov-glow"></div>
+            <div class="ov-chips">
+              <span class="pi-chip ov-chip-latest" data-draw="ov-latest" data-source="valores" data-field="period">—</span>
+              <span class="pi-chip ov-chip-soft"><span data-draw="ov-ncomp" data-source="empresas_con_datos">—</span>&nbsp;de&nbsp;<span data-draw="ov-ntotal" data-source="total_empresas">—</span>&nbsp;empresas con datos</span>
+            </div>
+            <div class="ov-kicker">Ventas combinadas del trimestre</div>
+            <div class="ov-big"><span class="ov-big-num"><small>USD</small><span data-draw="ov-total" data-source="ventas_combinadas" class="dash-skeleton">—</span></span><span class="ov-big-unit">m</span></div>
+            <div class="ov-split" data-draw="ov-split" data-source="participacion empresas"></div>
+            <div class="ov-actions">
+              <button class="pi-btn pi-btn-primary" data-goto="financial">Comparar empresas</button>
+              <button class="pi-btn pi-btn-ghost" data-goto="projects">Proyectos</button>
+              <button class="pi-btn pi-btn-ghost" data-goto="map">Mapa</button>
+              <button class="ov-arrow" data-goto="assistant" aria-label="Preguntar al asistente"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button>
+            </div>
+            <p class="ov-note">Suma de las empresas con datos en el trimestre; cada una define sus ventas según su reporte.</p>
+          </div>
+        </div>
+        <div class="ov-cards pi-stagger">
+          <div class="pi-card pi-card-hover ov-card" id="card-revenue">
+            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span><div><div class="pi-ct-title">Revenue / Net Sales</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="revenue">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="revenue">Comparar</button></div>
+            <ul class="ov-list" data-draw="ov-list" data-metric="revenue" data-source="valores empresas"></ul>
+          </div>
+          <div class="pi-card pi-card-hover ov-card" id="card-adjusted-ebitda">
+            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span><div><div class="pi-ct-title">Adjusted EBITDA</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="adjusted_ebitda">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="adjusted_ebitda">Comparar</button></div>
+            <ul class="ov-list" data-draw="ov-list" data-metric="adjusted_ebitda" data-source="valores empresas"></ul>
+          </div>
+          <div class="pi-card pi-card-hover ov-card" id="card-margin">
+            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><div><div class="pi-ct-title">Adjusted EBITDA Margin</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="adjusted_ebitda_margin">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="adjusted_ebitda_margin">Comparar</button></div>
+            <ul class="ov-list" data-draw="ov-list" data-metric="adjusted_ebitda_margin" data-source="valores empresas"></ul>
+          </div>
+          <div class="pi-card pi-card-hover ov-card" id="card-debt">
+            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg></span><div><div class="pi-ct-title">Net Financial Debt</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="net_financial_debt">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="net_financial_debt">Comparar</button></div>
+            <ul class="ov-list" data-draw="ov-list" data-metric="net_financial_debt" data-source="valores empresas"></ul>
+          </div>
+          <div class="pi-card pi-card-hover ov-card" id="card-leverage">
+            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/></svg></span><div><div class="pi-ct-title">Net Debt / EBITDA (LTM)</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="net_debt_to_ebitda">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="net_debt_to_ebitda">Comparar</button></div>
+            <ul class="ov-list" data-draw="ov-list" data-metric="net_debt_to_ebitda" data-source="valores empresas"></ul>
+          </div>
+        </div>
+        <details class="pi-card ov-warns" id="advertencias" data-ov-warns>
+          <summary><svg class="ic chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg> <span data-draw="ov-warn-n">—</span> advertencias sobre los datos (p. ej. tipos de cambio faltantes)</summary>
+          <ul data-draw="ov-warn-list" data-source="notas"></ul>
+        </details>
+        <p class="pi-foot">Valores en USD millones. Flujos convertidos con tipo de cambio promedio y deuda con tipo de cambio de cierre. Variaciones interanuales en moneda de reporte. Deuda neta / EBITDA: calculada con la suma del EBITDA de los últimos 4 trimestres en moneda de reporte; puede diferir del apalancamiento que publica cada empresa. Solo cifras publicadas por las empresas en sus reportes; cada dato indica su documento y página.</p>
+      </div>
+    </section>
+
+    <section class="pi-page" data-section="financial" data-kind="financial" id="financial" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Financial Benchmarking</h1><p class="pi-sub">Compara empresas por trimestre calendario. Pasa el cursor sobre un punto para ver su clasificación y fuente.</p></div>
+      <div class="pi-card bm-filters">
+        <div class="bm-span2"><label class="pi-label" for="financial-metric">Indicador</label><select id="financial-metric" class="pi-input" data-draw="bm-metric" data-source="indicadores"></select></div>
+        <div class="bm-span2 bm-span2-xl1"><label class="pi-label" for="financial-seg">Segmento</label><select id="financial-seg" class="pi-input" disabled><option>Consolidado</option></select></div>
+        <div><label class="pi-label" for="financial-start">Desde</label><select id="financial-start" class="pi-input" data-draw="bm-start"></select></div>
+        <div><label class="pi-label" for="financial-end">Hasta</label><select id="financial-end" class="pi-input" data-draw="bm-end"></select></div>
+        <div><label class="pi-label" for="financial-cur">Moneda</label><select id="financial-cur" class="pi-input" data-draw="bm-cur"></select></div>
+        <div><label class="pi-label" for="financial-fx">Escenario FX</label><select id="financial-fx" class="pi-input" disabled><option>Por defecto</option></select></div>
+        <div class="bm-full" data-draw="bm-picker" data-source="empresas"></div>
+      </div>
+      <p class="bm-desc" data-draw="bm-desc" data-source="indicadores"></p>
+      <div data-draw="bm-warn" data-source="notas"></div>
+      <div class="pi-loading" data-when="loading">Cargando…</div>
+      <div class="pi-card pi-empty" data-when="none" hidden><span class="pi-empty-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><div class="pi-empty-title">Selecciona al menos una empresa</div></div>
+      <div class="pi-card pi-empty" data-when="empty" hidden><span class="pi-empty-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><div class="pi-empty-title">Sin datos para esta selección</div><div class="pi-empty-text">Prueba otro indicador o rango.</div></div>
+      <div data-when="results" hidden>
+        <div class="bm-grid">
+          <div class="pi-card bm-chartcard" id="financial-tendencia"><div class="bm-chart-title" data-draw="bm-trend-title">—</div><div class="bm-trend" data-draw="bm-trend" data-source="valores empresas"></div></div>
+          <div class="pi-card bm-chartcard" id="financial-ranking"><div class="bm-chart-title">Ranking · último período de cada empresa</div><div class="bm-rank" data-draw="bm-rank" data-source="valores empresas"></div></div>
+        </div>
+        <div class="pi-card bm-tablecard" id="financial-tabla">
+          <div class="bm-tablehead"><span>Tabla comparativa</span><div class="bm-seg" data-draw="bm-modes"></div></div>
+          <div class="bm-scroll"><table class="bm-table"><thead data-draw="bm-thead"></thead><tbody data-draw="bm-table"></tbody></table></div>
+          <div class="bm-tablefoot"><sup class="sup-c">c</sup> Calculated · <sup class="sup-e">e</sup> Estimated</div>
+        </div>
+        <div data-draw="bm-defs" data-source="notas"></div>
+        <p class="bm-footnote" data-draw="bm-foot">—</p>
+      </div>
+    </section>
+    <section class="pi-page" data-section="operational" data-kind="operational" id="operational" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Operational Benchmarking</h1><p class="pi-sub">Volúmenes, costos, precios y capacidad. Solo se comparan valores con la misma unidad; revisa abajo cómo define cada empresa el indicador.</p></div>
+      <div class="pi-card bm-filters">
+        <div class="bm-span2"><label class="pi-label" for="operational-metric">Indicador</label><select id="operational-metric" class="pi-input" data-draw="bm-metric" data-source="indicadores"></select></div>
+        <div class="bm-span2 bm-span2-xl1"><label class="pi-label" for="operational-seg">Segmento</label><select id="operational-seg" class="pi-input" disabled><option>Consolidado</option></select></div>
+        <div><label class="pi-label" for="operational-start">Desde</label><select id="operational-start" class="pi-input" data-draw="bm-start"></select></div>
+        <div><label class="pi-label" for="operational-end">Hasta</label><select id="operational-end" class="pi-input" data-draw="bm-end"></select></div>
+        <div><label class="pi-label" for="operational-cur">Moneda</label><select id="operational-cur" class="pi-input" data-draw="bm-cur"></select></div>
+        <div><label class="pi-label" for="operational-fx">Escenario FX</label><select id="operational-fx" class="pi-input" disabled><option>Por defecto</option></select></div>
+        <div class="bm-full" data-draw="bm-picker" data-source="empresas"></div>
+      </div>
+      <p class="bm-desc" data-draw="bm-desc" data-source="indicadores"></p>
+      <div data-draw="bm-warn" data-source="notas"></div>
+      <div class="pi-loading" data-when="loading">Cargando…</div>
+      <div class="pi-card pi-empty" data-when="none" hidden><span class="pi-empty-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><div class="pi-empty-title">Selecciona al menos una empresa</div></div>
+      <div class="pi-card pi-empty" data-when="empty" hidden><span class="pi-empty-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><div class="pi-empty-title">Sin datos para esta selección</div><div class="pi-empty-text">Prueba otro indicador o rango.</div></div>
+      <div data-when="results" hidden>
+        <div class="bm-grid">
+          <div class="pi-card bm-chartcard" id="operational-tendencia"><div class="bm-chart-title" data-draw="bm-trend-title">—</div><div class="bm-trend" data-draw="bm-trend" data-source="valores empresas"></div></div>
+          <div class="pi-card bm-chartcard" id="operational-ranking"><div class="bm-chart-title">Ranking · último período de cada empresa</div><div class="bm-rank" data-draw="bm-rank" data-source="valores empresas"></div></div>
+        </div>
+        <div class="pi-card bm-tablecard" id="operational-tabla">
+          <div class="bm-tablehead"><span>Tabla comparativa</span><div class="bm-seg" data-draw="bm-modes"></div></div>
+          <div class="bm-scroll"><table class="bm-table"><thead data-draw="bm-thead"></thead><tbody data-draw="bm-table"></tbody></table></div>
+          <div class="bm-tablefoot"><sup class="sup-c">c</sup> Calculated · <sup class="sup-e">e</sup> Estimated</div>
+        </div>
+        <div data-draw="bm-defs" data-source="notas"></div>
+        <p class="bm-footnote" data-draw="bm-foot">—</p>
+      </div>
+    </section>
+
+    <!-- GLOBAL MAP -->
+    <section class="pi-page" data-section="map" id="map" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Global Map</h1><p class="pi-sub">Plantas con ubicación publicada por cada empresa. La forma del marcador indica cuán precisa es la ubicación.</p></div>
+      <div class="pi-card map-filters">
+        <div class="map-full" data-draw="map-picker" data-source="empresas"></div>
+        <div><label class="pi-label" for="map-country">País</label><select id="map-country" class="pi-input" data-draw="map-country" data-source="plantas"></select></div>
+        <div><label class="pi-label" for="map-type">Tipo</label><select id="map-type" class="pi-input" data-map-filter="type">
+          <option value="">Todos</option><option value="pulp_mill">Planta de celulosa</option><option value="integrated_mill">Celulosa + papel integrada</option><option value="paper_mill">Planta de papel</option><option value="board_mill">Planta de cartulinas</option><option value="packaging_plant">Planta de packaging</option><option value="tissue_plant">Planta tissue</option><option value="consumer_goods_plant">Bienes de consumo</option><option value="panel_plant">Planta de paneles</option><option value="sawmill">Aserradero</option><option value="other">Otra</option>
+        </select></div>
+        <div><label class="pi-label" for="map-product">Producto</label><input id="map-product" class="pi-input pi-text" type="text" data-map-filter="product" placeholder="BEKP, fluff, tissue…" autocomplete="off"></div>
+        <div><label class="pi-label" for="map-status">Estado operacional</label><select id="map-status" class="pi-input" data-map-filter="status">
+          <option value="">Todos</option><option value="operating">En operación</option><option value="under_construction">En construcción</option><option value="announced">Anunciada</option><option value="idle">Detenida</option><option value="closed">Cerrada</option>
+        </select></div>
+      </div>
+      <div class="map-grid">
+        <div class="pi-card map-card" id="mapa-plantas">
+          <div class="map-canvas" data-draw="map-canvas" data-source="paises plantas proyectos empresas"></div>
+          <div class="map-legend">
+            <label><input type="checkbox" id="map-layer-f" data-map-layer="f" checked> Plantas</label>
+            <label><input type="checkbox" id="map-layer-p" data-map-layer="p" checked> <span class="lg-proj"></span> Proyectos</label>
+            <span><span class="lg-exact"></span> Exacta / dirección</span>
+            <span><span class="lg-city"></span> Centro de ciudad</span>
+            <span><span class="lg-region"></span> Centro de región</span>
+            <span class="map-counts" data-draw="map-counts" data-source="plantas">—</span>
+          </div>
+        </div>
+        <div class="pi-card map-detail" id="ficha" data-draw="map-detail" data-source="plantas proyectos paradas"></div>
+      </div>
+      <div class="pi-card map-tablecard" id="tabla-plantas">
+        <div class="map-tablehead">Plantas (<span data-draw="map-n">—</span>)</div>
+        <div class="bm-scroll"><table class="map-table" data-source="plantas" data-row-key="id">
+          <thead><tr><th data-field="name">Planta</th><th data-field="company">Empresa</th><th data-field="facility_type">Tipo</th><th data-field="products">Productos</th><th data-field="country">País</th><th data-field="capacity">Capacidad</th><th data-field="location_precision">Ubicación</th></tr></thead>
+          <tbody data-draw="map-table"></tbody>
+        </table></div>
+        <p class="map-unplaced" data-draw="map-unplaced"></p>
+      </div>
+    </section>
+
+    <!-- INVESTMENT PROJECTS -->
+    <section class="pi-page" data-section="projects" id="projects" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Investment Projects</h1><p class="pi-sub">Seguimiento de proyectos con historial fechado de estado, avance, CAPEX y puesta en marcha.</p></div>
+      <div class="pi-card pj-filters">
+        <div class="pj-full" data-draw="pj-picker" data-source="empresas"></div>
+        <div><label class="pi-label" for="pj-country">País</label><select id="pj-country" class="pi-input" data-draw="pj-country" data-source="proyectos"></select></div>
+        <div><label class="pi-label" for="pj-status">Estado</label><select id="pj-status" class="pi-input" data-pj-filter="status">
+          <option value="">Todos</option><option value="announced">Anunciado</option><option value="under_study">En estudio</option><option value="permitting">Tramitación ambiental</option><option value="approved">Aprobado</option><option value="under_construction">En construcción</option><option value="commissioning">Puesta en marcha</option><option value="completed">Completado</option><option value="on_hold">En pausa</option><option value="cancelled">Cancelado</option>
+        </select></div>
+        <div><label class="pi-label" for="pj-type">Tipo</label><select id="pj-type" class="pi-input" data-pj-filter="type">
+          <option value="">Todos</option><option value="greenfield">Planta nueva</option><option value="expansion">Ampliación</option><option value="modernization">Modernización</option><option value="conversion">Conversión</option><option value="new_line">Nueva línea</option><option value="logistics">Logística</option><option value="energy">Energía</option><option value="other">Otro</option>
+        </select></div>
+        <div><label class="pi-label" for="pj-product">Producto</label><input id="pj-product" class="pi-input pi-text" type="text" data-pj-filter="product" placeholder="celulosa, MDF, tissue…" autocomplete="off"></div>
+      </div>
+      <div class="pj-kpis pi-stagger" id="pj-indicadores">
+        <div class="pi-card pj-kpi"><div class="pi-label">Proyectos</div><div class="pj-kpi-num" data-draw="pj-kpi" data-k="total" data-source="proyectos">—</div></div>
+        <div class="pi-card pj-kpi"><div class="pi-label">Aprobados o en ejecución</div><div class="pj-kpi-num" data-draw="pj-kpi" data-k="active" data-source="proyectos">—</div></div>
+        <div class="pi-card pj-kpi"><div class="pi-label">Capacidad adicional en ejecución (t/año)</div><div class="pj-kpi-num" data-draw="pj-kpi" data-k="mt" data-source="proyectos">—</div><div class="pj-kpi-hint">Solo proyectos con capacidad publicada en toneladas</div></div>
+      </div>
+      <div class="pj-grid">
+        <div class="pi-card pj-tablecard" id="tabla-proyectos">
+          <div class="bm-scroll"><table class="map-table" data-source="proyectos" data-row-key="id">
+            <thead><tr><th data-field="name">Proyecto</th><th data-field="company">Empresa</th><th data-field="country">País</th><th data-field="status">Estado</th><th data-field="progress_pct">Avance</th><th data-field="capex">CAPEX</th><th data-field="added_capacity">Capacidad</th><th data-field="expected_startup_label">Puesta en marcha</th><th data-field="last_update">Al</th></tr></thead>
+            <tbody data-draw="pj-table"></tbody>
+          </table></div>
+        </div>
+        <div class="pi-card pj-detail" id="ficha-proyecto" data-draw="pj-detail" data-source="proyectos proyecto_historial"></div>
+      </div>
+    </section>
+
+    <!-- COMPANIES -->
+    <section class="pi-page" data-section="companies" id="companies" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Companies</h1><p class="pi-sub">Empresas incluidas, con enlace a su sitio de Investor Relations, donde publican sus reportes.</p></div>
+      <div class="co-grid" data-draw="co-grid" data-source="empresas"></div>
+    </section>
+
+    <!-- NEWS & INTELLIGENCE -->
+    <section class="pi-page" data-section="news" id="news" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">News &amp; Intelligence</h1><p class="pi-sub">Noticias y comunicados seleccionados, clasificados por tema.</p></div>
+      <div class="ro-banner"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Las noticias son contexto: una noticia, aunque sea oficial, no reemplaza ni confirma una cifra del reporte financiero.</span></div>
+      <div class="pi-card ro-filters" id="nw-filtros">
+        <div class="ro-full" data-draw="nw-picker" data-source="empresas"></div>
+        <div><label class="pi-label" for="nw-topic">Tema</label><select id="nw-topic" class="pi-input" data-nw-filter="topic">
+          <option value="">Todos</option><option value="results">Resultados</option><option value="investment">Inversiones</option><option value="m_and_a">Fusiones y adquisiciones</option><option value="accident">Accidentes</option><option value="environment">Regulación ambiental</option><option value="labor">Conflictos laborales</option><option value="capacity">Capacidad</option><option value="operations">Operación</option><option value="market">Mercado</option><option value="management">Gobierno corporativo</option><option value="other">Otros</option>
+        </select></div>
+        <div><label class="pi-label" for="nw-source">Fuente</label><select id="nw-source" class="pi-input" data-nw-filter="source">
+          <option value="">Todas</option><option value="official">Oficial</option><option value="secondary">Secundaria</option>
+        </select></div>
+        <div style="grid-column: span 2"><label class="pi-label" for="nw-q">Buscar</label><input id="nw-q" class="pi-input pi-text" type="text" data-nw-filter="q" placeholder="Texto en título o resumen" autocomplete="off"></div>
+      </div>
+      <div data-draw="nw-list" data-source="noticias empresas"></div>
+    </section>
+
+    <!-- DOCUMENTS -->
+    <section class="pi-page" data-section="documents" id="documents" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">Documents</h1><p class="pi-sub">Reportes fuente. Cada dato puede apuntar a su documento y página.</p></div>
+      <div class="pi-card dc-search" id="dc-buscar">
+        <form class="dc-form" data-dc-form>
+          <div class="dc-input"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input class="pi-input pi-text" type="search" data-dc-q placeholder="Buscar en el texto de los reportes (p. ej. cash cost, Santa Fe, Licencia)" autocomplete="off"></div>
+          <button class="pi-btn pi-btn-primary" type="submit">Buscar</button>
+        </form>
+        <div class="dc-hits" data-draw="dc-hits" data-source="doc_paginas documentos"></div>
+      </div>
+      <div class="ro-row"><div><label class="pi-label" for="dc-company">Empresa</label><select id="dc-company" class="pi-input" data-draw="dc-company" data-source="documentos"></select></div></div>
+      <div class="pi-card ro-list" id="dc-lista" data-draw="dc-list" data-source="documentos"></div>
+      <p class="pi-foot" style="margin-top:12px">«Original» abre el documento en el sitio de la empresa (o en la SEC); «Copia» abre el archivo guardado en este visor. Las planillas Excel, el estado financiero de Klabin (22 MB) y los comunicados presentados a la SEC solo se abren desde el original.</p>
+    </section>
+
+    <!-- AI ASSISTANT -->
+    <section class="pi-page" data-section="assistant" id="assistant" hidden>
+      <div class="pi-ph"><h1 class="pi-h1">AI Assistant</h1><p class="pi-sub">Consulta los datos en lenguaje natural. Las cifras, tablas y gráficos salen siempre de los datos registrados, con sus fuentes.</p></div>
+      <div class="ro-row"><span class="pi-chip pi-chip-none" style="font-size:12px">Modo: <strong style="margin-left:4px">Sin IA (reglas)</strong></span><button class="pi-btn pi-btn-ghost pi-btn-sm" type="button" data-as-clear>Limpiar</button></div>
+      <div class="pi-card as-card" id="as-chat">
+        <div class="as-body" data-draw="as-chat" data-source="valores indicadores empresas notas proyectos plantas noticias metricas cifras"></div>
+        <form class="as-form" data-as-form>
+          <input class="pi-input pi-text" type="text" maxlength="1000" data-as-q placeholder="Pregunta sobre empresas, indicadores, proyectos, plantas, noticias o documentos…" autocomplete="off">
+          <button class="pi-btn pi-btn-primary" type="submit"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> Preguntar</button>
+        </form>
+      </div>
+      <p class="pi-foot" style="margin-top:12px">Responde con reglas fijas (sin IA), usando solo los datos de este visor. Las variaciones se calculan en moneda de reporte.</p>
+    </section>
+
+    <!-- SOLO LOCAL -->
+    <section class="pi-page" data-section="local" id="solo-local" hidden>
+      <div class="pi-ph"><h1 class="pi-h1" data-draw="local-title">—</h1></div>
+      <div class="pi-card pi-empty">
+        <span class="pi-empty-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+        <div class="pi-empty-title">Disponible solo en la app local</div>
+        <div class="pi-empty-text">Esta sección no forma parte del visor público.</div>
+        <button class="pi-btn pi-btn-primary" data-goto="overview" style="margin-top:8px">Volver a Overview</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function () {
+  const PI = window.PI = {};
+  PI.icons = {"layout-dashboard": "<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>", "chart-line": "<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m19 9-5 5-4-4-3 3\"/>", "gauge": "<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>", "building-2": "<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>", "map": "<path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\"/><path d=\"M15 5.764v15\"/><path d=\"M9 3.236v15\"/>", "factory": "<path d=\"M12 16h.01\"/><path d=\"M16 16h.01\"/><path d=\"M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z\"/><path d=\"M8 16h.01\"/>", "newspaper": "<path d=\"M15 18h-5\"/><path d=\"M18 14h-8\"/><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2\"/><rect width=\"8\" height=\"4\" x=\"10\" y=\"6\" rx=\"1\"/>", "file-text": "<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>", "bot": "<path d=\"M12 8V4H8\"/><rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\"/><path d=\"M2 14h2\"/><path d=\"M20 14h2\"/><path d=\"M15 13v2\"/><path d=\"M9 13v2\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "settings": "<path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "calendar-days": "<path d=\"M8 2v3\"/><path d=\"M16 2v3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M8 13h.01\"/><path d=\"M12 13h.01\"/><path d=\"M16 13h.01\"/><path d=\"M8 17h.01\"/><path d=\"M12 17h.01\"/><path d=\"M16 17h.01\"/>", "moon": "<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>", "menu": "<path d=\"M4 5h16\"/><path d=\"M4 12h16\"/><path d=\"M4 19h16\"/>", "x": "<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>", "circle-dollar-sign": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>", "banknote": "<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/>", "percent": "<line x1=\"19\" x2=\"5\" y1=\"5\" y2=\"19\"/><circle cx=\"6.5\" cy=\"6.5\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"2.5\"/>", "landmark": "<path d=\"M10 18v-7\"/><path d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\"/><path d=\"M14 18v-7\"/><path d=\"M18 18v-7\"/><path d=\"M3 22h18\"/><path d=\"M6 18v-7\"/>", "clipboard-check": "<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/>", "scan-search": "<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"m16 16-1.9-1.9\"/>", "inbox": "<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\"/><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/>", "arrow-up-right": "<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>", "arrow-down-right": "<path d=\"m7 7 10 10\"/><path d=\"M17 7v10H7\"/>", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>", "chevron-down": "<path d=\"m6 9 6 6 6-6\"/>", "book-open": "<path d=\"M12 5v16\"/><path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\"/>", "info": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>", "map-pin-off": "<path d=\"M12.75 7.09a3 3 0 0 1 2.16 2.16\"/><path d=\"M17.072 17.072c-1.634 2.17-3.527 3.912-4.471 4.727a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 1.432-4.568\"/><path d=\"m2 2 20 20\"/><path d=\"M8.475 2.818A8 8 0 0 1 20 10c0 1.183-.31 2.377-.81 3.533\"/><path d=\"M9.13 9.13a3 3 0 0 0 3.74 3.74\"/>", "external-link": "<path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/>", "plus": "<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>", "minus": "<path d=\"M5 12h14\"/>", "scale": "<path d=\"M12 3v18\"/><path d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\"/><path d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\"/><path d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\"/><path d=\"M7 21h10\"/>", "rss": "<path d=\"M4 11a9 9 0 0 1 9 9\"/><path d=\"M4 4a16 16 0 0 1 16 16\"/><circle cx=\"5\" cy=\"19\" r=\"1\"/>", "paperclip": "<path d=\"m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551\"/>", "link-2": "<path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/>", "search": "<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/>", "send": "<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\"/><path d=\"m21.854 2.147-10.94 10.939\"/>", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>", "check": "<path d=\"M20 6 9 17l-5-5\"/>", "play": "<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>", "download": "<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>", "sparkles": "<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>"};
+  PI.icon = function (n, cls) {
+    const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('fill', 'none'); s.setAttribute('stroke', 'currentColor');
+    s.setAttribute('stroke-width', '2'); s.setAttribute('stroke-linecap', 'round'); s.setAttribute('stroke-linejoin', 'round');
+    s.setAttribute('aria-hidden', 'true'); s.setAttribute('class', 'ic ' + (cls || ''));
+    s.innerHTML = PI.icons[n];
+    return s;
+  };
+  const nf = (d) => new Intl.NumberFormat('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d });
+  PI.fmt = (v, unit) => (v == null || isNaN(v)) ? '—' : nf(unit === '%' ? 1 : Math.abs(v) >= 100 ? 0 : 1).format(v);
+  PI.int = (v) => (v == null || isNaN(v)) ? '—' : nf(0).format(v);
+  PI.gsuf = (u) => (u === 'pp' ? ' pp' : u === 'x' ? 'x' : '%');
+  PI.growth = (v, u) => v == null ? '—' : (v > 0 ? '+' : '') + nf(1).format(v) + PI.gsuf(u);
+  PI.CLASS = { official_reported: 'Official Reported', calculated: 'Calculated', estimated: 'Estimated', secondary_source: 'Secondary Source' };
+  PI.STATUS = { pending_review: 'pending_review', validated: 'validated', rejected: 'rejected' };
+  PI.CATEGORY = { income: 'Resultados', profitability: 'Rentabilidad', investment: 'Inversión', balance: 'Balance', pulp: 'Celulosa', paper: 'Papel', packaging: 'Packaging', operations: 'Operación', other: 'Otros' };
+  PI.COUNTRY = { CL: 'Chile', BR: 'Brasil', MX: 'México', UY: 'Uruguay', AR: 'Argentina', CO: 'Colombia', US: 'Estados Unidos', CA: 'Canadá', FI: 'Finlandia', SE: 'Suecia', PT: 'Portugal', IE: 'Irlanda', ES: 'España', FR: 'Francia', DE: 'Alemania', IT: 'Italia', AT: 'Austria', BE: 'Bélgica', NL: 'Países Bajos', GB: 'Reino Unido', PL: 'Polonia', CZ: 'Chequia', HR: 'Croacia', RO: 'Rumania', RS: 'Serbia', MA: 'Marruecos', CN: 'China', IN: 'India' };
+  PI.PAGES = {
+    overview: ['Análisis', 'Overview'], financial: ['Análisis', 'Financial Benchmarking'], operational: ['Análisis', 'Operational Benchmarking'],
+    companies: ['Análisis', 'Companies'], map: ['Activos', 'Global Map'], projects: ['Activos', 'Investment Projects'],
+    news: ['Inteligencia', 'News & Intelligence'], documents: ['Inteligencia', 'Documents'], assistant: ['Inteligencia', 'AI Assistant']
+  };
+  PI.OV_METRICS = ['revenue', 'adjusted_ebitda', 'adjusted_ebitda_margin', 'net_financial_debt', 'net_debt_to_ebitda'];
+  PI.num = (x) => (x === '' || x == null) ? null : +x;
+  PI.status = (ids) => {
+    const st = ids.map((id) => dash.data(id).status);
+    if (st.some((s) => s === 'error')) return 'error';
+    if (st.some((s) => s === 'loading')) return 'loading';
+    return st.every((s) => s === 'ok') ? 'ok' : st.find((s) => s !== 'ok');
+  };
+  PI.vals = function () {
+    const d = dash.data('valores');
+    if (d.status !== 'ok') return null;
+    if (PI._vs !== d.data) {
+      PI._vs = d.data;
+      PI._v = d.data.map((r) => Object.assign({}, r, { value: PI.num(r.value), original_value: PI.num(r.original_value), qoq: PI.num(r.qoq), yoy: PI.num(r.yoy), fx_rate: PI.num(r.fx_rate), page: r.page || null }))
+        .filter((r) => r.value != null);
+    }
+    return PI._v;
+  };
+  PI.inds = function () {
+    const d = dash.data('indicadores');
+    if (d.status !== 'ok') return null;
+    if (PI._is !== d.data) { PI._is = d.data; PI._i = new Map(d.data.map((r) => [r.metric, Object.assign({}, r, { higher_is_better: String(r.higher_is_better) === 'True' })])); }
+    return PI._i;
+  };
+  PI.emps = () => { const d = dash.data('empresas'); return d.status === 'ok' ? d.data : null; };
+  PI.color = (name) => { const e = (PI.emps() || []).find((x) => x.company === name); return (e && e.color) || '#64748b'; };
+  PI.latest = () => { const v = PI.vals(); return v && v.length ? d3.max(v, (r) => r.period) : null; };
+  PI.shiftQ = (p, n) => { const i = (+p.slice(0, 4)) * 4 + (+p.slice(5) - 1) + n; return Math.floor(i / 4) + 'Q' + (i % 4 + 1); };
+  PI.quarters = (a, b) => { const out = []; let p = a; while (p <= b && out.length < 200) { out.push(p); p = PI.shiftQ(p, 1); } return out; };
+  PI.where = (o) => Object.keys(o).map((k) => k + '=' + encodeURIComponent(o[k])).join('&');
+  PI.mark = (el, src, field, where) => { el.dataset.source = src; if (field) el.dataset.field = field; if (where) el.dataset.where = PI.where(where); return el; };
+  PI.h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  PI.dot = (color, cls) => { const i = document.createElement('i'); if (cls) i.className = cls; i.style.background = color; return i; };
+  PI.delta = function (value, unit, good) {
+    if (value == null) return PI.h('span', 'pi-chip pi-chip-none', '—');
+    const up = value >= 0;
+    const fav = good == null ? up : good;
+    const c = PI.h('span', 'pi-chip ' + (fav ? 'pi-chip-good' : 'pi-chip-bad'));
+    const t = PI.h('span', null, (up ? '+' : '') + nf(1).format(value) + PI.gsuf(unit));
+    c.append(t, PI.icon(up ? 'arrow-up-right' : 'arrow-down-right'));
+    c._num = t;
+    return c;
+  };
+  PI.warnInfo = (text) => { const m = /^(.+?) (\d{4}Q\d):/.exec(text || ''); return m ? { company: m[1], period: m[2] } : { company: null, period: null }; };
+
+  PI.state = {
+    page: 'overview',
+    financial: { metric: 'revenue', start: null, end: null, cur: 'USD', sel: null, mode: 'value' },
+    operational: { metric: 'pulp_production', start: null, end: null, cur: 'USD', sel: null, mode: 'value' }
+  };
+  PI.st = function (kind) {
+    const s = PI.state[kind];
+    const L = PI.latest();
+    if (L && !s.end) { s.end = L; s.start = PI.shiftQ(L, -4); }
+    if (!s.sel) { const e = PI.emps(); if (e) s.sel = e.slice(0, 3).map((x) => x.company); }
+    return s;
+  };
+  PI.kindOf = (el) => { const k = el.closest('[data-kind]'); return k ? k.dataset.kind : 'financial'; };
+  PI.monetary = (ind) => /USD/.test(ind.unit);
+  PI.bench = function (kind) {
+    const v = PI.vals(), inds = PI.inds(), emps = PI.emps();
+    if (!v || !inds || !emps) return null;
+    const s = PI.st(kind);
+    let ind = inds.get(s.metric);
+    if (!ind || ind.kind !== kind) {
+      const first = [...inds.values()].find((x) => x.kind === kind);
+      if (!first) return null;
+      s.metric = first.metric; ind = first;
+    }
+    const orig = s.cur === 'original' && PI.monetary(ind);
+    const periods = PI.quarters(s.start, s.end);
+    const series = emps.filter((e) => s.sel.indexOf(e.company) >= 0).map((e) => ({
+      company: e.company, color: e.color || '#64748b',
+      points: v.filter((r) => r.metric === s.metric && r.company === e.company && r.period >= s.start && r.period <= s.end)
+        .sort((a, b) => (a.period < b.period ? -1 : 1))
+        .map((r) => Object.assign({}, r, { shown: orig ? r.original_value : r.value }))
+    }));
+    const ranking = series.filter((x) => x.points.length).map((x) => { const p = x.points[x.points.length - 1]; return { company: x.company, color: x.color, period: p.period, value: p.shown, row: p }; })
+      .sort((a, b) => b.value - a.value);
+    const unit = orig ? ind.unit.replace('USD', 'moneda de reporte') : ind.unit;
+    const notas = dash.data('notas').status === 'ok' ? dash.data('notas').data : [];
+    const warnings = [...new Set(notas.filter((n) => n.type === 'warning' && n.metric === s.metric).filter((n) => {
+      const w = PI.warnInfo(n.text);
+      return (!w.company || s.sel.indexOf(w.company) >= 0) && (!w.period || (w.period >= s.start && w.period <= s.end));
+    }).filter(() => !orig).map((n) => n.text))];
+    const defs = notas.filter((n) => n.type === 'definition' && n.metric === s.metric && s.sel.indexOf(n.company) >= 0);
+    return { ind, s, periods, series, ranking, unit, orig, field: orig ? 'original_value' : 'value', warnings, defs };
+  };
+
+  PI.DRAWS = ['bm-metric', 'bm-start', 'bm-end', 'bm-cur', 'bm-picker', 'bm-desc', 'bm-warn', 'bm-trend-title', 'bm-trend', 'bm-rank', 'bm-modes', 'bm-thead', 'bm-table', 'bm-defs', 'bm-foot'];
+  PI.vis = function (kind) {
+    document.querySelectorAll('[data-kind="' + kind + '"] [data-when]').forEach(function (el) {
+      const b = PI.bench(kind);
+      const s = PI.state[kind];
+      const none = !!(s.sel && s.sel.length === 0);
+      const has = !!(b && b.series.some((x) => x.points.length));
+      const w = el.dataset.when;
+      el.hidden = !((w === 'loading' && !b && !none) || (w === 'results' && has && !none) || (w === 'none' && none) || (w === 'empty' && b && !none && !has));
+    });
+  };
+  PI.refresh = function (kind) { PI.vis(kind); PI.DRAWS.forEach((n) => dash.draw(n)); };
+
+  PI.go = function (page, link) {
+    if (!PI.PAGES[page]) page = 'overview';
+    PI.state.page = page;
+    const sec = ['overview', 'financial', 'operational', 'companies', 'map', 'projects', 'news', 'documents', 'assistant', 'data', 'settings'].indexOf(page) >= 0 ? page : 'local';
+    document.querySelectorAll('[data-section]').forEach((el) => { el.hidden = el.dataset.section !== sec; });
+    document.querySelectorAll('.pi-nav-item').forEach((el) => el.classList.toggle('is-active', el.dataset.page === page));
+    document.querySelectorAll('.pi').forEach((el) => el.classList.remove('menu-open'));
+    if (link !== false) dash.setLink(page);
+    dash.draw('crumb'); dash.draw('local-title');
+    if (sec === 'financial' || sec === 'operational') PI.refresh(sec);
+    if (sec === 'map' && PI.mapRefresh) PI.mapRefresh();
+    if (sec === 'projects' && PI.pjRefresh) PI.pjRefresh();
+    if (PI.roRefresh && PI.roRefresh[sec]) PI.roRefresh[sec]();
+    const top = document.getElementById('app');
+    if (top && link !== false && top.getBoundingClientRect().top < 0) top.scrollIntoView({ block: 'start' });
+  };
+
+  document.querySelectorAll('.pi-nav-item').forEach((b) => b.addEventListener('click', () => PI.go(b.dataset.page)));
+  document.querySelectorAll('[data-goto]').forEach((b) => b.addEventListener('click', () => PI.go(b.dataset.goto)));
+  document.querySelectorAll('[data-compare]').forEach((b) => b.addEventListener('click', () => { PI.state.financial.metric = b.dataset.compare; PI.go('financial'); }));
+  document.querySelectorAll('[data-open-menu]').forEach((b) => b.addEventListener('click', () => document.querySelectorAll('.pi').forEach((el) => el.classList.add('menu-open'))));
+  document.querySelectorAll('[data-close-menu]').forEach((b) => b.addEventListener('click', () => document.querySelectorAll('.pi').forEach((el) => el.classList.remove('menu-open'))));
+  PI.isDark = function () {
+    const el = document.getElementById('app');
+    if (!el) return false;
+    if (el.classList.contains('dark')) return true;
+    if (el.classList.contains('light')) return false;
+    const t = document.documentElement.getAttribute('data-theme');
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  };
+  PI.syncTheme = function () {
+    const dark = PI.isDark();
+    document.querySelectorAll('[data-theme-icon]').forEach((s) => { s.hidden = (s.dataset.themeIcon === 'sun') !== dark; });
+  };
+  document.querySelectorAll('[data-theme-toggle]').forEach((b) => b.addEventListener('click', function () {
+    const el = document.getElementById('app');
+    const dark = PI.isDark();
+    el.classList.toggle('dark', !dark); el.classList.toggle('light', dark);
+    PI.syncTheme();
+    ['bm-trend', 'bm-rank'].forEach((n) => dash.draw(n));
+  }));
+  PI.syncTheme();
+  try { window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', PI.syncTheme); } catch (e) { /* navegador antiguo */ }
+
+  PI.ovWarnings = function () {
+    const L = PI.latest(); const d = dash.data('notas');
+    if (!L || d.status !== 'ok') return null;
+    const from = PI.shiftQ(L, -4);
+    return [...new Set(d.data.filter((n) => n.type === 'warning' && PI.OV_METRICS.indexOf(n.metric) >= 0 && (PI.warnInfo(n.text).period || '') >= from).map((n) => n.text))];
+  };
+  dash.onData(function () { PI.vis('financial'); PI.vis('operational'); PI.syncTheme();
+    const n = document.querySelector('[data-ov-warns]');
+    if (n) { const c = PI.ovWarnings(); n.hidden = !!(c && c.length === 0); }
+  });
+
+  const start = (location.hash || '').replace('#', '');
+  if (start && PI.PAGES[start]) PI.go(start, false);
+})();
+
+/* ---------- Cálculos (se muestran en Sources) ---------- */
+dash.calc('ventas_combinadas', {
+  title: 'Ventas combinadas del trimestre', description: 'Suma de Revenue / Net Sales en USD de las empresas con datos en el último trimestre.',
+  inputs: ['valores'],
+  fn: (valores) => {
+    const latest = valores.reduce((m, r) => (r.period > m ? r.period : m), '');
+    const s = valores.filter((r) => r.metric === 'revenue' && r.period === latest && r.value !== '' && r.value != null).reduce((a, r) => a + (+r.value), 0);
+    return Math.round(s * 10) / 10;
+  }
+});
+dash.calc('participacion', {
+  title: 'Participación en las ventas combinadas', description: 'Porcentaje de cada empresa en las ventas combinadas del último trimestre, redondeado.',
+  inputs: ['valores'],
+  fn: (valores) => {
+    const latest = valores.reduce((m, r) => (r.period > m ? r.period : m), '');
+    const rows = valores.filter((r) => r.metric === 'revenue' && r.period === latest && r.value !== '' && r.value != null);
+    const total = rows.reduce((a, r) => a + (+r.value), 0);
+    return rows.map((r) => ({ company: r.company, value: +r.value, share: total ? Math.round((+r.value) / total * 100) : null })).sort((a, b) => b.value - a.value);
+  }
+});
+dash.calc('empresas_con_datos', {
+  title: 'Empresas con datos', description: 'Empresas con al menos una cifra en el último trimestre.',
+  inputs: ['valores'],
+  fn: (valores) => { const latest = valores.reduce((m, r) => (r.period > m ? r.period : m), ''); return new Set(valores.filter((r) => r.period === latest).map((r) => r.company)).size; }
+});
+dash.calc('total_empresas', {
+  title: 'Empresas monitoreadas', description: 'Número de empresas del catálogo.',
+  inputs: ['empresas'], fn: (empresas) => empresas.length
+});
+/* ---------- Estructura ---------- */
+dash.draw('crumb', function (el) {
+  const p = PI.PAGES[PI.state.page] || PI.PAGES.overview;
+  el.replaceChildren(PI.h('div', 'pi-crumb-group', p[0]), PI.h('div', 'pi-crumb-label', p[1]));
+});
+dash.draw('local-title', function (el) { const p = PI.PAGES[PI.state.page]; el.textContent = p ? p[1] : '—'; });
+dash.draw('latest-chip', function (el) { el.textContent = PI.latest() || '—'; });
+
+/* ---------- Overview ---------- */
+dash.draw('ov-latest', function (el) { el.textContent = PI.latest() || '—'; });
+dash.draw('ov-ncomp', function (el) { const d = dash.data('empresas_con_datos'); el.textContent = d.status === 'ok' ? String(d.data) : '—'; });
+dash.draw('ov-ntotal', function (el) { const d = dash.data('total_empresas'); el.textContent = d.status === 'ok' ? String(d.data) : '—'; });
+dash.draw('ov-total', function (el) {
+  const d = dash.data('ventas_combinadas');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  el.textContent = d.status === 'ok' ? PI.int(d.data) : '—';
+});
+dash.draw('ov-split', function (el) {
+  el.replaceChildren();
+  const d = dash.data('participacion');
+  if (d.status !== 'ok' || !d.data.length || !PI.emps()) return;
+  const total = d.data.reduce((a, r) => a + r.value, 0);
+  const bar = PI.h('div', 'ov-split-bar');
+  const leg = PI.h('div', 'ov-split-legend');
+  d.data.forEach(function (r) {
+    const seg = PI.h('div'); seg.style.width = (r.value / total * 100) + '%'; seg.style.background = PI.color(r.company); bar.append(seg);
+    const it = PI.h('span'); it.append(PI.dot(PI.color(r.company)), r.company + ' ');
+    const st = PI.mark(PI.h('strong', null, r.share + '%'), 'participacion', 'share', { company: r.company });
+    it.append(st); leg.append(it);
+  });
+  el.append(bar, leg);
+});
+dash.draw('ov-hint', function (el) {
+  const L = PI.latest(); const inds = PI.inds(); const ind = inds && inds.get(el.dataset.metric);
+  el.textContent = L && ind ? L + ' · ' + ind.unit : '—';
+});
+dash.draw('ov-list', function (el) {
+  el.replaceChildren();
+  const st = PI.status(['valores', 'indicadores', 'empresas']);
+  if (st === 'error') { el.append(PI.h('li', 'ov-nodata', 'No se pudieron cargar los datos.')); return; }
+  const v = PI.vals(), inds = PI.inds(); if (!v || !inds) return;
+  const L = PI.latest(); const metric = el.dataset.metric; const ind = inds.get(metric);
+  if (!ind) { el.append(PI.h('li', 'ov-nodata', 'Sin datos para ' + L)); return; }
+  const rows = v.filter((r) => r.metric === metric && r.period === L).sort((a, b) => b.value - a.value);
+  if (!rows.length) { el.append(PI.h('li', 'ov-nodata', 'Sin datos para ' + L)); return; }
+  const max = Math.max.apply(null, rows.map((r) => Math.abs(r.value)).concat([1]));
+  const fills = [];
+  rows.forEach(function (r, i) {
+    const li = PI.h('li');
+    const top = PI.h('div', 'ov-row-top');
+    const name = PI.h('span', 'ov-row-name'); name.append(PI.dot(PI.color(r.company)), PI.h('span', null, r.company));
+    if (r.data_class === 'calculated') { const c = PI.h('span', 'ov-calc', 'calc.'); c.title = r.source || 'Calculado'; name.append(c); }
+    const valbox = PI.h('span', 'ov-row-val');
+    const val = PI.mark(PI.h('span', null, nfFix(r.value, ind.unit)), 'valores', 'value', { metric: metric, company: r.company, period: L });
+    const up = (r.yoy || 0) >= 0;
+    const chip = PI.delta(r.yoy, ind.growth_unit, ind.higher_is_better ? up : !up);
+    if (chip._num) PI.mark(chip._num, 'valores', 'yoy', { metric: metric, company: r.company, period: L });
+    chip.title = 'Variación interanual en moneda de reporte';
+    valbox.append(val, chip);
+    top.append(name, valbox);
+    const track = PI.h('div', 'pi-track'); const fill = PI.h('div', 'pi-fill');
+    fill.style.background = i === 0 ? 'var(--barfill)' : 'var(--barmuted)';
+    track.append(fill); li.append(top, track); el.append(li);
+    fills.push([fill, Math.abs(r.value) / max * 100]);
+  });
+  requestAnimationFrame(() => fills.forEach((f) => { f[0].style.width = f[1] + '%'; }));
+  function nfFix(v, unit) { const d = unit === '%' || unit === 'x' ? 1 : 0; return new Intl.NumberFormat('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v); }
+});
+dash.draw('ov-warn-n', function (el) { const w = PI.ovWarnings(); el.textContent = w ? String(w.length) : '—'; });
+dash.draw('ov-warn-list', function (el) { el.replaceChildren(); (PI.ovWarnings() || []).forEach((t) => el.append(PI.h('li', null, t))); });
+
+/* ---------- Benchmarking ---------- */
+dash.draw('bm-metric', function (sel) {
+  const kind = PI.kindOf(sel); const inds = PI.inds(); const b = PI.bench(kind);
+  sel.replaceChildren(); if (!inds || !b) return;
+  const groups = new Map();
+  [...inds.values()].filter((x) => x.kind === kind).forEach((x) => { const k = x.category || 'other'; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(x); });
+  groups.forEach(function (items, cat) {
+    const og = document.createElement('optgroup'); og.label = PI.CATEGORY[cat] || cat;
+    items.forEach((x) => og.append(new Option(x.name, x.metric)));
+    sel.append(og);
+  });
+  sel.value = b.s.metric;
+  sel.onchange = () => { PI.state[kind].metric = sel.value; PI.refresh(kind); };
+});
+['bm-start', 'bm-end'].forEach(function (name) {
+  dash.draw(name, function (sel) {
+    const kind = PI.kindOf(sel); const s = PI.st(kind);
+    sel.replaceChildren(); if (!s.end) return;
+    PI.quarters('2015Q1', '2026Q4').reverse().forEach((q) => sel.append(new Option(q, q)));
+    sel.value = name === 'bm-start' ? s.start : s.end;
+    sel.onchange = () => { if (name === 'bm-start') s.start = sel.value; else s.end = sel.value; PI.refresh(kind); };
+  });
+});
+dash.draw('bm-cur', function (sel) {
+  const kind = PI.kindOf(sel); const b = PI.bench(kind);
+  sel.replaceChildren(new Option('USD', 'USD'), new Option('Moneda de reporte', 'original'));
+  if (!b) return;
+  sel.value = b.s.cur;
+  sel.disabled = !PI.monetary(b.ind);
+  sel.onchange = () => { PI.state[kind].cur = sel.value; PI.refresh(kind); };
+});
+dash.draw('bm-picker', function (el) {
+  const kind = PI.kindOf(el); const emps = PI.emps(); const s = PI.st(kind);
+  el.replaceChildren(); if (!emps || !s.sel) return;
+  const head = PI.h('div', 'bm-pick-head');
+  const links = PI.h('div', 'bm-pick-links');
+  const all = PI.h('button', null, 'Todas'); all.type = 'button'; all.onclick = () => { s.sel = emps.map((e) => e.company); PI.refresh(kind); };
+  const no = PI.h('button', null, 'Ninguna'); no.type = 'button'; no.onclick = () => { s.sel = []; PI.refresh(kind); };
+  links.append(all, no);
+  head.append(PI.h('span', 'pi-label', 'Empresas (' + s.sel.length + ')'), links);
+  const chips = PI.h('div', 'bm-chips');
+  emps.forEach(function (e) {
+    const on = s.sel.indexOf(e.company) >= 0;
+    const b = PI.h('button', 'bm-chipbtn' + (on ? ' on' : '')); b.type = 'button';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.append(PI.dot(e.color || '#64748b'), e.company);
+    b.onclick = () => { s.sel = on ? s.sel.filter((x) => x !== e.company) : s.sel.concat([e.company]); PI.refresh(kind); };
+    chips.append(b);
+  });
+  el.append(head, chips);
+});
+dash.draw('bm-desc', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.textContent = b && b.ind.description ? b.ind.name + ': ' + b.ind.description : '';
+});
+dash.draw('bm-warn', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b || !b.warnings.length) return;
+  const det = PI.h('details', 'pi-note pi-warn');
+  const sum = document.createElement('summary');
+  const txt = PI.h('span'); txt.append(PI.h('strong', null, b.warnings.length + ' advertencia' + (b.warnings.length === 1 ? '' : 's')), ' · ' + b.warnings[0]);
+  sum.append(PI.icon('triangle-alert'), txt, PI.icon('chevron-down', 'chev'));
+  const ul = PI.h('ul'); b.warnings.forEach((w) => ul.append(PI.h('li', null, w)));
+  det.append(sum, ul); el.append(det);
+});
+dash.draw('bm-trend-title', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b) { el.textContent = '—'; return; }
+  el.append(b.ind.name + ' ', PI.h('span', null, '· ' + b.unit));
+});
+
+dash.draw('bm-trend', function (el) {
+  const kind = PI.kindOf(el); const b = PI.bench(kind);
+  el.replaceChildren(); if (!b) return;
+  const W = Math.max(260, el.clientWidth || 600), H = 300;
+  const unit = b.unit;
+  const all = b.series.reduce((a, x) => a.concat(x.points.map((p) => p.shown)), []).filter((v) => v != null);
+  if (!all.length) return;
+  const y = d3.scaleLinear().domain([Math.min(0, d3.min(all)), Math.max(0, d3.max(all))]).nice(5);
+  const m = { t: 8, r: 16, b: 28, l: 64 };
+  y.range([H - m.b, m.t]);
+  const x = d3.scalePoint().domain(b.periods).range([m.l + 6, W - m.r - 6]).padding(0.15);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', b.ind.name + ' por empresa y trimestre, ' + unit).style('display', 'block').style('width', '100%');
+  const gGrid = svg.append('g');
+  y.ticks(5).forEach(function (t) {
+    gGrid.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--grid)').attr('stroke-dasharray', '3 3');
+    gGrid.append('text').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '11px').style('fill', 'var(--muted)').text(PI.fmt(t, unit));
+  });
+  const step = Math.max(1, Math.ceil(b.periods.length / Math.max(2, Math.floor((W - m.l - m.r) / 60))));
+  b.periods.forEach(function (p, i) {
+    if (i % step) return;
+    svg.append('text').attr('x', x(p)).attr('y', H - m.b + 18).attr('text-anchor', 'middle').style('font-size', '11px').style('fill', 'var(--muted)').text(p);
+  });
+  const cursor = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cursor)').style('opacity', 0);
+  const line = d3.line().x((d) => x(d.period)).y((d) => y(d.shown));
+  b.series.forEach(function (sr) {
+    const pts = sr.points.filter((p) => p.shown != null && b.periods.indexOf(p.period) >= 0);
+    if (!pts.length) return;
+    const path = svg.append('path').datum(pts).attr('d', line).style('fill', 'none').style('stroke', sr.color).style('stroke-width', 2);
+    if (!PI.drawnOnce && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const len = path.node().getTotalLength();
+      path.attr('stroke-dasharray', len + ' ' + len).attr('stroke-dashoffset', len).transition().duration(800).ease(d3.easeCubicOut).attr('stroke-dashoffset', 0).on('end', function () { d3.select(this).attr('stroke-dasharray', null); });
+    }
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (d) => x(d.period)).attr('cy', (d) => y(d.shown)).attr('r', 3)
+      .style('fill', 'var(--surface)').style('stroke', sr.color).style('stroke-width', 2);
+  });
+  PI.drawnOnce = true;
+  const act = svg.append('g');
+  const leg = PI.h('div', 'bm-legend');
+  b.series.forEach(function (sr) {
+    const it = PI.h('span'); it.style.color = sr.color;
+    const sw = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    sw.setAttribute('width', '14'); sw.setAttribute('height', '14'); sw.setAttribute('viewBox', '0 0 32 32');
+    sw.innerHTML = '<path stroke-width="4" fill="none" stroke="currentColor" d="M0,16h10.667A5.333,5.333,0,1,1,21.333,16H32M21.333,16A5.333,5.333,0,1,1,10.667,16"></path>';
+    it.append(sw, sr.company); leg.append(it);
+  });
+  el.append(leg);
+  const tip = PI.h('div', 'pi-tip'); tip.hidden = true; el.append(tip);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', function (ev) {
+      const px = d3.pointer(ev)[0];
+      const p = d3.least(b.periods, (q) => Math.abs(x(q) - px));
+      cursor.attr('x1', x(p)).attr('x2', x(p)).style('opacity', 1);
+      act.selectAll('*').remove();
+      tip.replaceChildren(PI.h('div', 'pi-tip-h', p));
+      let any = false;
+      b.series.forEach(function (sr) {
+        const pt = sr.points.find((q) => q.period === p);
+        if (!pt || pt.shown == null) return;
+        any = true;
+        act.append('circle').attr('cx', x(p)).attr('cy', y(pt.shown)).attr('r', 5).style('fill', sr.color).style('stroke', 'var(--surface)').style('stroke-width', 2);
+        const row = PI.h('div', 'pi-tip-row');
+        const main = PI.h('div', 'pi-tip-main');
+        const left = PI.h('span'); left.append(PI.dot(sr.color), sr.company);
+        main.append(left, PI.h('b', null, PI.fmt(pt.shown, unit) + ' ' + unit));
+        const bits = [PI.CLASS[pt.data_class] || pt.data_class, pt.fiscal_label];
+        if (pt.fx_rate && pt.original_currency && pt.original_currency !== 'USD' && !b.orig) bits.push(pt.original_currency + ' ' + PI.fmt(pt.original_value) + ' @ ' + pt.fx_rate);
+        if (pt.yoy != null) bits.push('YoY ' + PI.growth(pt.yoy, b.ind.growth_unit));
+        row.append(main, PI.h('div', 'pi-tip-sub', bits.join(' · ')));
+        tip.append(row);
+      });
+      if (!any) tip.append(PI.h('div', 'pi-tip-sub', 'Sin datos en este período'));
+      tip.hidden = false;
+      const scale = el.clientWidth / W;
+      let lx = x(p) * scale + 14;
+      if (lx + tip.offsetWidth > el.clientWidth) lx = x(p) * scale - tip.offsetWidth - 14;
+      tip.style.left = Math.max(0, lx) + 'px';
+      tip.style.top = '8px';
+    })
+    .on('pointerleave', function () { tip.hidden = true; cursor.style('opacity', 0); act.selectAll('*').remove(); });
+});
+
+dash.draw('bm-rank', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b || !b.ranking.length) return;
+  const rows = b.ranking;
+  const W = Math.max(240, el.clientWidth || 300), H = Math.max(160, rows.length * 34 + 30);
+  const lw = 120, rpad = 48;
+  const yb = d3.scaleBand().domain(rows.map((r) => r.company)).range([0, H]).paddingInner(0.1).paddingOuter(0.05);
+  const maxv = d3.max(rows, (r) => Math.max(0, r.value)) || 1;
+  const xs = d3.scaleLinear().domain([0, maxv]).range([lw, W - rpad]);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', 'Ranking por último período de cada empresa').style('display', 'block').style('width', '100%');
+  rows.forEach(function (r) {
+    const cy = yb(r.company) + yb.bandwidth() / 2;
+    svg.append('text').attr('x', lw - 8).attr('y', cy).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '11px').style('fill', 'var(--muted)').text(r.company);
+    const w = Math.max(0, xs(Math.max(0, r.value)) - lw);
+    const h = 18, rr = Math.min(9, w);
+    const y0 = cy - h / 2;
+    svg.append('path').style('fill', r.color)
+      .attr('d', 'M' + lw + ',' + y0 + 'h' + Math.max(0, w - rr) + 'a' + rr + ',' + (h / 2) + ' 0 0 1 0,' + h + 'h-' + Math.max(0, w - rr) + 'z');
+    const t = svg.append('text').attr('x', lw + w + 6).attr('y', cy).attr('dy', '0.32em').style('font-size', '11px').style('fill', 'var(--text2)').text(PI.fmt(r.value, b.unit));
+    PI.mark(t.node(), 'valores', b.field, { metric: b.s.metric, company: r.company, period: r.period });
+    const tt = document.createElementNS('http://www.w3.org/2000/svg', 'title'); tt.textContent = r.company + ': ' + PI.fmt(r.value, b.unit) + ' ' + b.unit + ' (' + r.period + ')';
+    t.node().append(tt);
+  });
+});
+
+dash.draw('bm-modes', function (el) {
+  const kind = PI.kindOf(el); const b = PI.bench(kind);
+  el.replaceChildren(); if (!b) return;
+  [['value', 'Valor (' + b.unit + ')'], ['qoq', 'QOQ'], ['yoy', 'YOY']].forEach(function (m) {
+    const bt = PI.h('button', b.s.mode === m[0] ? 'on' : '', m[1]); bt.type = 'button';
+    bt.setAttribute('aria-pressed', b.s.mode === m[0] ? 'true' : 'false');
+    bt.onclick = () => { b.s.mode = m[0]; dash.draw('bm-modes'); dash.draw('bm-table'); };
+    el.append(bt);
+  });
+});
+PI.tablePeriods = (b) => b.periods.filter((p) => b.series.some((s) => s.points.some((x) => x.period === p)));
+dash.draw('bm-thead', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b) return;
+  const tr = PI.h('tr'); tr.append(PI.h('th', null, 'Empresa'));
+  PI.tablePeriods(b).forEach((p) => tr.append(PI.h('th', null, p)));
+  el.append(tr);
+});
+dash.draw('bm-table', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b) return;
+  const periods = PI.tablePeriods(b);
+  b.series.forEach(function (sr) {
+    const tr = PI.h('tr');
+    const first = PI.h('td'); first.append(PI.dot(sr.color), sr.company); tr.append(first);
+    periods.forEach(function (p) {
+      const pt = sr.points.find((x) => x.period === p);
+      if (!pt) { tr.append(PI.h('td', 'na', '—')); return; }
+      const mode = b.s.mode;
+      const field = mode === 'value' ? b.field : mode;
+      const txt = mode === 'value' ? PI.fmt(pt.shown, b.unit) : PI.growth(mode === 'qoq' ? pt.qoq : pt.yoy, b.ind.growth_unit);
+      const td = PI.h('td');
+      const sp = PI.h('span', null, txt);
+      if ((mode === 'value' ? pt.shown : pt[mode]) != null) PI.mark(sp, 'valores', field, { metric: b.s.metric, company: sr.company, period: p });
+      td.append(sp);
+      if (pt.data_class === 'calculated') td.append(PI.h('sup', 'sup-c', 'c'));
+      if (pt.data_class === 'estimated') td.append(PI.h('sup', 'sup-e', 'e'));
+      td.title = [PI.CLASS[pt.data_class], pt.source, pt.document && (pt.document + (pt.page ? ' p.' + pt.page : '')), pt.fx_rate && ('TC ' + pt.fx_rate)].filter(Boolean).join(' · ');
+      tr.append(td);
+    });
+    el.append(tr);
+  });
+});
+dash.draw('bm-defs', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  el.replaceChildren(); if (!b) return;
+  const withData = b.series.filter((s) => s.points.length).map((s) => s.company);
+  const missing = withData.filter((c) => !b.defs.some((d) => d.company === c));
+  if (!b.defs.length && !missing.length) return;
+  const card = PI.h('div', 'pi-card bm-defs-card');
+  const t = PI.h('div', 'bm-defs-title'); t.append(PI.icon('book-open'), 'Cómo lo define cada empresa');
+  card.append(t);
+  if (b.defs.length) {
+    const dl = PI.h('dl', 'bm-defs-grid');
+    b.defs.forEach(function (d) {
+      const box = PI.h('div', 'bm-def');
+      const dt = PI.h('dt', null, d.company); if (d.label) dt.append(PI.h('span', null, ' · “' + d.label + '”'));
+      box.append(dt, PI.h('dd', null, d.text));
+      if (d.document || d.page) box.append(PI.h('dd', 'src', (d.document || '') + (d.page ? ' · p.' + d.page : '')));
+      dl.append(box);
+    });
+    card.append(dl);
+  }
+  if (missing.length) card.append(PI.h('p', 'bm-defs-missing', 'Sin definición registrada: ' + missing.join(', ') + '. Agrégala en Data Management → Indicadores.'));
+  el.append(card);
+});
+dash.draw('bm-foot', function (el) {
+  const b = PI.bench(PI.kindOf(el));
+  if (!b) { el.textContent = ''; return; }
+  let t = '';
+  if (b.ind.fx_rate_type && !b.orig) t += 'Convertido a USD con tipo de cambio ' + (b.ind.fx_rate_type === 'average' ? 'promedio del período' : 'de cierre') + ' (escenario ' + (b.ind.scenario || 'Base') + '). ';
+  t += 'QoQ y YoY se calculan en moneda de reporte' + (b.ind.growth_unit === 'pp' ? ', en puntos porcentuales' : b.ind.growth_unit === 'x' ? ', como diferencia del múltiplo' : '') + '.';
+  el.textContent = t;
+});
+
+/* ---------- Global Map ---------- */
+(function () {
+  const FT = { pulp_mill: 'Planta de celulosa', integrated_mill: 'Celulosa + papel integrada', paper_mill: 'Planta de papel', board_mill: 'Planta de cartulinas', packaging_plant: 'Planta de packaging', tissue_plant: 'Planta tissue', consumer_goods_plant: 'Bienes de consumo', panel_plant: 'Planta de paneles', sawmill: 'Aserradero', other: 'Otra' };
+  const FS = { operating: 'En operación', under_construction: 'En construcción', announced: 'Anunciada', idle: 'Detenida', closed: 'Cerrada' };
+  const PREC = {
+    exact: ['Exacta', 'Coordenadas de la planta publicadas o verificadas'], address: ['Dirección', 'Geolocalizada desde la dirección publicada'],
+    city: ['Ciudad', 'Centro de la ciudad publicada; la planta puede estar a varios km'], region: ['Región', 'Centro de la región publicada; solo indica la zona'],
+    unknown: ['Sin ubicación', 'La empresa no publica ubicación; no se muestra en el mapa']
+  };
+  const PS = { announced: 'Anunciado', under_study: 'En estudio', permitting: 'Tramitación ambiental', approved: 'Aprobado', under_construction: 'En construcción', commissioning: 'Puesta en marcha', completed: 'Completado', on_hold: 'En pausa', cancelled: 'Cancelado' };
+  const STATUS = { pending_review: 'Pendiente de revisión', validated: 'Validado', rejected: 'Rechazado' };
+  PI.MAP = { FT, FS, PREC, PS, STATUS };
+  PI.ES_COUNTRY = {
+    'Brazil': 'Brasil', 'Peru': 'Perú', 'United States of America': 'Estados Unidos', 'Mexico': 'México', 'Canada': 'Canadá',
+    'Finland': 'Finlandia', 'Sweden': 'Suecia', 'Norway': 'Noruega', 'Germany': 'Alemania', 'France': 'Francia', 'Spain': 'España',
+    'United Kingdom': 'Reino Unido', 'Ireland': 'Irlanda', 'Italy': 'Italia', 'Poland': 'Polonia', 'Russia': 'Rusia', 'Ukraine': 'Ucrania',
+    'Belgium': 'Bélgica', 'Netherlands': 'Países Bajos', 'Denmark': 'Dinamarca', 'Austria': 'Austria', 'Czechia': 'Chequia', 'Switzerland': 'Suiza',
+    'Turkey': 'Turquía', 'Egypt': 'Egipto', 'South Africa': 'Sudáfrica', 'Morocco': 'Marruecos', 'Algeria': 'Argelia', 'Libya': 'Libia',
+    'Ethiopia': 'Etiopía', 'Kenya': 'Kenia', 'Dem. Rep. Congo': 'R. D. del Congo', 'Cameroon': 'Camerún', 'Central African Rep.': 'R. Centroafricana',
+    'S. Sudan': 'Sudán del Sur', 'Sudan': 'Sudán', 'Tunisia': 'Túnez', 'Niger': 'Níger', 'Chad': 'Chad', 'Mali': 'Malí',
+    'China': 'China', 'Japan': 'Japón', 'India': 'India', 'Indonesia': 'Indonesia', 'Thailand': 'Tailandia', 'Philippines': 'Filipinas',
+    'South Korea': 'Corea del Sur', 'North Korea': 'Corea del Norte', 'Saudi Arabia': 'Arabia Saudita', 'Iran': 'Irán', 'Iraq': 'Irak',
+    'Afghanistan': 'Afganistán', 'Pakistan': 'Pakistán', 'Kazakhstan': 'Kazajistán', 'Mongolia': 'Mongolia', 'Malaysia': 'Malasia',
+    'Australia': 'Australia', 'New Zealand': 'Nueva Zelanda', 'Papua New Guinea': 'Papúa Nueva Guinea', 'Greenland': 'Groenlandia',
+    'Dominican Rep.': 'Rep. Dominicana', 'Haiti': 'Haití', 'Panama': 'Panamá', 'Belize': 'Belice', 'Falkland Is.': 'Islas Malvinas',
+    'Fr. S. Antarctic Lands': 'Tierras Australes Francesas', 'Iceland': 'Islandia', 'Greece': 'Grecia', 'Romania': 'Rumania', 'Hungary': 'Hungría',
+    'Lithuania': 'Lituania', 'Latvia': 'Letonia', 'Estonia': 'Estonia', 'Belarus': 'Bielorrusia', 'Syria': 'Siria', 'Jordan': 'Jordania',
+    'Yemen': 'Yemen', 'Oman': 'Omán', 'Madagascar': 'Madagascar', 'Mozambique': 'Mozambique', 'Zambia': 'Zambia', 'Angola': 'Angola',
+    'Namibia': 'Namibia', 'Botswana': 'Botsuana', 'Zimbabwe': 'Zimbabue', 'Tanzania': 'Tanzania', 'Nigeria': 'Nigeria', 'Gabon': 'Gabón',
+    'Mauritania': 'Mauritania', 'W. Sahara': 'Sáhara Occidental', 'Uzbekistan': 'Uzbekistán', 'Turkmenistan': 'Turkmenistán', 'Myanmar': 'Myanmar',
+    'Vietnam': 'Vietnam', 'Cambodia': 'Camboya', 'Laos': 'Laos', 'Taiwan': 'Taiwán', 'Bangladesh': 'Bangladés', 'Nepal': 'Nepal'
+  };
+  const M = PI.map = { sel: null, country: '', type: '', product: '', status: '', layers: { f: true, p: true }, pick: null };
+  const n = (x) => (x === '' || x == null) ? null : +x;
+  const es = (v, d) => Number(v).toLocaleString('es-CL', { maximumFractionDigits: d });
+  PI.fmtCap = (f) => f.capacity != null ? es(f.capacity, 1) + ' ' + (f.capacity_unit || '') : null;
+  PI.isUrl = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
+
+  PI.mapData = function () {
+    const pl = dash.data('plantas'), pr = dash.data('proyectos'), emps = PI.emps();
+    if (pl.status !== 'ok' || !emps) return null;
+    if (PI._pls !== pl.data) { PI._pls = pl.data; PI._pl = pl.data.map((f) => Object.assign({}, f, { latitude: n(f.latitude), longitude: n(f.longitude), capacity: n(f.capacity), ownership_pct: n(f.ownership_pct) })); }
+    const sel = M.sel || emps.map((e) => e.company);
+    const q = M.product.trim().toLowerCase();
+    const all = PI._pl;
+    const fac = all.filter((f) => sel.indexOf(f.company) >= 0 && (!M.country || f.country === M.country) && (!M.type || f.facility_type === M.type)
+      && (!q || (f.products || '').toLowerCase().indexOf(q) >= 0) && (!M.status || f.status === M.status));
+    const projAll = pr.status === 'ok' ? pr.data.map((p) => Object.assign({}, p, { latitude: n(p.latitude), longitude: n(p.longitude) })) : [];
+    const proj = projAll.filter((p) => sel.indexOf(p.company) >= 0 && (!M.country || p.country === M.country));
+    return {
+      all, fac, proj, sel,
+      placed: fac.filter((f) => f.latitude != null),
+      unplaced: fac.filter((f) => f.latitude == null),
+      placedProj: proj.filter((p) => p.latitude != null && ['completed', 'cancelled'].indexOf(p.status) < 0)
+    };
+  };
+  PI.mapRefresh = function () { ['map-picker', 'map-country', 'map-canvas', 'map-counts', 'map-detail', 'map-n', 'map-table', 'map-unplaced'].forEach((x) => dash.draw(x)); };
+  PI.mapPick = function (kind, id) { M.pick = { kind: kind, id: String(id) }; ['map-canvas', 'map-detail', 'map-table'].forEach((x) => dash.draw(x)); };
+
+  document.querySelectorAll('[data-map-filter]').forEach(function (el) {
+    el.addEventListener(el.tagName === 'INPUT' ? 'input' : 'change', function () { M[el.dataset.mapFilter] = el.value; PI.mapRefresh(); });
+  });
+  document.querySelectorAll('[data-map-layer]').forEach(function (el) {
+    el.addEventListener('change', function () { M.layers[el.dataset.mapLayer] = el.checked; dash.draw('map-canvas'); });
+  });
+})();
+
+dash.draw('map-picker', function (el) {
+  const emps = PI.emps(); el.replaceChildren(); if (!emps) return;
+  const M = PI.map; const sel = M.sel || emps.map((e) => e.company);
+  const head = PI.h('div', 'bm-pick-head'); const links = PI.h('div', 'bm-pick-links');
+  const all = PI.h('button', null, 'Todas'); all.type = 'button'; all.onclick = () => { M.sel = emps.map((e) => e.company); PI.mapRefresh(); };
+  const no = PI.h('button', null, 'Ninguna'); no.type = 'button'; no.onclick = () => { M.sel = []; PI.mapRefresh(); };
+  links.append(all, no); head.append(PI.h('span', 'pi-label', 'Empresas (' + sel.length + ')'), links);
+  const chips = PI.h('div', 'bm-chips');
+  emps.forEach(function (e) {
+    const on = sel.indexOf(e.company) >= 0;
+    const b = PI.h('button', 'bm-chipbtn' + (on ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.append(PI.dot(e.color || '#64748b'), e.company);
+    b.onclick = () => { M.sel = on ? sel.filter((x) => x !== e.company) : sel.concat([e.company]); PI.mapRefresh(); };
+    chips.append(b);
+  });
+  el.append(head, chips);
+});
+dash.draw('map-country', function (sel) {
+  const d = PI.mapData(); sel.replaceChildren(new Option('Todos', ''));
+  if (!d) return;
+  [...new Set(d.all.map((f) => f.country))].sort().forEach((c) => sel.append(new Option(PI.COUNTRY[c] || c, c)));
+  sel.value = PI.map.country;
+  sel.onchange = () => { PI.map.country = sel.value; PI.mapRefresh(); };
+});
+
+dash.draw('map-canvas', {
+  mount: function (el) {
+    el.replaceChildren();
+    const H = 560;
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Mapa de plantas y proyectos de inversión');
+    const ocean = svg.append('rect').attr('x', 0).attr('y', 0).attr('height', H).style('fill', '#aad3df');
+    const gLand = svg.append('g');
+    const gLabels = svg.append('g').style('pointer-events', 'none');
+    const gMarks = svg.append('g');
+    const zoomBox = PI.h('div', 'map-zoom');
+    const zin = PI.h('button'); zin.type = 'button'; zin.setAttribute('aria-label', 'Acercar'); zin.append(PI.icon('plus'));
+    const zout = PI.h('button'); zout.type = 'button'; zout.setAttribute('aria-label', 'Alejar'); zout.append(PI.icon('minus'));
+    zoomBox.append(zin, zout);
+    const attr = PI.h('div', 'map-attr', 'Mapa base: Natural Earth');
+    const tip = PI.h('div', 'map-tip'); tip.hidden = true;
+    el.append(zoomBox, attr, tip);
+    const made = { svg, ocean, gLand, gLabels, gMarks, tip, H, t: d3.zoomIdentity, W: 0, geoKey: null, marks: [], labels: [] };
+    made.zoom = d3.zoom().scaleExtent([0.5, 64]).on('zoom', function (ev) { made.t = ev.transform; made.place(); });
+    svg.call(made.zoom).on('dblclick.zoom', null);
+    zin.onclick = () => svg.transition().duration(250).call(made.zoom.scaleBy, 2);
+    zout.onclick = () => svg.transition().duration(250).call(made.zoom.scaleBy, 0.5);
+    made.place = function () {
+      const t = made.t;
+      made.gLand.attr('transform', t.toString());
+      made.marks.forEach(function (m) {
+        const p = t.apply(m.xy);
+        m.node.setAttribute('cx', p[0]); m.node.setAttribute('cy', p[1]);
+      });
+      const k2 = t.k * t.k;
+      made.labels.forEach(function (l) {
+        const show = l.area * k2 > 2600;
+        l.node.style.display = show ? '' : 'none';
+        if (show) { const p = t.apply(l.xy); l.node.setAttribute('x', p[0]); l.node.setAttribute('y', p[1]); }
+      });
+      made.tip.hidden = true;
+    };
+    return made;
+  },
+  update: function (el, made) {
+    const W = Math.max(280, el.clientWidth || 800), H = made.H;
+    const proj = d3.geoMercator().scale(2048 / (2 * Math.PI)).center([-55, -15]).translate([W / 2, H / 2]);
+    made.svg.attr('viewBox', '0 0 ' + W + ' ' + H);
+    made.ocean.attr('width', W);
+    const tl = proj([-180, 85]), br = proj([180, -85]);
+    made.zoom.extent([[0, 0], [W, H]]).translateExtent([[tl[0], tl[1]], [br[0], br[1]]]);
+    const g = dash.data('paises');
+    const key = (g.status === 'ok' ? 'ok' : g.status) + W;
+    if (made.geoKey !== key) {
+      made.gLand.selectAll('*').remove();
+      if (g.status === 'ok' && g.data && g.data.features) {
+        const path = d3.geoPath(proj);
+        const feats = g.data.features.map(function (f) {
+          if (f.geometry.type === 'MultiPolygon' && d3.geoArea(f) > 2 * Math.PI) {
+            return { type: 'Feature', properties: f.properties, geometry: { type: 'MultiPolygon', coordinates: f.geometry.coordinates.map((p) => p.map((r) => r.slice().reverse())) } };
+          }
+          return f;
+        });
+        made.gLand.selectAll('path.land').data(feats.filter((f) => f.properties.name !== '__borders')).join('path').attr('class', 'land')
+          .attr('d', path).style('fill', '#f2efe9').style('stroke', 'none');
+        made.gLand.selectAll('path.bd').data(feats.filter((f) => f.properties.name === '__borders')).join('path').attr('class', 'bd')
+          .attr('d', path).style('fill', 'none').style('stroke', '#a58fa8').style('stroke-width', 1).style('stroke-dasharray', '4 2').attr('vector-effect', 'non-scaling-stroke');
+        made.gLabels.selectAll('*').remove();
+        made.labels = [];
+        feats.filter((f) => f.properties.name !== '__borders').forEach(function (f) {
+          let best = null, bestA = 0;
+          f.geometry.coordinates.forEach(function (poly) {
+            const pf = { type: 'Polygon', coordinates: poly };
+            const a = path.area(pf);
+            if (a > bestA) { bestA = a; best = pf; }
+          });
+          if (!best || bestA < 4) return;
+          const xy = path.centroid(best);
+          if (!isFinite(xy[0]) || !isFinite(xy[1])) return;
+          const node = made.gLabels.append('text').attr('text-anchor', 'middle').attr('dy', '0.35em')
+            .style('font-size', '11px').style('fill', '#555').style('paint-order', 'stroke').style('stroke', 'rgba(255,255,255,.85)').style('stroke-width', 3)
+            .style('font-family', 'Arial, Helvetica, sans-serif')
+            .text(PI.ES_COUNTRY[f.properties.name] || f.properties.name).node();
+          made.labels.push({ xy, area: bestA, node });
+        });
+      }
+      made.geoKey = key;
+    }
+    made.gMarks.selectAll('*').remove();
+    made.marks = [];
+    const d = PI.mapData();
+    if (d) {
+      const M = PI.map;
+      const tip = made.tip;
+      const show = function (m, text) {
+        tip.textContent = text; tip.hidden = false;
+        const p = made.t.apply(m.xy);
+        let left = p[0] + m.r + 8;
+        if (left + tip.offsetWidth > W) left = p[0] - m.r - 8 - tip.offsetWidth;
+        tip.style.left = left + 'px'; tip.style.top = (p[1] - tip.offsetHeight / 2) + 'px';
+      };
+      const add = function (o, style, text, onClick, data) {
+        const xy = proj([o.longitude, o.latitude]);
+        const c = made.gMarks.append('circle').attr('r', style.radius)
+          .style('stroke', style.color).style('stroke-width', style.weight).style('fill', style.fillColor).style('fill-opacity', style.fillOpacity)
+          .attr('stroke-dasharray', style.dash || null);
+        PI.mark(c.node(), data[0], 'name', { id: data[1] });
+        const m = { xy, node: c.node(), r: style.radius };
+        c.on('pointerenter', () => show(m, text)).on('pointerleave', () => { tip.hidden = true; }).on('click', (ev) => { ev.stopPropagation(); onClick(); });
+        made.marks.push(m);
+      };
+      if (M.layers.f) d.placed.forEach(function (f) {
+        const color = PI.color(f.company);
+        const selected = M.pick && M.pick.kind === 'f' && M.pick.id === String(f.id);
+        const base = { color, fillColor: color, weight: selected ? 3 : 1.5 };
+        const st = f.location_precision === 'region' ? Object.assign(base, { radius: 16, fillOpacity: 0.12, dash: '4 4' })
+          : f.location_precision === 'city' ? Object.assign(base, { radius: 8, fillOpacity: 0.45, dash: '3 3' })
+          : Object.assign(base, { radius: 7, fillOpacity: 0.9 });
+        const cap = PI.fmtCap(f);
+        add(f, st, f.name + ' · ' + f.company + (cap ? ' · ' + cap : ''), () => PI.mapPick('f', f.id), ['plantas', f.id]);
+      });
+      if (M.layers.p) d.placedProj.forEach(function (p) {
+        const selected = M.pick && M.pick.kind === 'p' && M.pick.id === String(p.id);
+        add(p, { color: PI.color(p.company), fillColor: '#ffffff', fillOpacity: 1, weight: selected ? 5 : 3, radius: 9, dash: p.location_precision === 'region' ? '4 3' : null },
+          'Proyecto: ' + p.name + ' · ' + p.company + ' · ' + (PI.MAP.PS[p.status] || p.status), () => PI.mapPick('p', p.id), ['proyectos', p.id]);
+      });
+    }
+    made.place();
+  }
+});
+
+dash.draw('map-counts', function (el) {
+  const d = PI.mapData(); if (!d) { el.textContent = '—'; return; }
+  const withCap = d.fac.filter((f) => f.capacity != null && f.capacity_unit_code === 'kt_y' && /pulp|integrated/.test(f.facility_type)).length;
+  el.textContent = d.fac.length + ' plantas · ' + d.placed.length + ' en el mapa · ' + withCap + ' con capacidad de celulosa publicada';
+});
+dash.draw('map-n', function (el) { const d = PI.mapData(); el.textContent = d ? String(d.fac.length) : '—'; });
+dash.draw('map-unplaced', function (el) {
+  const d = PI.mapData(); el.textContent = d && d.unplaced.length ? d.unplaced.length + ' plantas sin ubicación publicada no aparecen en el mapa.' : '';
+});
+
+dash.draw('map-detail', function (el) {
+  el.replaceChildren();
+  const d = PI.mapData(); const M = PI.map; const X = PI.MAP;
+  const pick = M.pick;
+  if (!d || !pick) { el.append(PI.h('p', 'md-empty', 'Selecciona una planta en el mapa o en la lista para ver su ficha.')); return; }
+  if (pick.kind === 'p') {
+    const p = (dash.data('proyectos').data || []).find((x) => String(x.id) === pick.id);
+    if (!p) { el.append(PI.h('p', 'md-empty', 'Selecciona una planta en el mapa o en la lista para ver su ficha.')); return; }
+    const box = PI.h('div', 'md-proj');
+    box.append(PI.h('div', 'md-kicker', 'Proyecto de inversión'));
+    box.append(PI.mark(PI.h('div', 'md-title', p.name), 'proyectos', 'name', { id: p.id }));
+    box.append(PI.h('div', 'md-sub', p.company + ' · ' + (X.PS[p.status] || p.status) + (p.progress_pct ? ' · ' + Number(p.progress_pct) + '% de avance' : '')));
+    const capex = p.capex ? p.capex_currency + ' ' + Number(p.capex).toLocaleString('es-CL', { maximumFractionDigits: 2 }) + ' ' + (p.capex_unit_code === 'ccy_bn' ? 'bn' : p.capex_unit_code === 'ccy_m' ? 'm' : '') : 'no publicado';
+    const cap = p.added_capacity ? Number(p.added_capacity).toLocaleString('es-CL', { maximumFractionDigits: 2 }) + ' ' + p.added_capacity_unit : 'no publicada';
+    box.append(PI.h('div', null, 'CAPEX: ' + capex), PI.h('div', null, 'Capacidad adicional: ' + cap), PI.h('div', null, 'Puesta en marcha: ' + (p.expected_startup_label || 'no publicada')));
+    box.append(PI.h('div', 'md-sub', 'Ubicación: ' + (X.PREC[p.location_precision] || ['—'])[0] + ' · información al ' + (p.last_update || '—')));
+    const go = PI.h('button', null, 'Ver historial en Investment Projects →'); go.type = 'button'; go.onclick = () => { PI.pj.pick = String(p.id); PI.go('projects'); };
+    box.append(go);
+    el.append(box);
+    return;
+  }
+  const f = d.all.find((x) => String(x.id) === pick.id);
+  if (!f) { el.append(PI.h('p', 'md-empty', 'Selecciona una planta en el mapa o en la lista para ver su ficha.')); return; }
+  const color = PI.color(f.company);
+  const st = PI.h('div', 'md-stack');
+  const head = PI.h('div');
+  const title = PI.h('div', 'md-title'); title.append(PI.dot(color), PI.mark(PI.h('span', null, f.name), 'plantas', 'name', { id: f.id }));
+  head.append(title, PI.h('div', 'md-sub', f.company + ' · ' + (X.FT[f.facility_type] || f.facility_type)));
+  const chips = PI.h('div', 'md-chips');
+  chips.append(PI.h('span', 'md-soft', X.FS[f.status] || f.status));
+  head.append(chips);
+  st.append(head);
+  const rows = PI.h('div', 'md-rows');
+  const row = function (k, v) { if (!v) return; const r = PI.h('div'); r.append(PI.h('span', null, k)); const s = PI.h('span'); if (typeof v === 'string') s.textContent = v; else s.append(v); r.append(s); rows.append(r); };
+  row('Productos', f.products);
+  const cap = PI.fmtCap(f);
+  if (cap) {
+    const c = PI.h('span'); c.append(PI.mark(PI.h('span', null, cap), 'plantas', 'capacity', { id: f.id }));
+    if (f.capacity_data_class === 'calculated') c.append(PI.h('sup', 'sup-c', 'c'));
+    if (f.capacity_year) c.append(PI.h('span', 'md-sub', ' (' + f.capacity_year + ')'));
+    row('Capacidad', c);
+  }
+  row('Participación', f.ownership_pct != null ? f.ownership_pct + '%' : null);
+  row('Ubicación', [f.address, f.city, f.region, PI.COUNTRY[f.country] || f.country].filter(Boolean).join(', '));
+  const pr = X.PREC[f.location_precision] || ['—', ''];
+  const prs = PI.h('span', null, pr[0]); prs.title = pr[1]; row('Precisión', prs);
+  st.append(rows);
+  if (f.location_precision !== 'exact' && f.location_precision !== 'unknown') st.append(PI.h('p', 'md-hint', pr[1] + '.'));
+  if (f.notes) st.append(PI.h('p', 'md-notes', f.notes));
+  const links = PI.h('div', 'md-links');
+  const link = function (href, text) { if (!PI.isUrl(href)) return; const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noreferrer'; a.append(text, PI.icon('external-link')); links.append(a); };
+  link(f.source_url, 'Fuente de capacidad/datos ');
+  link(f.location_source, 'Fuente de la ubicación ');
+  if (f.page) links.append(PI.h('div', null, 'Documento p.' + f.page));
+  if (f.coordinates_source) links.append(PI.h('div', null, 'Coordenadas: ' + f.coordinates_source));
+  if (links.childNodes.length) st.append(links);
+  const sd = PI.h('div'); sd.append(PI.h('div', 'md-h', 'Paradas registradas'));
+  const sds = (dash.data('paradas').data || []).filter((s) => String(s.facility_id) === String(f.id));
+  if (sds.length) {
+    const ul = PI.h('ul', 'md-list');
+    sds.forEach((s) => ul.append(PI.h('li', null, (s.period || '') + ' · ' + (s.shutdown_type === 'planned' ? 'Programada' : 'No programada') + (s.line ? ' · ' + s.line : '') + ' — ' + (s.description || ''))));
+    sd.append(ul);
+  } else sd.append(PI.h('p', 'md-sub', 'Ninguna.'));
+  st.append(sd);
+  el.append(st);
+});
+
+dash.draw('map-table', function (tb) {
+  tb.replaceChildren();
+  const d = PI.mapData(); if (!d) return;
+  const X = PI.MAP; const M = PI.map;
+  d.fac.forEach(function (f) {
+    const tr = PI.h('tr', M.pick && M.pick.kind === 'f' && M.pick.id === String(f.id) ? 'sel' : '');
+    tr.dataset.key = encodeURIComponent(String(f.id));
+    const td = (cls, content) => { const c = PI.h('td', cls); if (typeof content === 'string') c.textContent = content; else if (content) c.append(content); tr.append(c); return c; };
+    td('nw', f.name).style.fontWeight = '500';
+    const co = PI.h('span'); co.append(PI.dot(PI.color(f.company)), f.company); td('nw', co);
+    td('nw xs', X.FT[f.facility_type] || f.facility_type);
+    td('prod', f.products || '');
+    td('', f.country);
+    const cap = PI.fmtCap(f); td('num', cap ? cap : PI.h('span', 'faint', 'no publicada'));
+    if (f.location_precision === 'unknown') { const s = PI.h('span', 'nopin'); s.append(PI.icon('map-pin-off'), ' sin ubicación'); td('nw xs', s); }
+    else td('nw xs', (X.PREC[f.location_precision] || ['—'])[0]);
+    tr.onclick = () => PI.mapPick('f', f.id);
+    tb.append(tr);
+  });
+});
+
+/* ---------- Investment Projects ---------- */
+(function () {
+  const PSC = { announced: 'slate', under_study: 'slate', permitting: 'violet', approved: 'sky', under_construction: 'amber', commissioning: 'orange', completed: 'emerald', on_hold: 'rose', cancelled: 'rose' };
+  const PT = { greenfield: 'Planta nueva', expansion: 'Ampliación', modernization: 'Modernización', conversion: 'Conversión', new_line: 'Nueva línea', logistics: 'Logística', energy: 'Energía', other: 'Otro' };
+  const J = PI.pj = { sel: null, country: '', status: '', type: '', product: '', pick: null, PT };
+  const es = (v, d) => Number(v).toLocaleString('es-CL', { maximumFractionDigits: d });
+  J.badge = (st) => PI.h('span', 'ps-badge ps-' + (PSC[st] || 'slate'), PI.MAP.PS[st] || st);
+  J.capex = (p) => p.capex ? p.capex_currency + ' ' + es(p.capex, 2) + ' ' + (p.capex_unit_code === 'ccy_bn' ? 'bn' : p.capex_unit_code === 'ccy_m' ? 'm' : '') : null;
+  J.cap = (p) => p.added_capacity ? es(p.added_capacity, 2) + ' ' + (p.added_capacity_unit || '') : null;
+  J.progress = function (v) {
+    if (v === '' || v == null) return PI.h('span', 'pj-subtle', '—');
+    const w = PI.h('div', 'pj-prog'); const t = PI.h('div', 'pj-prog-track'); const f = PI.h('div', 'pj-prog-fill');
+    f.style.width = Math.max(0, Math.min(100, +v)) + '%'; t.append(f); w.append(t, PI.h('span', null, es(v, 1) + '%')); return w;
+  };
+  J.data = function () {
+    const d = dash.data('proyectos'); const emps = PI.emps();
+    if (d.status !== 'ok' || !emps) return null;
+    const sel = J.sel || emps.map((e) => e.company);
+    const q = J.product.trim().toLowerCase();
+    const list = d.data.filter((p) => sel.indexOf(p.company) >= 0 && (!J.country || p.country === J.country) && (!J.status || p.status === J.status)
+      && (!J.type || p.project_type === J.type) && (!q || (p.products || '').toLowerCase().indexOf(q) >= 0 || (p.name || '').toLowerCase().indexOf(q) >= 0));
+    return { all: d.data, list, sel };
+  };
+  PI.pjRefresh = () => ['pj-picker', 'pj-country', 'pj-kpi', 'pj-table', 'pj-detail'].forEach((n) => dash.draw(n));
+  document.querySelectorAll('[data-pj-filter]').forEach(function (el) {
+    const k = el.dataset.pjFilter;
+    el.addEventListener(el.tagName === 'INPUT' ? 'input' : 'change', () => { J[k] = el.value; PI.pjRefresh(); });
+  });
+})();
+dash.draw('pj-picker', function (el) {
+  const emps = PI.emps(); el.replaceChildren(); if (!emps) return;
+  const J = PI.pj; const sel = J.sel || emps.map((e) => e.company);
+  const head = PI.h('div', 'bm-pick-head'); const links = PI.h('div', 'bm-pick-links');
+  const all = PI.h('button', null, 'Todas'); all.type = 'button'; all.onclick = () => { J.sel = emps.map((e) => e.company); PI.pjRefresh(); };
+  const no = PI.h('button', null, 'Ninguna'); no.type = 'button'; no.onclick = () => { J.sel = []; PI.pjRefresh(); };
+  links.append(all, no); head.append(PI.h('span', 'pi-label', 'Empresas (' + sel.length + ')'), links);
+  const chips = PI.h('div', 'bm-chips');
+  emps.forEach(function (e) {
+    const on = sel.indexOf(e.company) >= 0;
+    const b = PI.h('button', 'bm-chipbtn' + (on ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.append(PI.dot(e.color || '#64748b'), e.company);
+    b.onclick = () => { J.sel = on ? sel.filter((x) => x !== e.company) : sel.concat([e.company]); PI.pjRefresh(); };
+    chips.append(b);
+  });
+  el.append(head, chips);
+});
+dash.draw('pj-country', function (sel) {
+  const d = PI.pj.data(); sel.replaceChildren(new Option('Todos', ''));
+  if (!d) return;
+  [...new Set(d.all.map((p) => p.country))].sort().forEach((c) => sel.append(new Option(PI.COUNTRY[c] || c, c)));
+  sel.value = PI.pj.country;
+  sel.onchange = () => { PI.pj.country = sel.value; PI.pjRefresh(); };
+});
+dash.draw('pj-kpi', function (el) {
+  const d = PI.pj.data(); if (!d) { el.textContent = '—'; return; }
+  const active = d.list.filter((p) => ['approved', 'under_construction', 'commissioning'].indexOf(p.status) >= 0);
+  const k = el.dataset.k;
+  if (k === 'total') { el.textContent = PI.int(d.list.length); return; }
+  if (k === 'active') { el.textContent = PI.int(active.length); return; }
+  // Solo se suman capacidades en masa anual, convertidas a Mt/año
+  const f = { t_y: 1e-6, kt_y: 1e-3, mt_y: 1 };
+  const mt = active.filter((p) => p.added_capacity && f[p.added_capacity_unit_code]).reduce((a, p) => a + (+p.added_capacity) * f[p.added_capacity_unit_code], 0);
+  el.replaceChildren(document.createTextNode(mt.toLocaleString('es-CL', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' '), PI.h('small', null, 'Mt/año'));
+});
+dash.draw('pj-table', function (tb) {
+  tb.replaceChildren();
+  const d = PI.pj.data(); if (!d) return;
+  const J = PI.pj;
+  if (!d.list.length) { const tr = PI.h('tr'); const c = PI.h('td', 'faint', 'Sin proyectos para estos filtros'); c.colSpan = 9; tr.append(c); tb.append(tr); return; }
+  d.list.forEach(function (p) {
+    const tr = PI.h('tr', J.pick === String(p.id) ? 'sel' : '');
+    tr.dataset.key = encodeURIComponent(String(p.id));
+    const td = (cls, content) => { const c = PI.h('td', cls); if (typeof content === 'string') c.textContent = content; else if (content) c.append(content); tr.append(c); return c; };
+    const nm = PI.h('div'); nm.append(PI.h('div', 'pj-name', p.name), PI.h('div', 'pj-subtle', (J.PT[p.project_type] || p.project_type) + (p.products ? ' · ' + p.products : '')));
+    td('', nm).style.minWidth = '14rem';
+    const co = PI.h('span'); co.append(PI.dot(PI.color(p.company)), p.company); td('nw', co);
+    td('', p.country);
+    td('', J.badge(p.status));
+    td('', J.progress(p.progress_pct));
+    const cx = J.capex(p); td('num', cx || PI.h('span', 'faint', '—'));
+    const cp = J.cap(p); td('num', cp || PI.h('span', 'faint', '—'));
+    td('nw', p.expected_startup_label || PI.h('span', 'faint', '—'));
+    td('nw xs faint', p.last_update || '');
+    tr.onclick = () => { J.pick = String(p.id); dash.draw('pj-table'); dash.draw('pj-detail'); };
+    tb.append(tr);
+  });
+});
+dash.draw('pj-detail', function (el) {
+  el.replaceChildren();
+  const d = PI.pj.data(); const J = PI.pj;
+  const p = d && J.pick ? d.all.find((x) => String(x.id) === J.pick) : null;
+  if (!p) { el.append(PI.h('p', 'md-empty', 'Selecciona un proyecto para ver su ficha e historial.')); return; }
+  const X = PI.MAP; const box = PI.h('div', 'md-stack');
+  const head = PI.h('div');
+  head.append(PI.mark(PI.h('div', 'md-title', p.name), 'proyectos', 'name', { id: p.id }));
+  head.append(PI.h('div', 'md-sub', p.company + ' · ' + (J.PT[p.project_type] || p.project_type) + (p.products ? ' · ' + p.products : '')));
+  const chips = PI.h('div', 'md-chips');
+  chips.append(J.badge(p.status));
+  head.append(chips); box.append(head);
+  if (p.description) box.append(PI.h('p', 'md-notes', p.description));
+  const dl = PI.h('dl', 'pj-dl');
+  const item = (label, content, cls) => { const w = PI.h('div', cls || ''); const dd = PI.h('dd'); if (typeof content === 'string') dd.textContent = content; else dd.append(content); w.append(PI.h('dt', null, label), dd); dl.append(w); };
+  item('CAPEX', J.capex(p) || 'no publicado');
+  item('Capacidad adicional', J.cap(p) || 'no publicada');
+  item('Avance', J.progress(p.progress_pct));
+  item('Puesta en marcha', p.expected_startup_label || 'no publicada');
+  const loc = PI.h('span'); loc.append([p.location, p.city, p.region, PI.COUNTRY[p.country] || p.country].filter(Boolean).join(', ') + ' ', PI.h('span', 'pj-subtle', '· precisión: ' + ((X.PREC[p.location_precision] || ['—'])[0])));
+  item('Ubicación', loc, 'span2');
+  item('Última información', p.last_update || '—', 'span2');
+  box.append(dl);
+  if (p.notes) box.append(PI.h('p', 'md-notes', p.notes));
+  const src = PI.h('div', 'pj-src');
+  if (p.document) src.textContent = 'Fuente: ' + p.document + (p.page ? ' · p.' + p.page : '');
+  else if (PI.isUrl(p.source_url)) { const a = PI.h('a', null, 'Fuente'); a.href = p.source_url; a.target = '_blank'; a.rel = 'noreferrer'; src.append(a); }
+  if (src.childNodes.length) box.append(src);
+  const hd = dash.data('proyecto_historial');
+  const hist = hd.status === 'ok' ? hd.data.filter((u) => String(u.project_id) === String(p.id)).sort((a, b) => (a.as_of < b.as_of ? 1 : -1)) : [];
+  const hwrap = PI.h('div'); hwrap.append(PI.h('div', 'md-h', 'Historial'));
+  const ol = PI.h('ol', 'pj-tl');
+  hist.forEach(function (u) {
+    const li = PI.h('li'); const h = PI.h('div', 'pj-tl-head');
+    h.append(PI.h('strong', null, u.as_of), J.badge(u.status));
+    if (u.progress_pct) h.append(PI.h('span', 'pj-subtle', es2(u.progress_pct) + '%'));
+    if (u.expected_startup_label) h.append(PI.h('span', 'pj-subtle', 'PEM: ' + u.expected_startup_label));
+    li.append(h);
+    if (u.note) li.append(PI.h('div', 'md-notes', u.note));
+    const s = PI.h('div', 'pj-src');
+    if (u.document) s.textContent = u.document + (u.page ? ' · p.' + u.page : '');
+    else if (PI.isUrl(u.source_url)) { const a = PI.h('a', null, 'Fuente'); a.href = u.source_url; a.target = '_blank'; a.rel = 'noreferrer'; s.append(a); }
+    if (s.childNodes.length) li.append(s);
+    ol.append(li);
+  });
+  if (!hist.length) ol.append(PI.h('li', 'pj-subtle', hd.status === 'ok' ? 'Sin actualizaciones registradas.' : '—'));
+  hwrap.append(ol); box.append(hwrap);
+  el.append(box);
+  function es2(v) { return Number(v).toLocaleString('es-CL', { maximumFractionDigits: 1 }); }
+});
+
+/* ---------- Companies ---------- */
+dash.draw('co-grid', function (el) {
+  el.replaceChildren();
+  const emps = PI.emps(); if (!emps) return;
+  emps.forEach(function (c) {
+    const card = PI.h('div', 'pi-card pi-card-hover co-card');
+    const head = PI.h('div', 'co-head');
+    const logo = PI.h('div', 'co-logo', c.company.slice(0, 2).toUpperCase()); logo.style.background = c.color || '#64748b';
+    const txt = PI.h('div');
+    txt.append(PI.mark(PI.h('div', 'co-name', c.company), 'empresas', 'company', { company: c.company }),
+      PI.h('div', 'co-meta', (PI.COUNTRY[c.country] || c.country) + ' · reporta en ' + c.currency));
+    head.append(logo, txt);
+    card.append(head); if (c.segments) card.append(PI.h('div', 'co-segs', c.segments));
+    const links = PI.h('div', 'co-links');
+    if (PI.isUrl(c.ir_website)) { const a = PI.h('a', 'pi-btn pi-btn-primary pi-btn-sm', 'Investor Relations '); a.href = c.ir_website; a.target = '_blank'; a.rel = 'noreferrer'; a.append(PI.icon('external-link')); links.append(PI.mark(a, 'empresas', 'ir_website', { company: c.company })); }
+    if (PI.isUrl(c.website)) { const a = PI.h('a', 'pi-btn pi-btn-ghost pi-btn-sm', 'Sitio web '); a.href = c.website; a.target = '_blank'; a.rel = 'noreferrer'; a.append(PI.icon('external-link')); links.append(a); }
+    if (c.ticker) links.append(PI.h('span', 'co-ticker', c.ticker));
+    if (links.childNodes.length) card.append(links);
+    el.append(card);
+  });
+});
+</script>
+<script src="secciones.js"></script>
+<script src="asistente.js"></script>
