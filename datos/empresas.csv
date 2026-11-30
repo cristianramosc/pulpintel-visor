@@ -1,14 +1,14 @@
-company,slug,color,country,currency,segments,website,ir_website,ticker
-CMPC,cmpc,#2563eb,CL,USD,Celulosa · Biopackaging · Softys,https://www.cmpc.com,https://ir.cmpc.com,CMPC (Santiago)
-ARAUCO,arauco,#059669,CL,USD,Pulp and Forestry · Wood Products,https://www.arauco.com,https://www.arauco.com/inversionistas/,
-Suzano,suzano,#d97706,BR,BRL,Pulp · Paper and Packaging · Consumer Goods,https://www.suzano.com.br,https://ir.suzano.com.br,SUZB3 / SUZ
-Klabin,klabin,#7c3aed,BR,BRL,Pulp · Paper · Packaging,https://klabin.com.br,https://ri.klabin.com.br,KLBN11
-UPM,upm,#0891b2,FI,EUR,UPM Fibres · UPM Communication Papers · UPM Energy · UPM Adhesive Materials · UPM Specialty Materials,https://www.upm.com,https://www.upm.com/investors/,UPM (Helsinki)
-SCA,sca,#be123c,SE,SEK,,https://www.sca.com,https://www.sca.com/en/investors,SCA B (Stockholm)
-Stora Enso,stora-enso,#4f46e5,FI,EUR,,https://www.storaenso.com,https://www.storaenso.com/en/investors,STERV (Helsinki)
-International Paper,international-paper,#0f766e,US,USD,,https://www.internationalpaper.com,https://investors.internationalpaper.com,IP (NYSE)
-Billerud,billerud,#a16207,SE,SEK,,https://www.billerud.com,https://www.billerud.com/investors,BILL (Stockholm)
-Metsä Board,metsa-board,#65a30d,FI,EUR,,https://www.metsagroup.com/metsaboard/,https://www.metsagroup.com/metsaboard/investors/,METSB (Helsinki)
-Smurfit Westrock,smurfit-westrock,#c2410c,IE,USD,,https://www.smurfitwestrock.com,https://investors.smurfitwestrock.com,SW (NYSE)
-Navigator,navigator,#db2777,PT,EUR,,https://www.thenavigatorcompany.com,https://thenavigatorcompany.com/en/investors/,NVG (Lisbon)
-Metsä Group,metsa-group,#475569,FI,EUR,,https://www.metsagroup.com,https://www.metsagroup.com/investors/,
+company,slug,color,country,currency,segments,website,ir_website,ticker,logo,logo_bg
+CMPC,cmpc,#16a34a,CL,USD,Celulosa · Biopackaging · Softys,https://www.cmpc.com,https://ir.cmpc.com,CMPC (Santiago),cmpc.svg,blanco
+ARAUCO,arauco,#2563eb,CL,USD,Pulp and Forestry · Wood Products,https://www.arauco.com,https://www.arauco.com/inversionistas/,,arauco.png,marca
+Suzano,suzano,#d97706,BR,BRL,Pulp · Paper and Packaging · Consumer Goods,https://www.suzano.com.br,https://ir.suzano.com.br,SUZB3 / SUZ,suzano.svg,marca
+Klabin,klabin,#7c3aed,BR,BRL,Pulp · Paper · Packaging,https://klabin.com.br,https://ri.klabin.com.br,KLBN11,klabin.png,blanco
+UPM,upm,#0891b2,FI,EUR,UPM Fibres · UPM Communication Papers · UPM Energy · UPM Adhesive Materials · UPM Specialty Materials,https://www.upm.com,https://www.upm.com/investors/,UPM (Helsinki),upm.svg,blanco
+SCA,sca,#be123c,SE,SEK,,https://www.sca.com,https://www.sca.com/en/investors,SCA B (Stockholm),sca.svg,blanco
+Stora Enso,stora-enso,#4f46e5,FI,EUR,,https://www.storaenso.com,https://www.storaenso.com/en/investors,STERV (Helsinki),stora-enso.svg,blanco
+International Paper,international-paper,#0f766e,US,USD,,https://www.internationalpaper.com,https://investors.internationalpaper.com,IP (NYSE),international-paper.svg,blanco
+Billerud,billerud,#a16207,SE,SEK,,https://www.billerud.com,https://www.billerud.com/investors,BILL (Stockholm),billerud.svg,blanco
+Metsä Board,metsa-board,#c026d3,FI,EUR,,https://www.metsagroup.com/metsaboard/,https://www.metsagroup.com/metsaboard/investors/,METSB (Helsinki),metsa-board.svg,blanco
+Smurfit Westrock,smurfit-westrock,#c2410c,IE,USD,,https://www.smurfitwestrock.com,https://investors.smurfitwestrock.com,SW (NYSE),smurfit-westrock.svg,blanco
+Navigator,navigator,#db2777,PT,EUR,,https://www.thenavigatorcompany.com,https://thenavigatorcompany.com/en/investors/,NVG (Lisbon),navigator.png,marca
+Metsä Group,metsa-group,#475569,FI,EUR,,https://www.metsagroup.com,https://www.metsagroup.com/investors/,,metsa-group.svg,blanco

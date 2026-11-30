@@ -174,7 +174,7 @@
     const missing = res.missing.slice();
     if (new Set(order.map((kv) => kv[1].period)).size > 1) missing.push('Las empresas no tienen todas el mismo último trimestre: se compara el último disponible de cada una.');
     const blocks = rows.length ? [
-      { type: 'chart', kind: 'bar', title: 'Ranking — ' + mdef.name + ' (' + res.data.unit + ')', unit: res.data.unit, categories: rows.map((r) => r[1]), values: rows.map((r) => r[3]) },
+      { type: 'chart', kind: 'bar', title: 'Ranking — ' + mdef.name + ' (' + res.data.unit + ')', unit: res.data.unit, categories: rows.map((r) => r[1]), values: rows.map((r) => r[3]), colors: rows.map((r) => PI.color(r[1])) },
       { type: 'table', title: 'Ranking — ' + mdef.name, columns: ['#', 'Empresa', 'Período', res.data.unit], rows }] : [];
     return { data: { metric: mdef.name, unit: res.data.unit, higher_is_better: hib, ranking: rows.map((r) => ({ company: r[1], period: r[2], value: r[3] })), definitions: res.data.definitions || [] },
       blocks, sources: res.sources, missing };
@@ -392,7 +392,7 @@ PI.asBar = function (b) {
   const list = PI.h('div', 'pi-bars'); const max = Math.max.apply(null, b.values.map((v) => Math.abs(v || 0)).concat([1]));
   b.categories.forEach(function (c, i) {
     const row = PI.h('div', 'pi-bar'); row.style.display = 'grid'; row.style.gridTemplateColumns = 'minmax(80px, 120px) 1fr auto'; row.style.gap = '8px'; row.style.alignItems = 'center'; row.style.fontSize = '12px';
-    const track = PI.h('div', 'pi-track'); const fill = PI.h('div', 'pi-fill'); fill.style.width = (Math.abs(b.values[i] || 0) / max * 100) + '%'; fill.style.background = PI.as.COLORS[i % PI.as.COLORS.length];
+    const track = PI.h('div', 'pi-track'); const fill = PI.h('div', 'pi-fill'); fill.style.width = (Math.abs(b.values[i] || 0) / max * 100) + '%'; fill.style.background = (b.colors && b.colors[i]) || PI.as.COLORS[i % PI.as.COLORS.length];
     track.append(fill); const v = PI.h('span', null, PI.asNf(b.values[i])); v.style.fontVariantNumeric = 'tabular-nums';
     row.append(PI.h('span', null, c), track, v); list.append(row);
   });
