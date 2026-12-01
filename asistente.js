@@ -18,7 +18,7 @@
     [/produccion\s+de\s+papel|paper\s+production/, 'paper_production'],
     [/produccion\s+de\s+packaging/, 'packaging_production'],
     [/produccion|production/, 'pulp_production'],
-    [/cash\s*cost.*(?:fibra larga|bskp)|(?:fibra larga|bskp).*cash\s*cost/, 'pulp_cash_cost_bskp'],
+    [/(?:cash\s*cost|costo\s+caja).*(?:fibra larga|bskp)|(?:fibra larga|bskp).*(?:cash\s*cost|costo\s+caja)/, 'pulp_cash_cost_bskp'],
     [/cash\s*cost|costo\s+caja/, 'pulp_cash_cost'],
     [/precio/, 'pulp_avg_price'],
     [/utilizacion|capacity utilization/, 'capacity_utilization'],
@@ -37,7 +37,7 @@
     '«¿Qué empresa presenta el mayor margen EBITDA?», «¿Cuáles son los proyectos de celulosa en Brasil?», ' +
     '«¿Cómo evolucionó la producción de CMPC?», «Busca \'Licencia Previa\'», «¿Qué datos hay?».';
   A.EXAMPLES = ['Compara el EBITDA de CMPC, ARAUCO y Suzano durante los últimos ocho trimestres.', '¿Qué empresa presenta el mayor margen EBITDA?',
-    '¿Cuáles son los principales proyectos de celulosa en Brasil?', '¿Cómo evolucionó la producción de UPM?', '¿Cuál es el cash cost de fibra larga de CMPC?',
+    '¿Cuáles son los principales proyectos de celulosa en Brasil?', '¿Cómo evolucionó la producción de UPM?', '¿Cuál es el costo caja de fibra larga de CMPC?',
     '¿Qué empresa tiene el mayor apalancamiento?', 'Busca \'Licencia Previa\''];
   const COLORS = ['#2563eb', '#059669', '#d97706', '#7c3aed', '#0891b2', '#be123c', '#4f46e5'];
   A.COLORS = COLORS;
@@ -285,7 +285,7 @@
     const nq = norm(question || '');
     let note = '';
     if ((plan.args.metric === 'adjusted_ebitda' || plan.args.metric === 'adjusted_ebitda_margin') && nq.indexOf('ajustad') < 0 && nq.indexOf('adjusted') < 0)
-      note = ' Nota: interpreté «EBITDA» como Adjusted EBITDA, que es lo que reportan estas empresas; cada una lo define distinto (ver definiciones).';
+      note = ' Nota: interpreté «EBITDA» como EBITDA ajustado, que es lo que reportan estas empresas; cada una lo define distinto (ver definiciones).';
     return explainCore(plan, res.data) + note;
   }
 

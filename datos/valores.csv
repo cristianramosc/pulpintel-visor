@@ -299,61 +299,61 @@ comparable_ebitda,Metsä Group,2025Q4,2025Q4,70.5031,60.6,EUR,0.859537,official_
 comparable_ebitda,Metsä Group,2026Q1,2026Q1,149.4424,127.7,EUR,0.85451,official_reported,Metsä Group — Investors,Metsä Group — Interim Report January–March 2026,4,110.73,-35.14
 comparable_ebitda,Metsä Group,2026Q2,2026Q2,150.012,129.0,EUR,0.859931,official_reported,Metsä Group — Investors,Metsä Group — Half-year Financial Report January–June 2026,4,1.02,89.15
 comparable_ebitda,Metsä Group,2026Q3,2026Q3,114.8226,99.8,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,-22.64,152.66
-ebitda_margin,ARAUCO,2025Q1,2025Q1,14.365,14.365,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,ARAUCO,2025Q3,2025Q3,19.1719,19.1719,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,ARAUCO,2025Q4,2025Q4,21.961,21.961,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,2.79,
-ebitda_margin,ARAUCO,2026Q1,2026Q1,13.5226,13.5226,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-8.44,-0.84
-ebitda_margin,ARAUCO,2026Q2,2026Q2,24.7654,24.7654,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,11.24,
-ebitda_margin,ARAUCO,2026Q3,2026Q3,17.0407,17.0407,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-7.72,-2.13
-ebitda_margin,SCA,2024Q3,2024Q3,38.3003,38.3003,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,SCA,2024Q4,2024Q4,32.1129,32.1129,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-6.19,
-ebitda_margin,SCA,2025Q1,2025Q1,31.9899,31.9899,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-0.12,
+ebitda_margin,ARAUCO,2025Q1,2025Q1,14.365,14.365,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,ARAUCO,2025Q3,2025Q3,19.1719,19.1719,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,ARAUCO,2025Q4,2025Q4,21.961,21.961,,,calculated,Calculado: EBITDA reportado / Ventas,,,2.79,
+ebitda_margin,ARAUCO,2026Q1,2026Q1,13.5226,13.5226,,,calculated,Calculado: EBITDA reportado / Ventas,,,-8.44,-0.84
+ebitda_margin,ARAUCO,2026Q2,2026Q2,24.7654,24.7654,,,calculated,Calculado: EBITDA reportado / Ventas,,,11.24,
+ebitda_margin,ARAUCO,2026Q3,2026Q3,17.0407,17.0407,,,calculated,Calculado: EBITDA reportado / Ventas,,,-7.72,-2.13
+ebitda_margin,SCA,2024Q3,2024Q3,38.3003,38.3003,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,SCA,2024Q4,2024Q4,32.1129,32.1129,,,calculated,Calculado: EBITDA reportado / Ventas,,,-6.19,
+ebitda_margin,SCA,2025Q1,2025Q1,31.9899,31.9899,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.12,
 ebitda_margin,SCA,2025Q2,2025Q2,37.8,37.8,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,5.81,
 ebitda_margin,SCA,2025Q3,2025Q3,32.9,32.9,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-4.9,-5.4
 ebitda_margin,SCA,2025Q4,2025Q4,25.2,25.2,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-7.7,-6.91
 ebitda_margin,SCA,2026Q1,2026Q1,23.4,23.4,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,-1.8,-8.59
 ebitda_margin,SCA,2026Q2,2026Q2,25.3,25.3,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,1.9,-12.5
 ebitda_margin,SCA,2026Q3,2026Q3,31.1,31.1,,,official_reported,SCA — Investors,SCA — Interim report Q3 2026,18,5.8,-1.8
-ebitda_margin,Billerud,2024Q4,2024Q4,15.8354,15.8354,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,Billerud,2025Q1,2025Q1,12.5034,12.5034,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-3.33,
-ebitda_margin,Billerud,2025Q2,2025Q2,8.9028,8.9028,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-3.6,
-ebitda_margin,Billerud,2025Q3,2025Q3,7.1479,7.1479,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-1.75,
-ebitda_margin,Billerud,2025Q4,2025Q4,11.7991,11.7991,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,4.65,-4.04
-ebitda_margin,Billerud,2026Q1,2026Q1,4.8651,4.8651,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-6.93,-7.64
-ebitda_margin,Billerud,2026Q2,2026Q2,6.7216,6.7216,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,1.86,-2.18
-ebitda_margin,Billerud,2026Q3,2026Q3,10.1515,10.1515,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,3.43,3.0
-ebitda_margin,Metsä Board,2024Q4,2024Q4,5.9417,5.9417,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,Metsä Board,2025Q1,2025Q1,9.1098,9.1098,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,3.17,
-ebitda_margin,Metsä Board,2025Q2,2025Q2,1.5431,1.5431,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-7.57,
+ebitda_margin,Billerud,2024Q4,2024Q4,15.8354,15.8354,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,Billerud,2025Q1,2025Q1,12.5034,12.5034,,,calculated,Calculado: EBITDA reportado / Ventas,,,-3.33,
+ebitda_margin,Billerud,2025Q2,2025Q2,8.9028,8.9028,,,calculated,Calculado: EBITDA reportado / Ventas,,,-3.6,
+ebitda_margin,Billerud,2025Q3,2025Q3,7.1479,7.1479,,,calculated,Calculado: EBITDA reportado / Ventas,,,-1.75,
+ebitda_margin,Billerud,2025Q4,2025Q4,11.7991,11.7991,,,calculated,Calculado: EBITDA reportado / Ventas,,,4.65,-4.04
+ebitda_margin,Billerud,2026Q1,2026Q1,4.8651,4.8651,,,calculated,Calculado: EBITDA reportado / Ventas,,,-6.93,-7.64
+ebitda_margin,Billerud,2026Q2,2026Q2,6.7216,6.7216,,,calculated,Calculado: EBITDA reportado / Ventas,,,1.86,-2.18
+ebitda_margin,Billerud,2026Q3,2026Q3,10.1515,10.1515,,,calculated,Calculado: EBITDA reportado / Ventas,,,3.43,3.0
+ebitda_margin,Metsä Board,2024Q4,2024Q4,5.9417,5.9417,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,Metsä Board,2025Q1,2025Q1,9.1098,9.1098,,,calculated,Calculado: EBITDA reportado / Ventas,,,3.17,
+ebitda_margin,Metsä Board,2025Q2,2025Q2,1.5431,1.5431,,,calculated,Calculado: EBITDA reportado / Ventas,,,-7.57,
 ebitda_margin,Metsä Board,2025Q3,2025Q3,-4.0,-4.0,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,-5.54,
-ebitda_margin,Metsä Board,2025Q4,2025Q4,-9.5044,-9.5044,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-5.5,-15.45
-ebitda_margin,Metsä Board,2026Q1,2026Q1,3.2766,3.2766,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,12.78,-5.83
-ebitda_margin,Metsä Board,2026Q2,2026Q2,6.2283,6.2283,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,2.95,4.69
+ebitda_margin,Metsä Board,2025Q4,2025Q4,-9.5044,-9.5044,,,calculated,Calculado: EBITDA reportado / Ventas,,,-5.5,-15.45
+ebitda_margin,Metsä Board,2026Q1,2026Q1,3.2766,3.2766,,,calculated,Calculado: EBITDA reportado / Ventas,,,12.78,-5.83
+ebitda_margin,Metsä Board,2026Q2,2026Q2,6.2283,6.2283,,,calculated,Calculado: EBITDA reportado / Ventas,,,2.95,4.69
 ebitda_margin,Metsä Board,2026Q3,2026Q3,6.4,6.4,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,0.17,10.4
-ebitda_margin,Navigator,2024Q4,2024Q4,22.2244,22.2244,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,Navigator,2025Q1,2025Q1,21.8402,21.8402,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-0.38,
+ebitda_margin,Navigator,2024Q4,2024Q4,22.2244,22.2244,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,Navigator,2025Q1,2025Q1,21.8402,21.8402,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.38,
 ebitda_margin,Navigator,2025Q3,2025Q3,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
-ebitda_margin,Navigator,2025Q4,2025Q4,15.7128,15.7128,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-2.09,-6.51
-ebitda_margin,Navigator,2026Q1,2026Q1,15.1828,15.1828,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-0.53,-6.66
+ebitda_margin,Navigator,2025Q4,2025Q4,15.7128,15.7128,,,calculated,Calculado: EBITDA reportado / Ventas,,,-2.09,-6.51
+ebitda_margin,Navigator,2026Q1,2026Q1,15.1828,15.1828,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.53,-6.66
 ebitda_margin,Navigator,2026Q2,2026Q2,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,2.62,
 ebitda_margin,Navigator,2026Q3,2026Q3,14.8,14.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-3.0,-3.0
-ebitda_margin,Metsä Group,2024Q4,2024Q4,10.9868,10.9868,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,,
-ebitda_margin,Metsä Group,2025Q1,2025Q1,11.5401,11.5401,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,0.55,
-ebitda_margin,Metsä Group,2025Q2,2025Q2,4.2131,4.2131,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-7.33,
-ebitda_margin,Metsä Group,2025Q3,2025Q3,4.4735,4.4735,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,0.26,
-ebitda_margin,Metsä Group,2025Q4,2025Q4,2.1439,2.1439,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-2.33,-8.84
-ebitda_margin,Metsä Group,2026Q1,2026Q1,8.442,8.442,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,6.3,-3.1
-ebitda_margin,Metsä Group,2026Q2,2026Q2,8.4285,8.4285,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-0.01,4.22
-ebitda_margin,Metsä Group,2026Q3,2026Q3,7.6152,7.6152,,,calculated,Calculado: EBITDA (reported) / Revenue / Net Sales,,,-0.81,3.14
-adjusted_ebitda_margin,CMPC,2024Q4,2024Q4,17.3007,17.3007,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
+ebitda_margin,Metsä Group,2024Q4,2024Q4,10.9868,10.9868,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
+ebitda_margin,Metsä Group,2025Q1,2025Q1,11.5401,11.5401,,,calculated,Calculado: EBITDA reportado / Ventas,,,0.55,
+ebitda_margin,Metsä Group,2025Q2,2025Q2,4.2131,4.2131,,,calculated,Calculado: EBITDA reportado / Ventas,,,-7.33,
+ebitda_margin,Metsä Group,2025Q3,2025Q3,4.4735,4.4735,,,calculated,Calculado: EBITDA reportado / Ventas,,,0.26,
+ebitda_margin,Metsä Group,2025Q4,2025Q4,2.1439,2.1439,,,calculated,Calculado: EBITDA reportado / Ventas,,,-2.33,-8.84
+ebitda_margin,Metsä Group,2026Q1,2026Q1,8.442,8.442,,,calculated,Calculado: EBITDA reportado / Ventas,,,6.3,-3.1
+ebitda_margin,Metsä Group,2026Q2,2026Q2,8.4285,8.4285,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.01,4.22
+ebitda_margin,Metsä Group,2026Q3,2026Q3,7.6152,7.6152,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.81,3.14
+adjusted_ebitda_margin,CMPC,2024Q4,2024Q4,17.3007,17.3007,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
 adjusted_ebitda_margin,CMPC,2025Q1,2025Q1,15.3,15.3,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,-2.0,
 adjusted_ebitda_margin,CMPC,2025Q2,2025Q2,17.4,17.4,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 2T26,4,2.1,
-adjusted_ebitda_margin,CMPC,2025Q3,2025Q3,13.941,13.941,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-3.46,
+adjusted_ebitda_margin,CMPC,2025Q3,2025Q3,13.941,13.941,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-3.46,
 adjusted_ebitda_margin,CMPC,2025Q4,2025Q4,13.8,13.8,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,-0.14,-3.5
 adjusted_ebitda_margin,CMPC,2026Q1,2026Q1,14.1,14.1,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,0.3,-1.2
 adjusted_ebitda_margin,CMPC,2026Q2,2026Q2,14.1,14.1,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,0.0,-3.3
 adjusted_ebitda_margin,CMPC,2026Q3,2026Q3,13.0,13.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,-1.1,-0.94
-adjusted_ebitda_margin,ARAUCO,2024Q4,2024Q4,24.4644,24.4644,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
+adjusted_ebitda_margin,ARAUCO,2024Q4,2024Q4,24.4644,24.4644,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
 adjusted_ebitda_margin,ARAUCO,2025Q1,2025Q1,22.7,22.7,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-1.76,
 adjusted_ebitda_margin,ARAUCO,2025Q3,2025Q3,18.6,18.6,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
 adjusted_ebitda_margin,ARAUCO,2025Q4,2025Q4,21.0,21.0,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,2.4,-3.46
@@ -418,21 +418,21 @@ adjusted_ebitda_margin,Klabin,2025Q4,2025Q4,35.4579,35.4579,,,official_reported,
 adjusted_ebitda_margin,Klabin,2026Q1,2026Q1,34.0,34.0,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-1.46,-4.26
 adjusted_ebitda_margin,Klabin,2026Q2,2026Q2,38.0899,38.0899,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.09,-0.79
 adjusted_ebitda_margin,Klabin,2026Q3,2026Q3,33.3486,33.3486,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-4.74,-5.66
-adjusted_ebitda_margin,Stora Enso,2024Q4,2024Q4,12.2739,12.2739,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
-adjusted_ebitda_margin,Stora Enso,2025Q1,2025Q1,13.5478,13.5478,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,1.27,
+adjusted_ebitda_margin,Stora Enso,2024Q4,2024Q4,12.2739,12.2739,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
+adjusted_ebitda_margin,Stora Enso,2025Q1,2025Q1,13.5478,13.5478,,,calculated,Calculado: EBITDA ajustado / Ventas,,,1.27,
 adjusted_ebitda_margin,Stora Enso,2025Q3,2025Q3,12.7,12.7,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,,
-adjusted_ebitda_margin,Stora Enso,2025Q4,2025Q4,11.3132,11.3132,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.39,-0.96
-adjusted_ebitda_margin,Stora Enso,2026Q1,2026Q1,13.1043,13.1043,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,1.79,-0.44
+adjusted_ebitda_margin,Stora Enso,2025Q4,2025Q4,11.3132,11.3132,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.39,-0.96
+adjusted_ebitda_margin,Stora Enso,2026Q1,2026Q1,13.1043,13.1043,,,calculated,Calculado: EBITDA ajustado / Ventas,,,1.79,-0.44
 adjusted_ebitda_margin,Stora Enso,2026Q2,2026Q2,13.2,13.2,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,0.1,
 adjusted_ebitda_margin,Stora Enso,2026Q3,2026Q3,14.3,14.3,,,official_reported,Stora Enso — Investors,Stora Enso — Interim Report January–September 2026,4,1.1,1.6
-adjusted_ebitda_margin,International Paper,2024Q4,2024Q4,11.2953,11.2953,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
-adjusted_ebitda_margin,International Paper,2025Q1,2025Q1,13.0889,13.0889,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,1.79,
-adjusted_ebitda_margin,International Paper,2025Q2,2025Q2,10.9085,10.9085,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-2.18,
-adjusted_ebitda_margin,International Paper,2025Q3,2025Q3,13.8058,13.8058,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,2.9,
-adjusted_ebitda_margin,International Paper,2025Q4,2025Q4,12.6207,12.6207,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.19,1.33
-adjusted_ebitda_margin,International Paper,2026Q1,2026Q1,11.3381,11.3381,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.28,-1.75
-adjusted_ebitda_margin,International Paper,2026Q2,2026Q2,9.7768,9.7768,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.56,-1.13
-adjusted_ebitda_margin,International Paper,2026Q3,2026Q3,13.6034,13.6034,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,3.83,-0.2
+adjusted_ebitda_margin,International Paper,2024Q4,2024Q4,11.2953,11.2953,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
+adjusted_ebitda_margin,International Paper,2025Q1,2025Q1,13.0889,13.0889,,,calculated,Calculado: EBITDA ajustado / Ventas,,,1.79,
+adjusted_ebitda_margin,International Paper,2025Q2,2025Q2,10.9085,10.9085,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-2.18,
+adjusted_ebitda_margin,International Paper,2025Q3,2025Q3,13.8058,13.8058,,,calculated,Calculado: EBITDA ajustado / Ventas,,,2.9,
+adjusted_ebitda_margin,International Paper,2025Q4,2025Q4,12.6207,12.6207,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.19,1.33
+adjusted_ebitda_margin,International Paper,2026Q1,2026Q1,11.3381,11.3381,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.28,-1.75
+adjusted_ebitda_margin,International Paper,2026Q2,2026Q2,9.7768,9.7768,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.56,-1.13
+adjusted_ebitda_margin,International Paper,2026Q3,2026Q3,13.6034,13.6034,,,calculated,Calculado: EBITDA ajustado / Ventas,,,3.83,-0.2
 adjusted_ebitda_margin,Billerud,2024Q4,2024Q4,13.0,13.0,,,official_reported,Billerud — Investors,Billerud — Year-end report January–December 2025,14,,
 adjusted_ebitda_margin,Billerud,2025Q1,2025Q1,13.0,13.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–March 2026,14,0.0,
 adjusted_ebitda_margin,Billerud,2025Q2,2025Q2,9.0,9.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–June 2026,15,-4.0,
@@ -441,13 +441,13 @@ adjusted_ebitda_margin,Billerud,2025Q4,2025Q4,9.0,9.0,,,official_reported,Biller
 adjusted_ebitda_margin,Billerud,2026Q1,2026Q1,5.0,5.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–March 2026,14,-4.0,-8.0
 adjusted_ebitda_margin,Billerud,2026Q2,2026Q2,7.0,7.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,2.0,-2.0
 adjusted_ebitda_margin,Billerud,2026Q3,2026Q3,10.0,10.0,,,official_reported,Billerud — Investors,Billerud — Interim report January–September 2026,15,3.0,-1.0
-adjusted_ebitda_margin,Smurfit Westrock,2024Q4,2024Q4,15.4662,15.4662,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,,
-adjusted_ebitda_margin,Smurfit Westrock,2025Q1,2025Q1,16.3532,16.3532,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,0.89,
-adjusted_ebitda_margin,Smurfit Westrock,2025Q2,2025Q2,15.2771,15.2771,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.08,
+adjusted_ebitda_margin,Smurfit Westrock,2024Q4,2024Q4,15.4662,15.4662,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
+adjusted_ebitda_margin,Smurfit Westrock,2025Q1,2025Q1,16.3532,16.3532,,,calculated,Calculado: EBITDA ajustado / Ventas,,,0.89,
+adjusted_ebitda_margin,Smurfit Westrock,2025Q2,2025Q2,15.2771,15.2771,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.08,
 adjusted_ebitda_margin,Smurfit Westrock,2025Q3,2025Q3,16.3,16.3,,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,1.02,
-adjusted_ebitda_margin,Smurfit Westrock,2025Q4,2025Q4,15.4617,15.4617,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-0.84,-0.0
-adjusted_ebitda_margin,Smurfit Westrock,2026Q1,2026Q1,13.9523,13.9523,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,-1.51,-2.4
-adjusted_ebitda_margin,Smurfit Westrock,2026Q2,2026Q2,14.195,14.195,,,calculated,Calculado: Adjusted EBITDA / Revenue / Net Sales,,,0.24,-1.08
+adjusted_ebitda_margin,Smurfit Westrock,2025Q4,2025Q4,15.4617,15.4617,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-0.84,-0.0
+adjusted_ebitda_margin,Smurfit Westrock,2026Q1,2026Q1,13.9523,13.9523,,,calculated,Calculado: EBITDA ajustado / Ventas,,,-1.51,-2.4
+adjusted_ebitda_margin,Smurfit Westrock,2026Q2,2026Q2,14.195,14.195,,,calculated,Calculado: EBITDA ajustado / Ventas,,,0.24,-1.08
 adjusted_ebitda_margin,Smurfit Westrock,2026Q3,2026Q3,14.8,14.8,,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,0.6,-1.5
 capex,CMPC,2024Q4,2024Q4,261.0,261.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 4T25,3,,
 capex,CMPC,2025Q3,2025Q3,176.0,176.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 4T25,3,,
@@ -555,21 +555,21 @@ comparable_ebitda_margin,UPM,2025Q4,2025Q4,16.0,16.0,,,official_reported,UPM —
 comparable_ebitda_margin,UPM,2026Q1,2026Q1,15.5,15.5,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-0.5,-0.4
 comparable_ebitda_margin,UPM,2026Q2,2026Q2,15.1,15.1,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-0.4,4.4
 comparable_ebitda_margin,UPM,2026Q3,2026Q3,12.1,12.1,,,official_reported,UPM — Investors,UPM — Interim Report Q3 2026,37,-3.0,1.5
-comparable_ebitda_margin,Metsä Board,2024Q4,2024Q4,5.5157,5.5157,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,,
-comparable_ebitda_margin,Metsä Board,2025Q1,2025Q1,10.6281,10.6281,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,5.11,
-comparable_ebitda_margin,Metsä Board,2025Q2,2025Q2,1.3258,1.3258,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,-9.3,
+comparable_ebitda_margin,Metsä Board,2024Q4,2024Q4,5.5157,5.5157,,,calculated,Calculado: EBITDA comparable / Ventas,,,,
+comparable_ebitda_margin,Metsä Board,2025Q1,2025Q1,10.6281,10.6281,,,calculated,Calculado: EBITDA comparable / Ventas,,,5.11,
+comparable_ebitda_margin,Metsä Board,2025Q2,2025Q2,1.3258,1.3258,,,calculated,Calculado: EBITDA comparable / Ventas,,,-9.3,
 comparable_ebitda_margin,Metsä Board,2025Q3,2025Q3,-4.1,-4.1,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,-5.43,
-comparable_ebitda_margin,Metsä Board,2025Q4,2025Q4,-2.3888,-2.3888,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,1.71,-7.9
-comparable_ebitda_margin,Metsä Board,2026Q1,2026Q1,4.2418,4.2418,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,6.63,-6.39
-comparable_ebitda_margin,Metsä Board,2026Q2,2026Q2,7.0155,7.0155,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,2.77,5.69
+comparable_ebitda_margin,Metsä Board,2025Q4,2025Q4,-2.3888,-2.3888,,,calculated,Calculado: EBITDA comparable / Ventas,,,1.71,-7.9
+comparable_ebitda_margin,Metsä Board,2026Q1,2026Q1,4.2418,4.2418,,,calculated,Calculado: EBITDA comparable / Ventas,,,6.63,-6.39
+comparable_ebitda_margin,Metsä Board,2026Q2,2026Q2,7.0155,7.0155,,,calculated,Calculado: EBITDA comparable / Ventas,,,2.77,5.69
 comparable_ebitda_margin,Metsä Board,2026Q3,2026Q3,7.5,7.5,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,0.48,11.6
-comparable_ebitda_margin,Metsä Group,2024Q4,2024Q4,10.2611,10.2611,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,,
-comparable_ebitda_margin,Metsä Group,2025Q1,2025Q1,11.9907,11.9907,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,1.73,
-comparable_ebitda_margin,Metsä Group,2025Q2,2025Q2,4.7809,4.7809,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,-7.21,
+comparable_ebitda_margin,Metsä Group,2024Q4,2024Q4,10.2611,10.2611,,,calculated,Calculado: EBITDA comparable / Ventas,,,,
+comparable_ebitda_margin,Metsä Group,2025Q1,2025Q1,11.9907,11.9907,,,calculated,Calculado: EBITDA comparable / Ventas,,,1.73,
+comparable_ebitda_margin,Metsä Group,2025Q2,2025Q2,4.7809,4.7809,,,calculated,Calculado: EBITDA comparable / Ventas,,,-7.21,
 comparable_ebitda_margin,Metsä Group,2025Q3,2025Q3,2.7,2.7,,,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,-2.08,
-comparable_ebitda_margin,Metsä Group,2025Q4,2025Q4,4.5746,4.5746,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,1.87,-5.69
-comparable_ebitda_margin,Metsä Group,2026Q1,2026Q1,9.407,9.407,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,4.83,-2.58
-comparable_ebitda_margin,Metsä Group,2026Q2,2026Q2,9.3249,9.3249,,,calculated,Calculado: Comparable EBITDA / Revenue / Net Sales,,,-0.08,4.54
+comparable_ebitda_margin,Metsä Group,2025Q4,2025Q4,4.5746,4.5746,,,calculated,Calculado: EBITDA comparable / Ventas,,,1.87,-5.69
+comparable_ebitda_margin,Metsä Group,2026Q1,2026Q1,9.407,9.407,,,calculated,Calculado: EBITDA comparable / Ventas,,,4.83,-2.58
+comparable_ebitda_margin,Metsä Group,2026Q2,2026Q2,9.3249,9.3249,,,calculated,Calculado: EBITDA comparable / Ventas,,,-0.08,4.54
 comparable_ebitda_margin,Metsä Group,2026Q3,2026Q3,7.9,7.9,,,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,4,-1.42,5.2
 net_financial_debt,CMPC,2025Q4,2025Q4,5015.0,5015.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,7,,
 net_financial_debt,CMPC,2026Q1,2026Q1,5062.0,5062.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,7,0.94,
@@ -775,83 +775,83 @@ total_liabilities,Smurfit Westrock,2026Q3,2026Q3,27131.0,27131.0,USD,,official_r
 total_liabilities,Metsä Group,2025Q3,2025Q3,4763.9119,4057.5,EUR,0.851716,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,
 total_liabilities,Metsä Group,2025Q4,2025Q4,4785.774,4073.0,EUR,0.851064,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,0.38,
 total_liabilities,Metsä Group,2026Q3,2026Q3,4494.7648,3958.4,EUR,0.880669,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,22,,-2.44
-net_debt_to_ebitda,CMPC,2025Q4,2025Q4,4.4302,4.4302,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,CMPC,2026Q1,2026Q1,4.5645,4.5645,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.13,
-net_debt_to_ebitda,CMPC,2026Q2,2026Q2,4.8147,4.8147,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.25,
-net_debt_to_ebitda,CMPC,2026Q3,2026Q3,4.8624,4.8624,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.05,
-net_debt_to_ebitda,ARAUCO,2026Q2,2026Q2,6.593,6.593,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,ARAUCO,2026Q3,2026Q3,6.5865,6.5865,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.01,
-net_debt_to_ebitda,Suzano,2019Q4,2019Q4,5.0455,5.0455,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,Suzano,2020Q1,2020Q1,6.0102,6.0102,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.96,
-net_debt_to_ebitda,Suzano,2020Q2,2020Q2,5.6299,5.6299,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.38,
-net_debt_to_ebitda,Suzano,2020Q3,2020Q3,5.1101,5.1101,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.52,
-net_debt_to_ebitda,Suzano,2020Q4,2020Q4,4.2589,4.2589,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.85,-0.79
-net_debt_to_ebitda,Suzano,2021Q1,2021Q1,3.9502,3.9502,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.31,-2.06
-net_debt_to_ebitda,Suzano,2021Q2,2021Q2,3.084,3.084,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.87,-2.55
-net_debt_to_ebitda,Suzano,2021Q3,2021Q3,2.7617,2.7617,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.32,-2.35
-net_debt_to_ebitda,Suzano,2021Q4,2021Q4,2.4831,2.4831,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.28,-1.78
-net_debt_to_ebitda,Suzano,2022Q1,2022Q1,2.0933,2.0933,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.39,-1.86
-net_debt_to_ebitda,Suzano,2022Q2,2022Q2,2.279,2.279,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.19,-0.8
-net_debt_to_ebitda,Suzano,2022Q3,2022Q3,2.191,2.191,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.09,-0.57
-net_debt_to_ebitda,Suzano,2022Q4,2022Q4,2.0253,2.0253,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.17,-0.46
-net_debt_to_ebitda,Suzano,2023Q1,2023Q1,1.8895,1.8895,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.14,-0.2
-net_debt_to_ebitda,Suzano,2023Q2,2023Q2,2.0234,2.0234,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.13,-0.26
-net_debt_to_ebitda,Suzano,2023Q3,2023Q3,2.626,2.626,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.6,0.43
-net_debt_to_ebitda,Suzano,2023Q4,2023Q4,3.0406,3.0406,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.41,1.02
-net_debt_to_ebitda,Suzano,2024Q1,2024Q1,3.5755,3.5755,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.53,1.69
-net_debt_to_ebitda,Suzano,2024Q2,2024Q2,3.495,3.495,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.08,1.47
-net_debt_to_ebitda,Suzano,2024Q3,2024Q3,3.2083,3.2083,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.29,0.58
-net_debt_to_ebitda,Suzano,2024Q4,2024Q4,3.3147,3.3147,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.11,0.27
-net_debt_to_ebitda,Suzano,2025Q1,2025Q1,3.072,3.072,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.24,-0.5
-net_debt_to_ebitda,Suzano,2025Q2,2025Q2,2.957,2.957,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.12,-0.54
-net_debt_to_ebitda,Suzano,2025Q3,2025Q3,3.0516,3.0516,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.09,-0.16
-net_debt_to_ebitda,Suzano,2025Q4,2025Q4,3.1914,3.1914,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.14,-0.12
-net_debt_to_ebitda,Suzano,2026Q1,2026Q1,3.1727,3.1727,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.02,0.1
-net_debt_to_ebitda,Suzano,2026Q2,2026Q2,3.2933,3.2933,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.12,0.34
-net_debt_to_ebitda,Suzano,2026Q3,2026Q3,3.7136,3.7136,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.42,0.66
-net_debt_to_ebitda,Klabin,2020Q4,2020Q4,4.0321,4.0321,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,Klabin,2021Q1,2021Q1,4.2197,4.2197,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.19,
-net_debt_to_ebitda,Klabin,2021Q2,2021Q2,3.3411,3.3411,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.88,
-net_debt_to_ebitda,Klabin,2021Q3,2021Q3,3.1602,3.1602,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.18,
-net_debt_to_ebitda,Klabin,2021Q4,2021Q4,3.0379,3.0379,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.12,-0.99
-net_debt_to_ebitda,Klabin,2022Q1,2022Q1,2.4385,2.4385,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.6,-1.78
-net_debt_to_ebitda,Klabin,2022Q2,2022Q2,2.7264,2.7264,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.29,-0.61
-net_debt_to_ebitda,Klabin,2022Q3,2022Q3,2.7094,2.7094,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.02,-0.45
-net_debt_to_ebitda,Klabin,2022Q4,2022Q4,2.6525,2.6525,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.06,-0.39
-net_debt_to_ebitda,Klabin,2023Q1,2023Q1,2.5755,2.5755,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.08,0.14
-net_debt_to_ebitda,Klabin,2023Q2,2023Q2,2.6012,2.6012,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.03,-0.13
-net_debt_to_ebitda,Klabin,2023Q3,2023Q3,3.1911,3.1911,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.59,0.48
-net_debt_to_ebitda,Klabin,2023Q4,2023Q4,3.1941,3.1941,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.0,0.54
-net_debt_to_ebitda,Klabin,2024Q1,2024Q1,3.5395,3.5395,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.35,0.96
-net_debt_to_ebitda,Klabin,2024Q2,2024Q2,3.5249,3.5249,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.01,0.92
-net_debt_to_ebitda,Klabin,2024Q3,2024Q3,4.102,4.102,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.58,0.91
-net_debt_to_ebitda,Klabin,2024Q4,2024Q4,4.5409,4.5409,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.44,1.35
-net_debt_to_ebitda,Klabin,2025Q1,2025Q1,4.0432,4.0432,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.5,0.5
-net_debt_to_ebitda,Klabin,2025Q2,2025Q2,3.713,3.713,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.33,0.19
-net_debt_to_ebitda,Klabin,2025Q3,2025Q3,3.3288,3.3288,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.38,-0.77
-net_debt_to_ebitda,Klabin,2025Q4,2025Q4,3.3004,3.3004,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.03,-1.24
-net_debt_to_ebitda,Klabin,2026Q1,2026Q1,3.1394,3.1394,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.16,-0.9
-net_debt_to_ebitda,Klabin,2026Q2,2026Q2,3.1709,3.1709,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.03,-0.54
-net_debt_to_ebitda,Klabin,2026Q3,2026Q3,3.2764,3.2764,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.11,-0.05
-net_debt_to_ebitda,UPM,2025Q4,2025Q4,2.3955,2.3955,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,
-net_debt_to_ebitda,UPM,2026Q1,2026Q1,2.4259,2.4259,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,0.03,
-net_debt_to_ebitda,UPM,2026Q2,2026Q2,2.4966,2.4966,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,0.07,
-net_debt_to_ebitda,UPM,2026Q3,2026Q3,2.2024,2.2024,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,-0.29,
-net_debt_to_ebitda,SCA,2025Q4,2025Q4,1.6665,1.6665,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de EBITDA (reported),,,,
-net_debt_to_ebitda,SCA,2026Q3,2026Q3,2.0138,2.0138,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de EBITDA (reported),,,,
-net_debt_to_ebitda,Stora Enso,2026Q2,2026Q2,2.2289,2.2289,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,Stora Enso,2026Q3,2026Q3,2.1047,2.1047,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.12,
-net_debt_to_ebitda,Billerud,2025Q3,2025Q3,1.1658,1.1658,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,,
-net_debt_to_ebitda,Billerud,2025Q4,2025Q4,1.4564,1.4564,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.29,
-net_debt_to_ebitda,Billerud,2026Q1,2026Q1,1.8823,1.8823,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.43,
-net_debt_to_ebitda,Billerud,2026Q2,2026Q2,2.1515,2.1515,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,0.27,
-net_debt_to_ebitda,Billerud,2026Q3,2026Q3,1.9509,1.9509,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Adjusted EBITDA,,,-0.2,0.79
-net_debt_to_ebitda,Metsä Board,2025Q3,2025Q3,5.3145,5.3145,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,
-net_debt_to_ebitda,Metsä Board,2026Q3,2026Q3,4.6012,4.6012,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,-0.71
-net_debt_to_ebitda,Navigator,2026Q2,2026Q2,2.2901,2.2901,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de EBITDA (reported),,,,
-net_debt_to_ebitda,Navigator,2026Q3,2026Q3,2.659,2.659,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de EBITDA (reported),,,0.37,
-net_debt_to_ebitda,Metsä Group,2025Q3,2025Q3,3.163,3.163,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,
-net_debt_to_ebitda,Metsä Group,2026Q3,2026Q3,3.9163,3.9163,,,calculated,Calculado: Net Financial Debt / suma de 4 trimestres de Comparable EBITDA,,,,0.75
+net_debt_to_ebitda,CMPC,2025Q4,2025Q4,4.4302,4.4302,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,CMPC,2026Q1,2026Q1,4.5645,4.5645,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.13,
+net_debt_to_ebitda,CMPC,2026Q2,2026Q2,4.8147,4.8147,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.25,
+net_debt_to_ebitda,CMPC,2026Q3,2026Q3,4.8624,4.8624,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.05,
+net_debt_to_ebitda,ARAUCO,2026Q2,2026Q2,6.593,6.593,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,ARAUCO,2026Q3,2026Q3,6.5865,6.5865,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.01,
+net_debt_to_ebitda,Suzano,2019Q4,2019Q4,5.0455,5.0455,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,Suzano,2020Q1,2020Q1,6.0102,6.0102,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.96,
+net_debt_to_ebitda,Suzano,2020Q2,2020Q2,5.6299,5.6299,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.38,
+net_debt_to_ebitda,Suzano,2020Q3,2020Q3,5.1101,5.1101,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.52,
+net_debt_to_ebitda,Suzano,2020Q4,2020Q4,4.2589,4.2589,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.85,-0.79
+net_debt_to_ebitda,Suzano,2021Q1,2021Q1,3.9502,3.9502,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.31,-2.06
+net_debt_to_ebitda,Suzano,2021Q2,2021Q2,3.084,3.084,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.87,-2.55
+net_debt_to_ebitda,Suzano,2021Q3,2021Q3,2.7617,2.7617,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.32,-2.35
+net_debt_to_ebitda,Suzano,2021Q4,2021Q4,2.4831,2.4831,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.28,-1.78
+net_debt_to_ebitda,Suzano,2022Q1,2022Q1,2.0933,2.0933,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.39,-1.86
+net_debt_to_ebitda,Suzano,2022Q2,2022Q2,2.279,2.279,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.19,-0.8
+net_debt_to_ebitda,Suzano,2022Q3,2022Q3,2.191,2.191,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.09,-0.57
+net_debt_to_ebitda,Suzano,2022Q4,2022Q4,2.0253,2.0253,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.17,-0.46
+net_debt_to_ebitda,Suzano,2023Q1,2023Q1,1.8895,1.8895,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.14,-0.2
+net_debt_to_ebitda,Suzano,2023Q2,2023Q2,2.0234,2.0234,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.13,-0.26
+net_debt_to_ebitda,Suzano,2023Q3,2023Q3,2.626,2.626,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.6,0.43
+net_debt_to_ebitda,Suzano,2023Q4,2023Q4,3.0406,3.0406,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.41,1.02
+net_debt_to_ebitda,Suzano,2024Q1,2024Q1,3.5755,3.5755,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.53,1.69
+net_debt_to_ebitda,Suzano,2024Q2,2024Q2,3.495,3.495,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.08,1.47
+net_debt_to_ebitda,Suzano,2024Q3,2024Q3,3.2083,3.2083,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.29,0.58
+net_debt_to_ebitda,Suzano,2024Q4,2024Q4,3.3147,3.3147,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.11,0.27
+net_debt_to_ebitda,Suzano,2025Q1,2025Q1,3.072,3.072,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.24,-0.5
+net_debt_to_ebitda,Suzano,2025Q2,2025Q2,2.957,2.957,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.12,-0.54
+net_debt_to_ebitda,Suzano,2025Q3,2025Q3,3.0516,3.0516,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.09,-0.16
+net_debt_to_ebitda,Suzano,2025Q4,2025Q4,3.1914,3.1914,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.14,-0.12
+net_debt_to_ebitda,Suzano,2026Q1,2026Q1,3.1727,3.1727,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.02,0.1
+net_debt_to_ebitda,Suzano,2026Q2,2026Q2,3.2933,3.2933,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.12,0.34
+net_debt_to_ebitda,Suzano,2026Q3,2026Q3,3.7136,3.7136,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.42,0.66
+net_debt_to_ebitda,Klabin,2020Q4,2020Q4,4.0321,4.0321,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,Klabin,2021Q1,2021Q1,4.2197,4.2197,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.19,
+net_debt_to_ebitda,Klabin,2021Q2,2021Q2,3.3411,3.3411,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.88,
+net_debt_to_ebitda,Klabin,2021Q3,2021Q3,3.1602,3.1602,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.18,
+net_debt_to_ebitda,Klabin,2021Q4,2021Q4,3.0379,3.0379,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.12,-0.99
+net_debt_to_ebitda,Klabin,2022Q1,2022Q1,2.4385,2.4385,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.6,-1.78
+net_debt_to_ebitda,Klabin,2022Q2,2022Q2,2.7264,2.7264,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.29,-0.61
+net_debt_to_ebitda,Klabin,2022Q3,2022Q3,2.7094,2.7094,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.02,-0.45
+net_debt_to_ebitda,Klabin,2022Q4,2022Q4,2.6525,2.6525,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.06,-0.39
+net_debt_to_ebitda,Klabin,2023Q1,2023Q1,2.5755,2.5755,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.08,0.14
+net_debt_to_ebitda,Klabin,2023Q2,2023Q2,2.6012,2.6012,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.03,-0.13
+net_debt_to_ebitda,Klabin,2023Q3,2023Q3,3.1911,3.1911,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.59,0.48
+net_debt_to_ebitda,Klabin,2023Q4,2023Q4,3.1941,3.1941,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.0,0.54
+net_debt_to_ebitda,Klabin,2024Q1,2024Q1,3.5395,3.5395,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.35,0.96
+net_debt_to_ebitda,Klabin,2024Q2,2024Q2,3.5249,3.5249,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.01,0.92
+net_debt_to_ebitda,Klabin,2024Q3,2024Q3,4.102,4.102,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.58,0.91
+net_debt_to_ebitda,Klabin,2024Q4,2024Q4,4.5409,4.5409,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.44,1.35
+net_debt_to_ebitda,Klabin,2025Q1,2025Q1,4.0432,4.0432,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.5,0.5
+net_debt_to_ebitda,Klabin,2025Q2,2025Q2,3.713,3.713,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.33,0.19
+net_debt_to_ebitda,Klabin,2025Q3,2025Q3,3.3288,3.3288,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.38,-0.77
+net_debt_to_ebitda,Klabin,2025Q4,2025Q4,3.3004,3.3004,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.03,-1.24
+net_debt_to_ebitda,Klabin,2026Q1,2026Q1,3.1394,3.1394,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.16,-0.9
+net_debt_to_ebitda,Klabin,2026Q2,2026Q2,3.1709,3.1709,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.03,-0.54
+net_debt_to_ebitda,Klabin,2026Q3,2026Q3,3.2764,3.2764,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.11,-0.05
+net_debt_to_ebitda,UPM,2025Q4,2025Q4,2.3955,2.3955,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,
+net_debt_to_ebitda,UPM,2026Q1,2026Q1,2.4259,2.4259,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,0.03,
+net_debt_to_ebitda,UPM,2026Q2,2026Q2,2.4966,2.4966,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,0.07,
+net_debt_to_ebitda,UPM,2026Q3,2026Q3,2.2024,2.2024,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,-0.29,
+net_debt_to_ebitda,SCA,2025Q4,2025Q4,1.6665,1.6665,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,,
+net_debt_to_ebitda,SCA,2026Q3,2026Q3,2.0138,2.0138,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,,
+net_debt_to_ebitda,Stora Enso,2026Q2,2026Q2,2.2289,2.2289,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,Stora Enso,2026Q3,2026Q3,2.1047,2.1047,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.12,
+net_debt_to_ebitda,Billerud,2025Q3,2025Q3,1.1658,1.1658,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,Billerud,2025Q4,2025Q4,1.4564,1.4564,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.29,
+net_debt_to_ebitda,Billerud,2026Q1,2026Q1,1.8823,1.8823,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.43,
+net_debt_to_ebitda,Billerud,2026Q2,2026Q2,2.1515,2.1515,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.27,
+net_debt_to_ebitda,Billerud,2026Q3,2026Q3,1.9509,1.9509,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.2,0.79
+net_debt_to_ebitda,Metsä Board,2025Q3,2025Q3,5.3145,5.3145,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,
+net_debt_to_ebitda,Metsä Board,2026Q3,2026Q3,4.6012,4.6012,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,-0.71
+net_debt_to_ebitda,Navigator,2026Q2,2026Q2,2.2901,2.2901,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,,
+net_debt_to_ebitda,Navigator,2026Q3,2026Q3,2.659,2.659,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,0.37,
+net_debt_to_ebitda,Metsä Group,2025Q3,2025Q3,3.163,3.163,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,
+net_debt_to_ebitda,Metsä Group,2026Q3,2026Q3,3.9163,3.9163,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,0.75
 total_equity,CMPC,2025Q4,2025Q4,10101.972,10101.972,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
 total_equity,CMPC,2026Q3,2026Q3,10217.631,10217.631,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
 total_equity,ARAUCO,2025Q3,2025Q3,9202.0,9202.0,USD,,calculated,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
