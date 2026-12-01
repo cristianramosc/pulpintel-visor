@@ -5,7 +5,7 @@
 <style>body{margin:0}</style></head><body><div id="dash-root"></div>
 <script>
 (async function(){
-  const files={valores:'valores.csv',indicadores:'indicadores.csv',empresas:'empresas.csv',notas:'notas.csv',plantas:'plantas.csv',proyectos:'proyectos.csv',paradas:'paradas.csv',proyecto_historial:'proyecto_historial.csv',noticias:'noticias.csv',documentos:'documentos.csv',cifras:'cifras.csv',metricas:'metricas.csv',estados:'estados.csv'};
+  const files={valores:'valores.csv',indicadores:'indicadores.csv',empresas:'empresas.csv',notas:'notas.csv',plantas:'plantas.csv',proyectos:'proyectos.csv',paradas:'paradas.csv',proyecto_historial:'proyecto_historial.csv',noticias:'noticias.csv',documentos:'documentos.csv',cifras:'cifras.csv',metricas:'metricas.csv',estados:'estados.csv',tabla:'tabla.csv'};
   const store={};
   for(const [k,f] of Object.entries(files)){ store[k]=d3.csvParse(await (await fetch('datos/'+f)).text()); }
   store.paises=await (await fetch('datos/paises.json')).json();

@@ -26,6 +26,7 @@ net_income,Net Income,financial,income,USD m,%,True,"Resultado del período (tot
 pulp_avg_price,Average pulp net price,operational,pulp,USD/t,%,True,,average,Base
 pulp_cash_cost_bskp,Pulp cash cost (softwood / BSKP),operational,pulp,USD/t,%,False,Costo caja de producción de celulosa de fibra larga.,average,Base
 cash,Cash and Cash Equivalents,financial,balance,USD m,%,True,Efectivo y equivalentes al efectivo al cierre del período.,closing,Base
+free_cash_flow,Free Cash Flow,financial,cash_flow,USD m,%,True,Flujo libre de caja tal como lo publica cada empresa. Cada una lo define distinto (ver su definición en notas).,average,Base
 current_assets,Current Assets,financial,balance,USD m,%,True,Activos corrientes al cierre del período.,closing,Base
 current_liabilities,Current Liabilities,financial,balance,USD m,%,False,Pasivos corrientes al cierre del período.,closing,Base
 non_current_liabilities,Non-current Liabilities,financial,balance,USD m,%,False,Pasivos no corrientes al cierre del período.,closing,Base

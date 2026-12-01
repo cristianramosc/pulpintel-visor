@@ -239,6 +239,10 @@ id,company,segment,metric,calendar
 1565,Smurfit Westrock,,current_liabilities,2026Q3
 1567,Smurfit Westrock,,total_liabilities,2026Q3
 1569,Smurfit Westrock,,total_equity,2026Q3
+2057,Klabin,,free_cash_flow,2026Q3
+2407,SCA,,net_income,2026Q3
+2409,Navigator,,free_cash_flow,2026Q3
+2411,International Paper,,free_cash_flow,2026Q3
 61,CMPC,,revenue,2026Q2
 63,CMPC,,adjusted_ebitda,2026Q2
 65,CMPC,,net_financial_debt,2026Q2
@@ -382,6 +386,31 @@ id,company,segment,metric,calendar
 1534,International Paper,,profit_before_tax,2026Q2
 1537,International Paper,,income_tax,2026Q2
 1540,International Paper,,net_income,2026Q2
+2056,Klabin,,free_cash_flow,2026Q2
+2094,CMPC,,capex,2026Q2
+2096,CMPC,,net_income,2026Q2
+2223,Billerud,,net_income,2026Q2
+2245,Metsä Board,,revenue,2026Q2
+2247,Metsä Board,,ebitda,2026Q2
+2249,Metsä Board,,comparable_ebitda,2026Q2
+2251,Metsä Board,,net_income,2026Q2
+2253,Metsä Board,,capex,2026Q2
+2272,Metsä Group,,revenue,2026Q2
+2274,Metsä Group,,ebitda,2026Q2
+2276,Metsä Group,,comparable_ebitda,2026Q2
+2278,Metsä Group,,capex,2026Q2
+2328,UPM,,operating_income,2026Q2
+2330,UPM,,profit_before_tax,2026Q2
+2332,UPM,,income_tax,2026Q2
+2334,UPM,,net_income,2026Q2
+2381,International Paper,,capex,2026Q2
+2399,Smurfit Westrock,,revenue,2026Q2
+2401,Smurfit Westrock,,adjusted_ebitda,2026Q2
+2403,Smurfit Westrock,,net_income,2026Q2
+2405,Smurfit Westrock,,capex,2026Q2
+2408,SCA,,net_income,2026Q2
+2410,Navigator,,free_cash_flow,2026Q2
+2412,International Paper,,free_cash_flow,2026Q2
 211,Suzano,,revenue,2026Q1
 213,Suzano,,adjusted_ebitda,2026Q1
 215,Suzano,,net_financial_debt,2026Q1
@@ -435,6 +464,89 @@ id,company,segment,metric,calendar
 1492,Metsä Group,,profit_before_tax,2026Q1
 1499,Metsä Group,,income_tax,2026Q1
 1506,Metsä Group,,net_income,2026Q1
+1598,Suzano,,cost_of_sales,2026Q1
+1626,Suzano,,gross_profit,2026Q1
+1654,Suzano,,operating_income,2026Q1
+1682,Suzano,,net_financial_result,2026Q1
+1710,Suzano,,profit_before_tax,2026Q1
+1738,Suzano,,income_tax,2026Q1
+1766,Suzano,,net_income,2026Q1
+1790,Klabin,,cost_of_sales,2026Q1
+1814,Klabin,,gross_profit,2026Q1
+1838,Klabin,,operating_income,2026Q1
+1862,Klabin,,net_financial_result,2026Q1
+1886,Klabin,,profit_before_tax,2026Q1
+1910,Klabin,,income_tax,2026Q1
+1934,Klabin,,net_income,2026Q1
+1958,Klabin,,current_assets,2026Q1
+1982,Klabin,,cash,2026Q1
+2006,Klabin,,current_liabilities,2026Q1
+2030,Klabin,,non_current_liabilities,2026Q1
+2055,Klabin,,free_cash_flow,2026Q1
+2068,CMPC,,revenue,2026Q1
+2070,CMPC,,adjusted_ebitda,2026Q1
+2073,CMPC,Celulosa,adjusted_ebitda,2026Q1
+2076,CMPC,Biopackaging,adjusted_ebitda,2026Q1
+2079,CMPC,Softys,adjusted_ebitda,2026Q1
+2082,CMPC,,adjusted_ebitda_margin,2026Q1
+2083,CMPC,,net_financial_debt,2026Q1
+2085,CMPC,,capex,2026Q1
+2087,CMPC,,net_income,2026Q1
+2125,ARAUCO,,revenue,2026Q1
+2127,ARAUCO,,adjusted_ebitda,2026Q1
+2129,ARAUCO,,adjusted_ebitda_margin,2026Q1
+2132,ARAUCO,,capex,2026Q1
+2134,ARAUCO,,net_financial_debt,2026Q1
+2136,ARAUCO,,ebitda,2026Q1
+2139,ARAUCO,Pulp and Forestry,revenue,2026Q1
+2142,ARAUCO,Wood Products,revenue,2026Q1
+2145,ARAUCO,,total_assets,2026Q1
+2147,ARAUCO,,cost_of_sales,2026Q1
+2149,ARAUCO,,gross_profit,2026Q1
+2151,ARAUCO,,profit_before_tax,2026Q1
+2153,ARAUCO,,income_tax,2026Q1
+2155,ARAUCO,,net_income,2026Q1
+2157,ARAUCO,,cash,2026Q1
+2159,ARAUCO,,current_assets,2026Q1
+2161,ARAUCO,,current_liabilities,2026Q1
+2163,ARAUCO,,non_current_liabilities,2026Q1
+2172,Stora Enso,,adjusted_ebitda,2026Q1
+2174,Stora Enso,,capex,2026Q1
+2176,Stora Enso,,net_income,2026Q1
+2187,SCA,,net_income,2026Q1
+2203,Billerud,,revenue,2026Q1
+2205,Billerud,,ebitda,2026Q1
+2207,Billerud,,adjusted_ebitda,2026Q1
+2209,Billerud,,adjusted_ebitda_margin,2026Q1
+2211,Billerud,,net_financial_debt,2026Q1
+2213,Billerud,,capex,2026Q1
+2215,Billerud,,net_income,2026Q1
+2235,Metsä Board,,revenue,2026Q1
+2237,Metsä Board,,ebitda,2026Q1
+2239,Metsä Board,,comparable_ebitda,2026Q1
+2241,Metsä Board,,net_income,2026Q1
+2243,Metsä Board,,capex,2026Q1
+2264,Metsä Group,,revenue,2026Q1
+2266,Metsä Group,,ebitda,2026Q1
+2268,Metsä Group,,comparable_ebitda,2026Q1
+2270,Metsä Group,,capex,2026Q1
+2322,UPM,,operating_income,2026Q1
+2324,UPM,,income_tax,2026Q1
+2326,UPM,,net_income,2026Q1
+2347,Navigator,,revenue,2026Q1
+2349,Navigator,,ebitda,2026Q1
+2351,Navigator,,net_income,2026Q1
+2353,Navigator,,capex,2026Q1
+2355,Navigator,,free_cash_flow,2026Q1
+2368,International Paper,,revenue,2026Q1
+2370,International Paper,,adjusted_ebitda,2026Q1
+2372,International Paper,,free_cash_flow,2026Q1
+2374,International Paper,,net_income,2026Q1
+2376,International Paper,,capex,2026Q1
+2391,Smurfit Westrock,,revenue,2026Q1
+2393,Smurfit Westrock,,adjusted_ebitda,2026Q1
+2395,Smurfit Westrock,,net_income,2026Q1
+2397,Smurfit Westrock,,capex,2026Q1
 201,Suzano,,revenue,2025Q4
 203,Suzano,,adjusted_ebitda,2025Q4
 205,Suzano,,net_financial_debt,2025Q4
@@ -539,6 +651,89 @@ id,company,segment,metric,calendar
 1566,Smurfit Westrock,,current_liabilities,2025Q4
 1568,Smurfit Westrock,,total_liabilities,2025Q4
 1570,Smurfit Westrock,,total_equity,2025Q4
+1597,Suzano,,cost_of_sales,2025Q4
+1625,Suzano,,gross_profit,2025Q4
+1653,Suzano,,operating_income,2025Q4
+1681,Suzano,,net_financial_result,2025Q4
+1709,Suzano,,profit_before_tax,2025Q4
+1737,Suzano,,income_tax,2025Q4
+1765,Suzano,,net_income,2025Q4
+1789,Klabin,,cost_of_sales,2025Q4
+1813,Klabin,,gross_profit,2025Q4
+1837,Klabin,,operating_income,2025Q4
+1861,Klabin,,net_financial_result,2025Q4
+1885,Klabin,,profit_before_tax,2025Q4
+1909,Klabin,,income_tax,2025Q4
+1933,Klabin,,net_income,2025Q4
+1957,Klabin,,current_assets,2025Q4
+1981,Klabin,,cash,2025Q4
+2005,Klabin,,current_liabilities,2025Q4
+2029,Klabin,,non_current_liabilities,2025Q4
+2054,Klabin,,free_cash_flow,2025Q4
+2058,CMPC,,capex,2025Q4
+2060,CMPC,,revenue,2025Q4
+2062,CMPC,,adjusted_ebitda,2025Q4
+2064,CMPC,,net_income,2025Q4
+2072,CMPC,Celulosa,adjusted_ebitda,2025Q4
+2075,CMPC,Biopackaging,adjusted_ebitda,2025Q4
+2078,CMPC,Softys,adjusted_ebitda,2025Q4
+2081,CMPC,,adjusted_ebitda_margin,2025Q4
+2084,CMPC,,net_financial_debt,2025Q4
+2097,ARAUCO,,revenue,2025Q4
+2099,ARAUCO,,adjusted_ebitda,2025Q4
+2101,ARAUCO,,capex,2025Q4
+2103,ARAUCO,,net_financial_debt,2025Q4
+2105,ARAUCO,,total_assets,2025Q4
+2107,ARAUCO,,cost_of_sales,2025Q4
+2109,ARAUCO,,gross_profit,2025Q4
+2111,ARAUCO,,profit_before_tax,2025Q4
+2113,ARAUCO,,income_tax,2025Q4
+2115,ARAUCO,,net_income,2025Q4
+2117,ARAUCO,,cash,2025Q4
+2119,ARAUCO,,current_assets,2025Q4
+2121,ARAUCO,,current_liabilities,2025Q4
+2123,ARAUCO,,non_current_liabilities,2025Q4
+2130,ARAUCO,,adjusted_ebitda_margin,2025Q4
+2137,ARAUCO,,ebitda,2025Q4
+2140,ARAUCO,Pulp and Forestry,revenue,2025Q4
+2143,ARAUCO,Wood Products,revenue,2025Q4
+2166,Stora Enso,,adjusted_ebitda,2025Q4
+2168,Stora Enso,,capex,2025Q4
+2170,Stora Enso,,net_income,2025Q4
+2184,SCA,,net_income,2025Q4
+2189,Billerud,,revenue,2025Q4
+2191,Billerud,,ebitda,2025Q4
+2193,Billerud,,adjusted_ebitda,2025Q4
+2195,Billerud,,adjusted_ebitda_margin,2025Q4
+2197,Billerud,,net_financial_debt,2025Q4
+2199,Billerud,,capex,2025Q4
+2201,Billerud,,net_income,2025Q4
+2225,Metsä Board,,revenue,2025Q4
+2227,Metsä Board,,ebitda,2025Q4
+2229,Metsä Board,,comparable_ebitda,2025Q4
+2231,Metsä Board,,net_income,2025Q4
+2233,Metsä Board,,capex,2025Q4
+2255,Metsä Group,,revenue,2025Q4
+2257,Metsä Group,,ebitda,2025Q4
+2259,Metsä Group,,comparable_ebitda,2025Q4
+2262,Metsä Group,,capex,2025Q4
+2316,UPM,,operating_income,2025Q4
+2318,UPM,,income_tax,2025Q4
+2320,UPM,,net_income,2025Q4
+2336,Navigator,,revenue,2025Q4
+2338,Navigator,,ebitda,2025Q4
+2340,Navigator,,net_income,2025Q4
+2342,Navigator,,capex,2025Q4
+2344,Navigator,,free_cash_flow,2025Q4
+2357,International Paper,,revenue,2025Q4
+2359,International Paper,,adjusted_ebitda,2025Q4
+2361,International Paper,,free_cash_flow,2025Q4
+2364,International Paper,,net_income,2025Q4
+2366,International Paper,,capex,2025Q4
+2383,Smurfit Westrock,,revenue,2025Q4
+2385,Smurfit Westrock,,adjusted_ebitda,2025Q4
+2387,Smurfit Westrock,,net_income,2025Q4
+2389,Smurfit Westrock,,capex,2025Q4
 31,CMPC,,revenue,2025Q3
 33,CMPC,,adjusted_ebitda,2025Q3
 39,CMPC,,pulp_production,2025Q3
@@ -754,6 +949,11 @@ id,company,segment,metric,calendar
 1556,Smurfit Westrock,,operating_income,2025Q3
 1558,Smurfit Westrock,,income_tax,2025Q3
 1560,Smurfit Westrock,,net_income,2025Q3
+2053,Klabin,,free_cash_flow,2025Q3
+2066,CMPC,,capex,2025Q3
+2186,SCA,,net_income,2025Q3
+2345,Navigator,,free_cash_flow,2025Q3
+2363,International Paper,,free_cash_flow,2025Q3
 351,Suzano,,revenue,2025Q2
 371,Suzano,,adjusted_ebitda_margin,2025Q2
 397,Suzano,Pulp,revenue,2025Q2
@@ -807,6 +1007,60 @@ id,company,segment,metric,calendar
 1495,Metsä Group,,profit_before_tax,2025Q2
 1502,Metsä Group,,income_tax,2025Q2
 1509,Metsä Group,,net_income,2025Q2
+1596,Suzano,,cost_of_sales,2025Q2
+1624,Suzano,,gross_profit,2025Q2
+1652,Suzano,,operating_income,2025Q2
+1680,Suzano,,net_financial_result,2025Q2
+1708,Suzano,,profit_before_tax,2025Q2
+1736,Suzano,,income_tax,2025Q2
+1764,Suzano,,net_income,2025Q2
+1788,Klabin,,cost_of_sales,2025Q2
+1812,Klabin,,gross_profit,2025Q2
+1836,Klabin,,operating_income,2025Q2
+1860,Klabin,,net_financial_result,2025Q2
+1884,Klabin,,profit_before_tax,2025Q2
+1908,Klabin,,income_tax,2025Q2
+1932,Klabin,,net_income,2025Q2
+1956,Klabin,,current_assets,2025Q2
+1980,Klabin,,cash,2025Q2
+2004,Klabin,,current_liabilities,2025Q2
+2028,Klabin,,non_current_liabilities,2025Q2
+2052,Klabin,,free_cash_flow,2025Q2
+2088,CMPC,,revenue,2025Q2
+2089,CMPC,,adjusted_ebitda,2025Q2
+2090,CMPC,Celulosa,adjusted_ebitda,2025Q2
+2091,CMPC,Biopackaging,adjusted_ebitda,2025Q2
+2092,CMPC,Softys,adjusted_ebitda,2025Q2
+2093,CMPC,,adjusted_ebitda_margin,2025Q2
+2095,CMPC,,net_income,2025Q2
+2217,Billerud,,revenue,2025Q2
+2218,Billerud,,ebitda,2025Q2
+2219,Billerud,,adjusted_ebitda,2025Q2
+2220,Billerud,,adjusted_ebitda_margin,2025Q2
+2221,Billerud,,net_financial_debt,2025Q2
+2222,Billerud,,capex,2025Q2
+2224,Billerud,,net_income,2025Q2
+2246,Metsä Board,,revenue,2025Q2
+2248,Metsä Board,,ebitda,2025Q2
+2250,Metsä Board,,comparable_ebitda,2025Q2
+2252,Metsä Board,,net_income,2025Q2
+2254,Metsä Board,,capex,2025Q2
+2273,Metsä Group,,revenue,2025Q2
+2275,Metsä Group,,ebitda,2025Q2
+2277,Metsä Group,,comparable_ebitda,2025Q2
+2279,Metsä Group,,capex,2025Q2
+2329,UPM,,operating_income,2025Q2
+2331,UPM,,profit_before_tax,2025Q2
+2333,UPM,,income_tax,2025Q2
+2335,UPM,,net_income,2025Q2
+2378,International Paper,,revenue,2025Q2
+2379,International Paper,,adjusted_ebitda,2025Q2
+2380,International Paper,,net_income,2025Q2
+2382,International Paper,,capex,2025Q2
+2400,Smurfit Westrock,,revenue,2025Q2
+2402,Smurfit Westrock,,adjusted_ebitda,2025Q2
+2404,Smurfit Westrock,,net_income,2025Q2
+2406,Smurfit Westrock,,capex,2025Q2
 350,Suzano,,revenue,2025Q1
 370,Suzano,,adjusted_ebitda_margin,2025Q1
 396,Suzano,Pulp,revenue,2025Q1
@@ -856,6 +1110,89 @@ id,company,segment,metric,calendar
 1496,Metsä Group,,profit_before_tax,2025Q1
 1503,Metsä Group,,income_tax,2025Q1
 1510,Metsä Group,,net_income,2025Q1
+1595,Suzano,,cost_of_sales,2025Q1
+1623,Suzano,,gross_profit,2025Q1
+1651,Suzano,,operating_income,2025Q1
+1679,Suzano,,net_financial_result,2025Q1
+1707,Suzano,,profit_before_tax,2025Q1
+1735,Suzano,,income_tax,2025Q1
+1763,Suzano,,net_income,2025Q1
+1787,Klabin,,cost_of_sales,2025Q1
+1811,Klabin,,gross_profit,2025Q1
+1835,Klabin,,operating_income,2025Q1
+1859,Klabin,,net_financial_result,2025Q1
+1883,Klabin,,profit_before_tax,2025Q1
+1907,Klabin,,income_tax,2025Q1
+1931,Klabin,,net_income,2025Q1
+1955,Klabin,,current_assets,2025Q1
+1979,Klabin,,cash,2025Q1
+2003,Klabin,,current_liabilities,2025Q1
+2027,Klabin,,non_current_liabilities,2025Q1
+2051,Klabin,,free_cash_flow,2025Q1
+2067,CMPC,,revenue,2025Q1
+2069,CMPC,,adjusted_ebitda,2025Q1
+2071,CMPC,Celulosa,adjusted_ebitda,2025Q1
+2074,CMPC,Biopackaging,adjusted_ebitda,2025Q1
+2077,CMPC,Softys,adjusted_ebitda,2025Q1
+2080,CMPC,,adjusted_ebitda_margin,2025Q1
+2086,CMPC,,net_income,2025Q1
+2126,ARAUCO,,revenue,2025Q1
+2128,ARAUCO,,adjusted_ebitda,2025Q1
+2131,ARAUCO,,adjusted_ebitda_margin,2025Q1
+2133,ARAUCO,,capex,2025Q1
+2135,ARAUCO,,net_financial_debt,2025Q1
+2138,ARAUCO,,ebitda,2025Q1
+2141,ARAUCO,Pulp and Forestry,revenue,2025Q1
+2144,ARAUCO,Wood Products,revenue,2025Q1
+2146,ARAUCO,,total_assets,2025Q1
+2148,ARAUCO,,cost_of_sales,2025Q1
+2150,ARAUCO,,gross_profit,2025Q1
+2152,ARAUCO,,profit_before_tax,2025Q1
+2154,ARAUCO,,income_tax,2025Q1
+2156,ARAUCO,,net_income,2025Q1
+2158,ARAUCO,,cash,2025Q1
+2160,ARAUCO,,current_assets,2025Q1
+2162,ARAUCO,,current_liabilities,2025Q1
+2164,ARAUCO,,non_current_liabilities,2025Q1
+2173,Stora Enso,,adjusted_ebitda,2025Q1
+2175,Stora Enso,,capex,2025Q1
+2177,Stora Enso,,net_income,2025Q1
+2178,SCA,,revenue,2025Q1
+2181,SCA,,ebitda,2025Q1
+2188,SCA,,net_income,2025Q1
+2204,Billerud,,revenue,2025Q1
+2206,Billerud,,ebitda,2025Q1
+2208,Billerud,,adjusted_ebitda,2025Q1
+2210,Billerud,,adjusted_ebitda_margin,2025Q1
+2212,Billerud,,net_financial_debt,2025Q1
+2214,Billerud,,capex,2025Q1
+2216,Billerud,,net_income,2025Q1
+2236,Metsä Board,,revenue,2025Q1
+2238,Metsä Board,,ebitda,2025Q1
+2240,Metsä Board,,comparable_ebitda,2025Q1
+2242,Metsä Board,,net_income,2025Q1
+2244,Metsä Board,,capex,2025Q1
+2265,Metsä Group,,revenue,2025Q1
+2267,Metsä Group,,ebitda,2025Q1
+2269,Metsä Group,,comparable_ebitda,2025Q1
+2271,Metsä Group,,capex,2025Q1
+2323,UPM,,operating_income,2025Q1
+2325,UPM,,income_tax,2025Q1
+2327,UPM,,net_income,2025Q1
+2348,Navigator,,revenue,2025Q1
+2350,Navigator,,ebitda,2025Q1
+2352,Navigator,,net_income,2025Q1
+2354,Navigator,,capex,2025Q1
+2356,Navigator,,free_cash_flow,2025Q1
+2369,International Paper,,revenue,2025Q1
+2371,International Paper,,adjusted_ebitda,2025Q1
+2373,International Paper,,free_cash_flow,2025Q1
+2375,International Paper,,net_income,2025Q1
+2377,International Paper,,capex,2025Q1
+2392,Smurfit Westrock,,revenue,2025Q1
+2394,Smurfit Westrock,,adjusted_ebitda,2025Q1
+2396,Smurfit Westrock,,net_income,2025Q1
+2398,Smurfit Westrock,,capex,2025Q1
 349,Suzano,,revenue,2024Q4
 369,Suzano,,adjusted_ebitda_margin,2024Q4
 395,Suzano,Pulp,revenue,2024Q4
@@ -881,6 +1218,93 @@ id,company,segment,metric,calendar
 938,Klabin,,capex,2024Q4
 965,Klabin,,total_liabilities,2024Q4
 992,Klabin,,total_equity,2024Q4
+1594,Suzano,,cost_of_sales,2024Q4
+1622,Suzano,,gross_profit,2024Q4
+1650,Suzano,,operating_income,2024Q4
+1678,Suzano,,net_financial_result,2024Q4
+1706,Suzano,,profit_before_tax,2024Q4
+1734,Suzano,,income_tax,2024Q4
+1762,Suzano,,net_income,2024Q4
+1786,Klabin,,cost_of_sales,2024Q4
+1810,Klabin,,gross_profit,2024Q4
+1834,Klabin,,operating_income,2024Q4
+1858,Klabin,,net_financial_result,2024Q4
+1882,Klabin,,profit_before_tax,2024Q4
+1906,Klabin,,income_tax,2024Q4
+1930,Klabin,,net_income,2024Q4
+1954,Klabin,,current_assets,2024Q4
+1978,Klabin,,cash,2024Q4
+2002,Klabin,,current_liabilities,2024Q4
+2026,Klabin,,non_current_liabilities,2024Q4
+2050,Klabin,,free_cash_flow,2024Q4
+2059,CMPC,,revenue,2024Q4
+2061,CMPC,,adjusted_ebitda,2024Q4
+2063,CMPC,,net_income,2024Q4
+2065,CMPC,,capex,2024Q4
+2098,ARAUCO,,revenue,2024Q4
+2100,ARAUCO,,adjusted_ebitda,2024Q4
+2102,ARAUCO,,capex,2024Q4
+2104,ARAUCO,,net_financial_debt,2024Q4
+2106,ARAUCO,,total_assets,2024Q4
+2108,ARAUCO,,cost_of_sales,2024Q4
+2110,ARAUCO,,gross_profit,2024Q4
+2112,ARAUCO,,profit_before_tax,2024Q4
+2114,ARAUCO,,income_tax,2024Q4
+2116,ARAUCO,,net_income,2024Q4
+2118,ARAUCO,,cash,2024Q4
+2120,ARAUCO,,current_assets,2024Q4
+2122,ARAUCO,,current_liabilities,2024Q4
+2124,ARAUCO,,non_current_liabilities,2024Q4
+2165,Stora Enso,,revenue,2024Q4
+2167,Stora Enso,,adjusted_ebitda,2024Q4
+2169,Stora Enso,,capex,2024Q4
+2171,Stora Enso,,net_income,2024Q4
+2179,SCA,,revenue,2024Q4
+2182,SCA,,ebitda,2024Q4
+2185,SCA,,net_income,2024Q4
+2190,Billerud,,revenue,2024Q4
+2192,Billerud,,ebitda,2024Q4
+2194,Billerud,,adjusted_ebitda,2024Q4
+2196,Billerud,,adjusted_ebitda_margin,2024Q4
+2198,Billerud,,net_financial_debt,2024Q4
+2200,Billerud,,capex,2024Q4
+2202,Billerud,,net_income,2024Q4
+2226,Metsä Board,,revenue,2024Q4
+2228,Metsä Board,,ebitda,2024Q4
+2230,Metsä Board,,comparable_ebitda,2024Q4
+2232,Metsä Board,,net_income,2024Q4
+2234,Metsä Board,,capex,2024Q4
+2256,Metsä Group,,revenue,2024Q4
+2258,Metsä Group,,ebitda,2024Q4
+2260,Metsä Group,,comparable_ebitda,2024Q4
+2261,Metsä Group,,net_income,2024Q4
+2263,Metsä Group,,capex,2024Q4
+2280,UPM,UPM Fibres,revenue,2024Q4
+2284,UPM,UPM Communication Papers,revenue,2024Q4
+2288,UPM,UPM Energy,revenue,2024Q4
+2292,UPM,UPM Adhesive Materials,revenue,2024Q4
+2296,UPM,UPM Fibres,comparable_ebitda,2024Q4
+2300,UPM,UPM Communication Papers,comparable_ebitda,2024Q4
+2304,UPM,UPM Energy,comparable_ebitda,2024Q4
+2308,UPM,UPM Adhesive Materials,comparable_ebitda,2024Q4
+2312,UPM,,pulp_sales,2024Q4
+2317,UPM,,operating_income,2024Q4
+2319,UPM,,income_tax,2024Q4
+2321,UPM,,net_income,2024Q4
+2337,Navigator,,revenue,2024Q4
+2339,Navigator,,ebitda,2024Q4
+2341,Navigator,,net_income,2024Q4
+2343,Navigator,,capex,2024Q4
+2346,Navigator,,free_cash_flow,2024Q4
+2358,International Paper,,revenue,2024Q4
+2360,International Paper,,adjusted_ebitda,2024Q4
+2362,International Paper,,free_cash_flow,2024Q4
+2365,International Paper,,net_income,2024Q4
+2367,International Paper,,capex,2024Q4
+2384,Smurfit Westrock,,revenue,2024Q4
+2386,Smurfit Westrock,,adjusted_ebitda,2024Q4
+2388,Smurfit Westrock,,net_income,2024Q4
+2390,Smurfit Westrock,,capex,2024Q4
 348,Suzano,,revenue,2024Q3
 368,Suzano,,adjusted_ebitda_margin,2024Q3
 394,Suzano,Pulp,revenue,2024Q3
@@ -906,6 +1330,36 @@ id,company,segment,metric,calendar
 937,Klabin,,capex,2024Q3
 964,Klabin,,total_liabilities,2024Q3
 991,Klabin,,total_equity,2024Q3
+1593,Suzano,,cost_of_sales,2024Q3
+1621,Suzano,,gross_profit,2024Q3
+1649,Suzano,,operating_income,2024Q3
+1677,Suzano,,net_financial_result,2024Q3
+1705,Suzano,,profit_before_tax,2024Q3
+1733,Suzano,,income_tax,2024Q3
+1761,Suzano,,net_income,2024Q3
+1785,Klabin,,cost_of_sales,2024Q3
+1809,Klabin,,gross_profit,2024Q3
+1833,Klabin,,operating_income,2024Q3
+1857,Klabin,,net_financial_result,2024Q3
+1881,Klabin,,profit_before_tax,2024Q3
+1905,Klabin,,income_tax,2024Q3
+1929,Klabin,,net_income,2024Q3
+1953,Klabin,,current_assets,2024Q3
+1977,Klabin,,cash,2024Q3
+2001,Klabin,,current_liabilities,2024Q3
+2025,Klabin,,non_current_liabilities,2024Q3
+2049,Klabin,,free_cash_flow,2024Q3
+2180,SCA,,revenue,2024Q3
+2183,SCA,,ebitda,2024Q3
+2281,UPM,UPM Fibres,revenue,2024Q3
+2285,UPM,UPM Communication Papers,revenue,2024Q3
+2289,UPM,UPM Energy,revenue,2024Q3
+2293,UPM,UPM Adhesive Materials,revenue,2024Q3
+2297,UPM,UPM Fibres,comparable_ebitda,2024Q3
+2301,UPM,UPM Communication Papers,comparable_ebitda,2024Q3
+2305,UPM,UPM Energy,comparable_ebitda,2024Q3
+2309,UPM,UPM Adhesive Materials,comparable_ebitda,2024Q3
+2313,UPM,,pulp_sales,2024Q3
 347,Suzano,,revenue,2024Q2
 367,Suzano,,adjusted_ebitda_margin,2024Q2
 393,Suzano,Pulp,revenue,2024Q2
@@ -931,6 +1385,34 @@ id,company,segment,metric,calendar
 936,Klabin,,capex,2024Q2
 963,Klabin,,total_liabilities,2024Q2
 990,Klabin,,total_equity,2024Q2
+1592,Suzano,,cost_of_sales,2024Q2
+1620,Suzano,,gross_profit,2024Q2
+1648,Suzano,,operating_income,2024Q2
+1676,Suzano,,net_financial_result,2024Q2
+1704,Suzano,,profit_before_tax,2024Q2
+1732,Suzano,,income_tax,2024Q2
+1760,Suzano,,net_income,2024Q2
+1784,Klabin,,cost_of_sales,2024Q2
+1808,Klabin,,gross_profit,2024Q2
+1832,Klabin,,operating_income,2024Q2
+1856,Klabin,,net_financial_result,2024Q2
+1880,Klabin,,profit_before_tax,2024Q2
+1904,Klabin,,income_tax,2024Q2
+1928,Klabin,,net_income,2024Q2
+1952,Klabin,,current_assets,2024Q2
+1976,Klabin,,cash,2024Q2
+2000,Klabin,,current_liabilities,2024Q2
+2024,Klabin,,non_current_liabilities,2024Q2
+2048,Klabin,,free_cash_flow,2024Q2
+2282,UPM,UPM Fibres,revenue,2024Q2
+2286,UPM,UPM Communication Papers,revenue,2024Q2
+2290,UPM,UPM Energy,revenue,2024Q2
+2294,UPM,UPM Adhesive Materials,revenue,2024Q2
+2298,UPM,UPM Fibres,comparable_ebitda,2024Q2
+2302,UPM,UPM Communication Papers,comparable_ebitda,2024Q2
+2306,UPM,UPM Energy,comparable_ebitda,2024Q2
+2310,UPM,UPM Adhesive Materials,comparable_ebitda,2024Q2
+2314,UPM,,pulp_sales,2024Q2
 346,Suzano,,revenue,2024Q1
 366,Suzano,,adjusted_ebitda_margin,2024Q1
 392,Suzano,Pulp,revenue,2024Q1
@@ -956,6 +1438,34 @@ id,company,segment,metric,calendar
 935,Klabin,,capex,2024Q1
 962,Klabin,,total_liabilities,2024Q1
 989,Klabin,,total_equity,2024Q1
+1591,Suzano,,cost_of_sales,2024Q1
+1619,Suzano,,gross_profit,2024Q1
+1647,Suzano,,operating_income,2024Q1
+1675,Suzano,,net_financial_result,2024Q1
+1703,Suzano,,profit_before_tax,2024Q1
+1731,Suzano,,income_tax,2024Q1
+1759,Suzano,,net_income,2024Q1
+1783,Klabin,,cost_of_sales,2024Q1
+1807,Klabin,,gross_profit,2024Q1
+1831,Klabin,,operating_income,2024Q1
+1855,Klabin,,net_financial_result,2024Q1
+1879,Klabin,,profit_before_tax,2024Q1
+1903,Klabin,,income_tax,2024Q1
+1927,Klabin,,net_income,2024Q1
+1951,Klabin,,current_assets,2024Q1
+1975,Klabin,,cash,2024Q1
+1999,Klabin,,current_liabilities,2024Q1
+2023,Klabin,,non_current_liabilities,2024Q1
+2047,Klabin,,free_cash_flow,2024Q1
+2283,UPM,UPM Fibres,revenue,2024Q1
+2287,UPM,UPM Communication Papers,revenue,2024Q1
+2291,UPM,UPM Energy,revenue,2024Q1
+2295,UPM,UPM Adhesive Materials,revenue,2024Q1
+2299,UPM,UPM Fibres,comparable_ebitda,2024Q1
+2303,UPM,UPM Communication Papers,comparable_ebitda,2024Q1
+2307,UPM,UPM Energy,comparable_ebitda,2024Q1
+2311,UPM,UPM Adhesive Materials,comparable_ebitda,2024Q1
+2315,UPM,,pulp_sales,2024Q1
 345,Suzano,,revenue,2023Q4
 365,Suzano,,adjusted_ebitda_margin,2023Q4
 391,Suzano,Pulp,revenue,2023Q4
@@ -981,6 +1491,25 @@ id,company,segment,metric,calendar
 934,Klabin,,capex,2023Q4
 961,Klabin,,total_liabilities,2023Q4
 988,Klabin,,total_equity,2023Q4
+1590,Suzano,,cost_of_sales,2023Q4
+1618,Suzano,,gross_profit,2023Q4
+1646,Suzano,,operating_income,2023Q4
+1674,Suzano,,net_financial_result,2023Q4
+1702,Suzano,,profit_before_tax,2023Q4
+1730,Suzano,,income_tax,2023Q4
+1758,Suzano,,net_income,2023Q4
+1782,Klabin,,cost_of_sales,2023Q4
+1806,Klabin,,gross_profit,2023Q4
+1830,Klabin,,operating_income,2023Q4
+1854,Klabin,,net_financial_result,2023Q4
+1878,Klabin,,profit_before_tax,2023Q4
+1902,Klabin,,income_tax,2023Q4
+1926,Klabin,,net_income,2023Q4
+1950,Klabin,,current_assets,2023Q4
+1974,Klabin,,cash,2023Q4
+1998,Klabin,,current_liabilities,2023Q4
+2022,Klabin,,non_current_liabilities,2023Q4
+2046,Klabin,,free_cash_flow,2023Q4
 344,Suzano,,revenue,2023Q3
 364,Suzano,,adjusted_ebitda_margin,2023Q3
 390,Suzano,Pulp,revenue,2023Q3
@@ -1006,6 +1535,25 @@ id,company,segment,metric,calendar
 933,Klabin,,capex,2023Q3
 960,Klabin,,total_liabilities,2023Q3
 987,Klabin,,total_equity,2023Q3
+1589,Suzano,,cost_of_sales,2023Q3
+1617,Suzano,,gross_profit,2023Q3
+1645,Suzano,,operating_income,2023Q3
+1673,Suzano,,net_financial_result,2023Q3
+1701,Suzano,,profit_before_tax,2023Q3
+1729,Suzano,,income_tax,2023Q3
+1757,Suzano,,net_income,2023Q3
+1781,Klabin,,cost_of_sales,2023Q3
+1805,Klabin,,gross_profit,2023Q3
+1829,Klabin,,operating_income,2023Q3
+1853,Klabin,,net_financial_result,2023Q3
+1877,Klabin,,profit_before_tax,2023Q3
+1901,Klabin,,income_tax,2023Q3
+1925,Klabin,,net_income,2023Q3
+1949,Klabin,,current_assets,2023Q3
+1973,Klabin,,cash,2023Q3
+1997,Klabin,,current_liabilities,2023Q3
+2021,Klabin,,non_current_liabilities,2023Q3
+2045,Klabin,,free_cash_flow,2023Q3
 343,Suzano,,revenue,2023Q2
 363,Suzano,,adjusted_ebitda_margin,2023Q2
 389,Suzano,Pulp,revenue,2023Q2
@@ -1031,6 +1579,25 @@ id,company,segment,metric,calendar
 932,Klabin,,capex,2023Q2
 959,Klabin,,total_liabilities,2023Q2
 986,Klabin,,total_equity,2023Q2
+1588,Suzano,,cost_of_sales,2023Q2
+1616,Suzano,,gross_profit,2023Q2
+1644,Suzano,,operating_income,2023Q2
+1672,Suzano,,net_financial_result,2023Q2
+1700,Suzano,,profit_before_tax,2023Q2
+1728,Suzano,,income_tax,2023Q2
+1756,Suzano,,net_income,2023Q2
+1780,Klabin,,cost_of_sales,2023Q2
+1804,Klabin,,gross_profit,2023Q2
+1828,Klabin,,operating_income,2023Q2
+1852,Klabin,,net_financial_result,2023Q2
+1876,Klabin,,profit_before_tax,2023Q2
+1900,Klabin,,income_tax,2023Q2
+1924,Klabin,,net_income,2023Q2
+1948,Klabin,,current_assets,2023Q2
+1972,Klabin,,cash,2023Q2
+1996,Klabin,,current_liabilities,2023Q2
+2020,Klabin,,non_current_liabilities,2023Q2
+2044,Klabin,,free_cash_flow,2023Q2
 342,Suzano,,revenue,2023Q1
 362,Suzano,,adjusted_ebitda_margin,2023Q1
 388,Suzano,Pulp,revenue,2023Q1
@@ -1056,6 +1623,25 @@ id,company,segment,metric,calendar
 931,Klabin,,capex,2023Q1
 958,Klabin,,total_liabilities,2023Q1
 985,Klabin,,total_equity,2023Q1
+1587,Suzano,,cost_of_sales,2023Q1
+1615,Suzano,,gross_profit,2023Q1
+1643,Suzano,,operating_income,2023Q1
+1671,Suzano,,net_financial_result,2023Q1
+1699,Suzano,,profit_before_tax,2023Q1
+1727,Suzano,,income_tax,2023Q1
+1755,Suzano,,net_income,2023Q1
+1779,Klabin,,cost_of_sales,2023Q1
+1803,Klabin,,gross_profit,2023Q1
+1827,Klabin,,operating_income,2023Q1
+1851,Klabin,,net_financial_result,2023Q1
+1875,Klabin,,profit_before_tax,2023Q1
+1899,Klabin,,income_tax,2023Q1
+1923,Klabin,,net_income,2023Q1
+1947,Klabin,,current_assets,2023Q1
+1971,Klabin,,cash,2023Q1
+1995,Klabin,,current_liabilities,2023Q1
+2019,Klabin,,non_current_liabilities,2023Q1
+2043,Klabin,,free_cash_flow,2023Q1
 341,Suzano,,revenue,2022Q4
 361,Suzano,,adjusted_ebitda_margin,2022Q4
 387,Suzano,Pulp,revenue,2022Q4
@@ -1081,6 +1667,25 @@ id,company,segment,metric,calendar
 930,Klabin,,capex,2022Q4
 957,Klabin,,total_liabilities,2022Q4
 984,Klabin,,total_equity,2022Q4
+1586,Suzano,,cost_of_sales,2022Q4
+1614,Suzano,,gross_profit,2022Q4
+1642,Suzano,,operating_income,2022Q4
+1670,Suzano,,net_financial_result,2022Q4
+1698,Suzano,,profit_before_tax,2022Q4
+1726,Suzano,,income_tax,2022Q4
+1754,Suzano,,net_income,2022Q4
+1778,Klabin,,cost_of_sales,2022Q4
+1802,Klabin,,gross_profit,2022Q4
+1826,Klabin,,operating_income,2022Q4
+1850,Klabin,,net_financial_result,2022Q4
+1874,Klabin,,profit_before_tax,2022Q4
+1898,Klabin,,income_tax,2022Q4
+1922,Klabin,,net_income,2022Q4
+1946,Klabin,,current_assets,2022Q4
+1970,Klabin,,cash,2022Q4
+1994,Klabin,,current_liabilities,2022Q4
+2018,Klabin,,non_current_liabilities,2022Q4
+2042,Klabin,,free_cash_flow,2022Q4
 340,Suzano,,revenue,2022Q3
 360,Suzano,,adjusted_ebitda_margin,2022Q3
 386,Suzano,Pulp,revenue,2022Q3
@@ -1106,6 +1711,25 @@ id,company,segment,metric,calendar
 929,Klabin,,capex,2022Q3
 956,Klabin,,total_liabilities,2022Q3
 983,Klabin,,total_equity,2022Q3
+1585,Suzano,,cost_of_sales,2022Q3
+1613,Suzano,,gross_profit,2022Q3
+1641,Suzano,,operating_income,2022Q3
+1669,Suzano,,net_financial_result,2022Q3
+1697,Suzano,,profit_before_tax,2022Q3
+1725,Suzano,,income_tax,2022Q3
+1753,Suzano,,net_income,2022Q3
+1777,Klabin,,cost_of_sales,2022Q3
+1801,Klabin,,gross_profit,2022Q3
+1825,Klabin,,operating_income,2022Q3
+1849,Klabin,,net_financial_result,2022Q3
+1873,Klabin,,profit_before_tax,2022Q3
+1897,Klabin,,income_tax,2022Q3
+1921,Klabin,,net_income,2022Q3
+1945,Klabin,,current_assets,2022Q3
+1969,Klabin,,cash,2022Q3
+1993,Klabin,,current_liabilities,2022Q3
+2017,Klabin,,non_current_liabilities,2022Q3
+2041,Klabin,,free_cash_flow,2022Q3
 339,Suzano,,revenue,2022Q2
 359,Suzano,,adjusted_ebitda_margin,2022Q2
 385,Suzano,Pulp,revenue,2022Q2
@@ -1131,6 +1755,25 @@ id,company,segment,metric,calendar
 928,Klabin,,capex,2022Q2
 955,Klabin,,total_liabilities,2022Q2
 982,Klabin,,total_equity,2022Q2
+1584,Suzano,,cost_of_sales,2022Q2
+1612,Suzano,,gross_profit,2022Q2
+1640,Suzano,,operating_income,2022Q2
+1668,Suzano,,net_financial_result,2022Q2
+1696,Suzano,,profit_before_tax,2022Q2
+1724,Suzano,,income_tax,2022Q2
+1752,Suzano,,net_income,2022Q2
+1776,Klabin,,cost_of_sales,2022Q2
+1800,Klabin,,gross_profit,2022Q2
+1824,Klabin,,operating_income,2022Q2
+1848,Klabin,,net_financial_result,2022Q2
+1872,Klabin,,profit_before_tax,2022Q2
+1896,Klabin,,income_tax,2022Q2
+1920,Klabin,,net_income,2022Q2
+1944,Klabin,,current_assets,2022Q2
+1968,Klabin,,cash,2022Q2
+1992,Klabin,,current_liabilities,2022Q2
+2016,Klabin,,non_current_liabilities,2022Q2
+2040,Klabin,,free_cash_flow,2022Q2
 338,Suzano,,revenue,2022Q1
 358,Suzano,,adjusted_ebitda_margin,2022Q1
 384,Suzano,Pulp,revenue,2022Q1
@@ -1156,6 +1799,25 @@ id,company,segment,metric,calendar
 927,Klabin,,capex,2022Q1
 954,Klabin,,total_liabilities,2022Q1
 981,Klabin,,total_equity,2022Q1
+1583,Suzano,,cost_of_sales,2022Q1
+1611,Suzano,,gross_profit,2022Q1
+1639,Suzano,,operating_income,2022Q1
+1667,Suzano,,net_financial_result,2022Q1
+1695,Suzano,,profit_before_tax,2022Q1
+1723,Suzano,,income_tax,2022Q1
+1751,Suzano,,net_income,2022Q1
+1775,Klabin,,cost_of_sales,2022Q1
+1799,Klabin,,gross_profit,2022Q1
+1823,Klabin,,operating_income,2022Q1
+1847,Klabin,,net_financial_result,2022Q1
+1871,Klabin,,profit_before_tax,2022Q1
+1895,Klabin,,income_tax,2022Q1
+1919,Klabin,,net_income,2022Q1
+1943,Klabin,,current_assets,2022Q1
+1967,Klabin,,cash,2022Q1
+1991,Klabin,,current_liabilities,2022Q1
+2015,Klabin,,non_current_liabilities,2022Q1
+2039,Klabin,,free_cash_flow,2022Q1
 337,Suzano,,revenue,2021Q4
 357,Suzano,,adjusted_ebitda_margin,2021Q4
 383,Suzano,Pulp,revenue,2021Q4
@@ -1181,6 +1843,25 @@ id,company,segment,metric,calendar
 926,Klabin,,capex,2021Q4
 953,Klabin,,total_liabilities,2021Q4
 980,Klabin,,total_equity,2021Q4
+1582,Suzano,,cost_of_sales,2021Q4
+1610,Suzano,,gross_profit,2021Q4
+1638,Suzano,,operating_income,2021Q4
+1666,Suzano,,net_financial_result,2021Q4
+1694,Suzano,,profit_before_tax,2021Q4
+1722,Suzano,,income_tax,2021Q4
+1750,Suzano,,net_income,2021Q4
+1774,Klabin,,cost_of_sales,2021Q4
+1798,Klabin,,gross_profit,2021Q4
+1822,Klabin,,operating_income,2021Q4
+1846,Klabin,,net_financial_result,2021Q4
+1870,Klabin,,profit_before_tax,2021Q4
+1894,Klabin,,income_tax,2021Q4
+1918,Klabin,,net_income,2021Q4
+1942,Klabin,,current_assets,2021Q4
+1966,Klabin,,cash,2021Q4
+1990,Klabin,,current_liabilities,2021Q4
+2014,Klabin,,non_current_liabilities,2021Q4
+2038,Klabin,,free_cash_flow,2021Q4
 336,Suzano,,revenue,2021Q3
 356,Suzano,,adjusted_ebitda_margin,2021Q3
 382,Suzano,Pulp,revenue,2021Q3
@@ -1206,6 +1887,25 @@ id,company,segment,metric,calendar
 925,Klabin,,capex,2021Q3
 952,Klabin,,total_liabilities,2021Q3
 979,Klabin,,total_equity,2021Q3
+1581,Suzano,,cost_of_sales,2021Q3
+1609,Suzano,,gross_profit,2021Q3
+1637,Suzano,,operating_income,2021Q3
+1665,Suzano,,net_financial_result,2021Q3
+1693,Suzano,,profit_before_tax,2021Q3
+1721,Suzano,,income_tax,2021Q3
+1749,Suzano,,net_income,2021Q3
+1773,Klabin,,cost_of_sales,2021Q3
+1797,Klabin,,gross_profit,2021Q3
+1821,Klabin,,operating_income,2021Q3
+1845,Klabin,,net_financial_result,2021Q3
+1869,Klabin,,profit_before_tax,2021Q3
+1893,Klabin,,income_tax,2021Q3
+1917,Klabin,,net_income,2021Q3
+1941,Klabin,,current_assets,2021Q3
+1965,Klabin,,cash,2021Q3
+1989,Klabin,,current_liabilities,2021Q3
+2013,Klabin,,non_current_liabilities,2021Q3
+2037,Klabin,,free_cash_flow,2021Q3
 335,Suzano,,revenue,2021Q2
 355,Suzano,,adjusted_ebitda_margin,2021Q2
 381,Suzano,Pulp,revenue,2021Q2
@@ -1231,6 +1931,25 @@ id,company,segment,metric,calendar
 924,Klabin,,capex,2021Q2
 951,Klabin,,total_liabilities,2021Q2
 978,Klabin,,total_equity,2021Q2
+1580,Suzano,,cost_of_sales,2021Q2
+1608,Suzano,,gross_profit,2021Q2
+1636,Suzano,,operating_income,2021Q2
+1664,Suzano,,net_financial_result,2021Q2
+1692,Suzano,,profit_before_tax,2021Q2
+1720,Suzano,,income_tax,2021Q2
+1748,Suzano,,net_income,2021Q2
+1772,Klabin,,cost_of_sales,2021Q2
+1796,Klabin,,gross_profit,2021Q2
+1820,Klabin,,operating_income,2021Q2
+1844,Klabin,,net_financial_result,2021Q2
+1868,Klabin,,profit_before_tax,2021Q2
+1892,Klabin,,income_tax,2021Q2
+1916,Klabin,,net_income,2021Q2
+1940,Klabin,,current_assets,2021Q2
+1964,Klabin,,cash,2021Q2
+1988,Klabin,,current_liabilities,2021Q2
+2012,Klabin,,non_current_liabilities,2021Q2
+2036,Klabin,,free_cash_flow,2021Q2
 334,Suzano,,revenue,2021Q1
 354,Suzano,,adjusted_ebitda_margin,2021Q1
 380,Suzano,Pulp,revenue,2021Q1
@@ -1256,6 +1975,25 @@ id,company,segment,metric,calendar
 923,Klabin,,capex,2021Q1
 950,Klabin,,total_liabilities,2021Q1
 977,Klabin,,total_equity,2021Q1
+1579,Suzano,,cost_of_sales,2021Q1
+1607,Suzano,,gross_profit,2021Q1
+1635,Suzano,,operating_income,2021Q1
+1663,Suzano,,net_financial_result,2021Q1
+1691,Suzano,,profit_before_tax,2021Q1
+1719,Suzano,,income_tax,2021Q1
+1747,Suzano,,net_income,2021Q1
+1771,Klabin,,cost_of_sales,2021Q1
+1795,Klabin,,gross_profit,2021Q1
+1819,Klabin,,operating_income,2021Q1
+1843,Klabin,,net_financial_result,2021Q1
+1867,Klabin,,profit_before_tax,2021Q1
+1891,Klabin,,income_tax,2021Q1
+1915,Klabin,,net_income,2021Q1
+1939,Klabin,,current_assets,2021Q1
+1963,Klabin,,cash,2021Q1
+1987,Klabin,,current_liabilities,2021Q1
+2011,Klabin,,non_current_liabilities,2021Q1
+2035,Klabin,,free_cash_flow,2021Q1
 333,Suzano,,revenue,2020Q4
 353,Suzano,,adjusted_ebitda_margin,2020Q4
 379,Suzano,Pulp,revenue,2020Q4
@@ -1281,6 +2019,25 @@ id,company,segment,metric,calendar
 922,Klabin,,capex,2020Q4
 949,Klabin,,total_liabilities,2020Q4
 976,Klabin,,total_equity,2020Q4
+1578,Suzano,,cost_of_sales,2020Q4
+1606,Suzano,,gross_profit,2020Q4
+1634,Suzano,,operating_income,2020Q4
+1662,Suzano,,net_financial_result,2020Q4
+1690,Suzano,,profit_before_tax,2020Q4
+1718,Suzano,,income_tax,2020Q4
+1746,Suzano,,net_income,2020Q4
+1770,Klabin,,cost_of_sales,2020Q4
+1794,Klabin,,gross_profit,2020Q4
+1818,Klabin,,operating_income,2020Q4
+1842,Klabin,,net_financial_result,2020Q4
+1866,Klabin,,profit_before_tax,2020Q4
+1890,Klabin,,income_tax,2020Q4
+1914,Klabin,,net_income,2020Q4
+1938,Klabin,,current_assets,2020Q4
+1962,Klabin,,cash,2020Q4
+1986,Klabin,,current_liabilities,2020Q4
+2010,Klabin,,non_current_liabilities,2020Q4
+2034,Klabin,,free_cash_flow,2020Q4
 332,Suzano,,revenue,2020Q3
 352,Suzano,,adjusted_ebitda_margin,2020Q3
 378,Suzano,Pulp,revenue,2020Q3
@@ -1306,6 +2063,25 @@ id,company,segment,metric,calendar
 921,Klabin,,capex,2020Q3
 948,Klabin,,total_liabilities,2020Q3
 975,Klabin,,total_equity,2020Q3
+1577,Suzano,,cost_of_sales,2020Q3
+1605,Suzano,,gross_profit,2020Q3
+1633,Suzano,,operating_income,2020Q3
+1661,Suzano,,net_financial_result,2020Q3
+1689,Suzano,,profit_before_tax,2020Q3
+1717,Suzano,,income_tax,2020Q3
+1745,Suzano,,net_income,2020Q3
+1769,Klabin,,cost_of_sales,2020Q3
+1793,Klabin,,gross_profit,2020Q3
+1817,Klabin,,operating_income,2020Q3
+1841,Klabin,,net_financial_result,2020Q3
+1865,Klabin,,profit_before_tax,2020Q3
+1889,Klabin,,income_tax,2020Q3
+1913,Klabin,,net_income,2020Q3
+1937,Klabin,,current_assets,2020Q3
+1961,Klabin,,cash,2020Q3
+1985,Klabin,,current_liabilities,2020Q3
+2009,Klabin,,non_current_liabilities,2020Q3
+2033,Klabin,,free_cash_flow,2020Q3
 377,Suzano,Pulp,revenue,2020Q2
 403,Suzano,Paper and Packaging,revenue,2020Q2
 431,Suzano,Pulp,adjusted_ebitda,2020Q2
@@ -1331,6 +2107,25 @@ id,company,segment,metric,calendar
 920,Klabin,,capex,2020Q2
 947,Klabin,,total_liabilities,2020Q2
 974,Klabin,,total_equity,2020Q2
+1576,Suzano,,cost_of_sales,2020Q2
+1604,Suzano,,gross_profit,2020Q2
+1632,Suzano,,operating_income,2020Q2
+1660,Suzano,,net_financial_result,2020Q2
+1688,Suzano,,profit_before_tax,2020Q2
+1716,Suzano,,income_tax,2020Q2
+1744,Suzano,,net_income,2020Q2
+1768,Klabin,,cost_of_sales,2020Q2
+1792,Klabin,,gross_profit,2020Q2
+1816,Klabin,,operating_income,2020Q2
+1840,Klabin,,net_financial_result,2020Q2
+1864,Klabin,,profit_before_tax,2020Q2
+1888,Klabin,,income_tax,2020Q2
+1912,Klabin,,net_income,2020Q2
+1936,Klabin,,current_assets,2020Q2
+1960,Klabin,,cash,2020Q2
+1984,Klabin,,current_liabilities,2020Q2
+2008,Klabin,,non_current_liabilities,2020Q2
+2032,Klabin,,free_cash_flow,2020Q2
 376,Suzano,Pulp,revenue,2020Q1
 402,Suzano,Paper and Packaging,revenue,2020Q1
 430,Suzano,Pulp,adjusted_ebitda,2020Q1
@@ -1356,6 +2151,25 @@ id,company,segment,metric,calendar
 919,Klabin,,capex,2020Q1
 946,Klabin,,total_liabilities,2020Q1
 973,Klabin,,total_equity,2020Q1
+1575,Suzano,,cost_of_sales,2020Q1
+1603,Suzano,,gross_profit,2020Q1
+1631,Suzano,,operating_income,2020Q1
+1659,Suzano,,net_financial_result,2020Q1
+1687,Suzano,,profit_before_tax,2020Q1
+1715,Suzano,,income_tax,2020Q1
+1743,Suzano,,net_income,2020Q1
+1767,Klabin,,cost_of_sales,2020Q1
+1791,Klabin,,gross_profit,2020Q1
+1815,Klabin,,operating_income,2020Q1
+1839,Klabin,,net_financial_result,2020Q1
+1863,Klabin,,profit_before_tax,2020Q1
+1887,Klabin,,income_tax,2020Q1
+1911,Klabin,,net_income,2020Q1
+1935,Klabin,,current_assets,2020Q1
+1959,Klabin,,cash,2020Q1
+1983,Klabin,,current_liabilities,2020Q1
+2007,Klabin,,non_current_liabilities,2020Q1
+2031,Klabin,,free_cash_flow,2020Q1
 375,Suzano,Pulp,revenue,2019Q4
 401,Suzano,Paper and Packaging,revenue,2019Q4
 429,Suzano,Pulp,adjusted_ebitda,2019Q4
@@ -1367,6 +2181,13 @@ id,company,segment,metric,calendar
 587,Suzano,,revenue,2019Q4
 593,Suzano,,adjusted_ebitda,2019Q4
 619,Suzano,,adjusted_ebitda_margin,2019Q4
+1574,Suzano,,cost_of_sales,2019Q4
+1602,Suzano,,gross_profit,2019Q4
+1630,Suzano,,operating_income,2019Q4
+1658,Suzano,,net_financial_result,2019Q4
+1686,Suzano,,profit_before_tax,2019Q4
+1714,Suzano,,income_tax,2019Q4
+1742,Suzano,,net_income,2019Q4
 374,Suzano,Pulp,revenue,2019Q3
 400,Suzano,Paper and Packaging,revenue,2019Q3
 428,Suzano,Pulp,adjusted_ebitda,2019Q3
@@ -1378,6 +2199,13 @@ id,company,segment,metric,calendar
 586,Suzano,,revenue,2019Q3
 592,Suzano,,adjusted_ebitda,2019Q3
 618,Suzano,,adjusted_ebitda_margin,2019Q3
+1573,Suzano,,cost_of_sales,2019Q3
+1601,Suzano,,gross_profit,2019Q3
+1629,Suzano,,operating_income,2019Q3
+1657,Suzano,,net_financial_result,2019Q3
+1685,Suzano,,profit_before_tax,2019Q3
+1713,Suzano,,income_tax,2019Q3
+1741,Suzano,,net_income,2019Q3
 373,Suzano,Pulp,revenue,2019Q2
 399,Suzano,Paper and Packaging,revenue,2019Q2
 427,Suzano,Pulp,adjusted_ebitda,2019Q2
@@ -1389,6 +2217,13 @@ id,company,segment,metric,calendar
 585,Suzano,,revenue,2019Q2
 591,Suzano,,adjusted_ebitda,2019Q2
 617,Suzano,,adjusted_ebitda_margin,2019Q2
+1572,Suzano,,cost_of_sales,2019Q2
+1600,Suzano,,gross_profit,2019Q2
+1628,Suzano,,operating_income,2019Q2
+1656,Suzano,,net_financial_result,2019Q2
+1684,Suzano,,profit_before_tax,2019Q2
+1712,Suzano,,income_tax,2019Q2
+1740,Suzano,,net_income,2019Q2
 372,Suzano,Pulp,revenue,2019Q1
 398,Suzano,Paper and Packaging,revenue,2019Q1
 426,Suzano,Pulp,adjusted_ebitda,2019Q1
@@ -1400,3 +2235,10 @@ id,company,segment,metric,calendar
 584,Suzano,,revenue,2019Q1
 590,Suzano,,adjusted_ebitda,2019Q1
 616,Suzano,,adjusted_ebitda_margin,2019Q1
+1571,Suzano,,cost_of_sales,2019Q1
+1599,Suzano,,gross_profit,2019Q1
+1627,Suzano,,operating_income,2019Q1
+1655,Suzano,,net_financial_result,2019Q1
+1683,Suzano,,profit_before_tax,2019Q1
+1711,Suzano,,income_tax,2019Q1
+1739,Suzano,,net_income,2019Q1

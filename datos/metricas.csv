@@ -28,6 +28,7 @@ id,code,name,kind,nature,category,unit,formula,description,higher_is_better
 18,pulp_avg_price,Average pulp net price,operational,flow,pulp,{ccy}/t,,,True
 21,pulp_cash_cost_bskp,Pulp cash cost (softwood / BSKP),operational,flow,pulp,{ccy}/t,,Costo caja de producción de celulosa de fibra larga.,False
 31,cash,Cash and Cash Equivalents,financial,stock,balance,{ccy} m,,Efectivo y equivalentes al efectivo al cierre del período.,True
+35,free_cash_flow,Free Cash Flow,financial,flow,cash_flow,{ccy} m,,Flujo libre de caja tal como lo publica cada empresa. Cada una lo define distinto (ver su definición en notas).,True
 19,capacity_utilization,Pulp capacity utilization,operational,ratio,operations,%,annualized_ratio:pulp_production:pulp_capacity,"Producción de celulosa del período / capacidad anual prorrateada a los días del período. Si no está reportada, se calcula.",True
 32,current_assets,Current Assets,financial,stock,balance,{ccy} m,,Activos corrientes al cierre del período.,True
 20,maintenance_downtime,Maintenance downtime,operational,flow,operations,días,,Días de parada programada de mantenimiento en el período.,False

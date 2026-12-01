@@ -1,5 +1,7 @@
 company,section,order,code,line,period,value,unit,reported,data_class,document,page
 CMPC,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,1865.0,USD m,1865 USD m,official_reported,CMPC — Informe Financiero 3T26,4
+CMPC,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,1891.0,USD m,1891 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 4T25,3
+CMPC,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,1817.0,USD m,1817 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 1T26,4
 CMPC,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,1916.0,USD m,1916 USD m,official_reported,CMPC — Informe Financiero 3T26,4
 CMPC,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,1932.0,USD m,1932 USD m,official_reported,CMPC — Informe Financiero 3T26,4
 CMPC,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,-1516.751,USD m,-1516751 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,60
@@ -7,6 +9,8 @@ CMPC,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,-1589.221,USD m,-
 CMPC,Estado de resultados,2,gross_profit,Gross Profit,2025Q3,347.838,USD m,347838 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,60
 CMPC,Estado de resultados,2,gross_profit,Gross Profit,2026Q3,342.696,USD m,342696 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,58
 CMPC,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q3,260.0,USD m,260 USD m,official_reported,CMPC — Informe Financiero 3T26,4
+CMPC,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q4,262.0,USD m,262 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 4T25,3
+CMPC,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q1,255.0,USD m,255 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 1T26,4
 CMPC,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q2,270.0,USD m,270 USD m,official_reported,CMPC — Informe Financiero 3T26,4
 CMPC,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q3,252.0,USD m,252 USD m,official_reported,CMPC — Informe Financiero 3T26,4
 CMPC,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q3,84.743,USD m,84743 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,60
@@ -16,6 +20,9 @@ CMPC,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q3,-8.739,US
 CMPC,Estado de resultados,6,income_tax,Income Tax,2025Q3,15.305,USD m,15305 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,60
 CMPC,Estado de resultados,6,income_tax,Income Tax,2026Q3,1.558,USD m,1558 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,58
 CMPC,Estado de resultados,7,net_income,Net Income,2025Q3,33.808,USD m,33808 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,60
+CMPC,Estado de resultados,7,net_income,Net Income,2025Q4,37.0,USD m,37 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 4T25,3
+CMPC,Estado de resultados,7,net_income,Net Income,2026Q1,25.0,USD m,25 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 1T26,4
+CMPC,Estado de resultados,7,net_income,Net Income,2026Q2,9.0,USD m,9 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 2T26,4
 CMPC,Estado de resultados,7,net_income,Net Income,2026Q3,-7.181,USD m,-7181 USD k,official_reported,CMPC — Estados Financieros Consolidados 30-09-2026,58
 CMPC,Balance,0,cash,Cash and Cash Equivalents,2025Q3,844.409,USD m,844409 USD k,official_reported,CMPC — Informe Financiero 3T26,24
 CMPC,Balance,0,cash,Cash and Cash Equivalents,2025Q4,812.368,USD m,812368 USD k,official_reported,CMPC — Informe Financiero 3T26,24
@@ -36,45 +43,73 @@ CMPC,Balance,5,total_liabilities,Total Liabilities,2025Q4,10476.429,USD m,104764
 CMPC,Balance,5,total_liabilities,Total Liabilities,2026Q3,10611.821,USD m,10611821 USD k,official_reported,CMPC — Informe Financiero 3T26,20
 CMPC,Balance,6,total_equity,Total Equity,2025Q4,10101.972,USD m,10101972 USD k,official_reported,CMPC — Informe Financiero 3T26,20
 CMPC,Balance,6,total_equity,Total Equity,2026Q3,10217.631,USD m,10217631 USD k,official_reported,CMPC — Informe Financiero 3T26,20
+CMPC,Balance,7,net_financial_debt,Net Financial Debt,2025Q4,5015.0,USD m,5015 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 1T26,7
+CMPC,Balance,7,net_financial_debt,Net Financial Debt,2026Q1,5062.0,USD m,5062 USD m,official_reported,CMPC — Informe Financiero (Análisis Razonado) 1T26,7
 CMPC,Balance,7,net_financial_debt,Net Financial Debt,2026Q2,5041.0,USD m,5041 USD m,official_reported,CMPC — Informe Financiero 3T26,7
 CMPC,Balance,7,net_financial_debt,Net Financial Debt,2026Q3,5052.0,USD m,5052 USD m,official_reported,CMPC — Informe Financiero 3T26,7
 ARAUCO,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,1509.5,USD m,1509.5 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
+ARAUCO,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,1518.6,USD m,1518.6 USD m,official_reported,ARAUCO — Press Release 4T 2025,3
+ARAUCO,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,1482.7,USD m,1482.7 USD m,official_reported,ARAUCO — Press Release 1T 2026,4
 ARAUCO,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,1598.6,USD m,1598.6 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 ARAUCO,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,1599.7,USD m,1599.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 ARAUCO,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,-1160.0,USD m,-1160 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
+ARAUCO,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q4,-1191.0,USD m,-1191 USD m,official_reported,ARAUCO — Press Release 4T 2025,22
+ARAUCO,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q1,-1159.9,USD m,-1159.9 USD m,official_reported,ARAUCO — Press Release 1T 2026,20
 ARAUCO,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q2,-1206.1,USD m,-1206.1 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,-1199.4,USD m,-1199.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,2,gross_profit,Gross Profit,2025Q3,349.5,USD m,349.5 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
+ARAUCO,Estado de resultados,2,gross_profit,Gross Profit,2025Q4,327.6,USD m,327.6 USD m,official_reported,ARAUCO — Press Release 4T 2025,22
+ARAUCO,Estado de resultados,2,gross_profit,Gross Profit,2026Q1,322.8,USD m,322.8 USD m,official_reported,ARAUCO — Press Release 1T 2026,20
 ARAUCO,Estado de resultados,2,gross_profit,Gross Profit,2026Q2,392.5,USD m,392.5 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,2,gross_profit,Gross Profit,2026Q3,400.3,USD m,400.3 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,3,ebitda,EBITDA (reported),2025Q3,289.4,USD m,289.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,7
+ARAUCO,Estado de resultados,3,ebitda,EBITDA (reported),2025Q4,333.5,USD m,333.5 USD m,official_reported,ARAUCO — Press Release 1T 2026,7
+ARAUCO,Estado de resultados,3,ebitda,EBITDA (reported),2026Q1,200.5,USD m,200.5 USD m,official_reported,ARAUCO — Press Release 1T 2026,7
 ARAUCO,Estado de resultados,3,ebitda,EBITDA (reported),2026Q2,395.9,USD m,395.9 USD m,official_reported,ARAUCO — Press Release 3T 2026,7
 ARAUCO,Estado de resultados,3,ebitda,EBITDA (reported),2026Q3,272.6,USD m,272.6 USD m,official_reported,ARAUCO — Press Release 3T 2026,7
 ARAUCO,Estado de resultados,4,adjusted_ebitda,Adjusted EBITDA,2025Q3,281.4,USD m,281.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
+ARAUCO,Estado de resultados,4,adjusted_ebitda,Adjusted EBITDA,2025Q4,318.6,USD m,318.6 USD m,official_reported,ARAUCO — Press Release 4T 2025,3
+ARAUCO,Estado de resultados,4,adjusted_ebitda,Adjusted EBITDA,2026Q1,247.0,USD m,247 USD m,official_reported,ARAUCO — Press Release 1T 2026,4
 ARAUCO,Estado de resultados,4,adjusted_ebitda,Adjusted EBITDA,2026Q2,420.4,USD m,420.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 ARAUCO,Estado de resultados,4,adjusted_ebitda,Adjusted EBITDA,2026Q3,317.7,USD m,317.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 ARAUCO,Estado de resultados,5,profit_before_tax,Profit Before Tax,2025Q3,32.0,USD m,32 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
+ARAUCO,Estado de resultados,5,profit_before_tax,Profit Before Tax,2025Q4,50.1,USD m,50.1 USD m,official_reported,ARAUCO — Press Release 4T 2025,22
+ARAUCO,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q1,-69.7,USD m,-69.7 USD m,official_reported,ARAUCO — Press Release 1T 2026,20
 ARAUCO,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q2,141.3,USD m,141.3 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q3,15.4,USD m,15.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,6,income_tax,Income Tax,2025Q3,-32.3,USD m,-32.3 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
+ARAUCO,Estado de resultados,6,income_tax,Income Tax,2025Q4,1.0,USD m,1 USD m,official_reported,ARAUCO — Press Release 4T 2025,22
+ARAUCO,Estado de resultados,6,income_tax,Income Tax,2026Q1,20.2,USD m,20.2 USD m,official_reported,ARAUCO — Press Release 1T 2026,20
 ARAUCO,Estado de resultados,6,income_tax,Income Tax,2026Q2,-20.0,USD m,-20 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,6,income_tax,Income Tax,2026Q3,12.3,USD m,12.3 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,7,net_income,Net Income,2025Q3,-0.2,USD m,-0.2 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
+ARAUCO,Estado de resultados,7,net_income,Net Income,2025Q4,51.2,USD m,51.2 USD m,official_reported,ARAUCO — Press Release 4T 2025,22
+ARAUCO,Estado de resultados,7,net_income,Net Income,2026Q1,-49.4,USD m,-49.4 USD m,official_reported,ARAUCO — Press Release 1T 2026,20
 ARAUCO,Estado de resultados,7,net_income,Net Income,2026Q2,121.2,USD m,121.2 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Estado de resultados,7,net_income,Net Income,2026Q3,27.7,USD m,27.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,20
 ARAUCO,Balance,0,cash,Cash and Cash Equivalents,2025Q3,990.2,USD m,990.2 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
+ARAUCO,Balance,0,cash,Cash and Cash Equivalents,2025Q4,1284.1,USD m,1284.1 USD m,official_reported,ARAUCO — Press Release 4T 2025,23
+ARAUCO,Balance,0,cash,Cash and Cash Equivalents,2026Q1,1555.5,USD m,1555.5 USD m,official_reported,ARAUCO — Press Release 1T 2026,21
 ARAUCO,Balance,0,cash,Cash and Cash Equivalents,2026Q2,1123.0,USD m,1123 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,0,cash,Cash and Cash Equivalents,2026Q3,1146.2,USD m,1146.2 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,1,current_assets,Current Assets,2025Q3,4221.8,USD m,4221.8 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
+ARAUCO,Balance,1,current_assets,Current Assets,2025Q4,4393.7,USD m,4393.7 USD m,official_reported,ARAUCO — Press Release 4T 2025,23
+ARAUCO,Balance,1,current_assets,Current Assets,2026Q1,4771.2,USD m,4771.2 USD m,official_reported,ARAUCO — Press Release 1T 2026,21
 ARAUCO,Balance,1,current_assets,Current Assets,2026Q2,4649.7,USD m,4649.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,1,current_assets,Current Assets,2026Q3,4423.7,USD m,4423.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,2,total_assets,Total Assets,2025Q3,19931.5,USD m,19931.5 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
+ARAUCO,Balance,2,total_assets,Total Assets,2025Q4,21304.8,USD m,21304.8 USD m,official_reported,ARAUCO — Press Release 4T 2025,23
+ARAUCO,Balance,2,total_assets,Total Assets,2026Q1,21928.7,USD m,21928.7 USD m,official_reported,ARAUCO — Press Release 1T 2026,21
 ARAUCO,Balance,2,total_assets,Total Assets,2026Q2,22497.3,USD m,22497.3 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,2,total_assets,Total Assets,2026Q3,22773.9,USD m,22773.9 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,3,current_liabilities,Current Liabilities,2025Q3,1452.0,USD m,1452 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
+ARAUCO,Balance,3,current_liabilities,Current Liabilities,2025Q4,1931.6,USD m,1931.6 USD m,official_reported,ARAUCO — Press Release 4T 2025,23
+ARAUCO,Balance,3,current_liabilities,Current Liabilities,2026Q1,1969.1,USD m,1969.1 USD m,official_reported,ARAUCO — Press Release 1T 2026,21
 ARAUCO,Balance,3,current_liabilities,Current Liabilities,2026Q2,2136.7,USD m,2136.7 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,3,current_liabilities,Current Liabilities,2026Q3,2173.9,USD m,2173.9 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,4,non_current_liabilities,Non-current Liabilities,2025Q3,9277.4,USD m,9277.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
+ARAUCO,Balance,4,non_current_liabilities,Non-current Liabilities,2025Q4,9689.7,USD m,9689.7 USD m,official_reported,ARAUCO — Press Release 4T 2025,23
+ARAUCO,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q1,10182.7,USD m,10182.7 USD m,official_reported,ARAUCO — Press Release 1T 2026,21
 ARAUCO,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q2,10363.4,USD m,10363.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q3,10589.4,USD m,10589.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,5,total_liabilities,Total Liabilities,2025Q3,10729.4,USD m,10729.4 USD m,calculated,ARAUCO — Press Release 3T 2026,21
@@ -84,6 +119,8 @@ ARAUCO,Balance,6,total_equity,Total Equity,2025Q3,9202.0,USD m,9202 USD m,calcul
 ARAUCO,Balance,6,total_equity,Total Equity,2026Q2,9997.1,USD m,9997.1 USD m,calculated,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,6,total_equity,Total Equity,2026Q3,10010.7,USD m,10010.7 USD m,calculated,ARAUCO — Press Release 3T 2026,21
 ARAUCO,Balance,7,net_financial_debt,Net Financial Debt,2025Q3,6859.4,USD m,6859.4 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
+ARAUCO,Balance,7,net_financial_debt,Net Financial Debt,2025Q4,7289.7,USD m,7289.7 USD m,official_reported,ARAUCO — Press Release 4T 2025,3
+ARAUCO,Balance,7,net_financial_debt,Net Financial Debt,2026Q1,7681.2,USD m,7681.2 USD m,official_reported,ARAUCO — Press Release 1T 2026,4
 ARAUCO,Balance,7,net_financial_debt,Net Financial Debt,2026Q2,8356.0,USD m,8356 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 ARAUCO,Balance,7,net_financial_debt,Net Financial Debt,2026Q3,8586.8,USD m,8586.8 USD m,official_reported,ARAUCO — Press Release 3T 2026,4
 Suzano,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,12153.145,BRL m,12153144.92807 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
@@ -92,9 +129,13 @@ Suzano,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,10968.416,BRL m
 Suzano,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,11590.133,BRL m,11590132.64143 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,16515.544,BRL m,16515544 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,-8453.761,BRL m,-8453761 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q4,-9098.452,BRL m,-9098451.99401 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q1,-7807.576,BRL m,-7807576.35682 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q2,-8761.465,BRL m,-8761465 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,-12597.241,BRL m,-12597241 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,2,gross_profit,Gross Profit,2025Q3,3699.384,BRL m,3699384 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,2,gross_profit,Gross Profit,2025Q4,4015.266,BRL m,4015265.9631 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,2,gross_profit,Gross Profit,2026Q1,3160.84,BRL m,3160839.86058 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,2,gross_profit,Gross Profit,2026Q2,2828.668,BRL m,2828668 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,2,gross_profit,Gross Profit,2026Q3,3918.303,BRL m,3918303 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q3,5200.296,BRL m,5200296 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
@@ -103,18 +144,28 @@ Suzano,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q1,4580.145,BR
 Suzano,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q2,4704.604,BRL m,4704604.240427 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q3,5674.186,BRL m,5674186 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q3,1969.535,BRL m,1969535 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q4,3545.295,BRL m,3545295.33684 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q1,1775.136,BRL m,1775136.00592 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q2,2788.631,BRL m,2788631 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q3,1603.395,BRL m,1603395 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,5,net_financial_result,Net Financial Result,2025Q3,1051.781,BRL m,1051781 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,5,net_financial_result,Net Financial Result,2025Q4,-3410.794,BRL m,-3410794 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q1,4616.436,BRL m,4616435.92771 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q2,-10.42,BRL m,-10420 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q3,1146.114,BRL m,1146114 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,6,profit_before_tax,Profit Before Tax,2025Q3,3021.316,BRL m,3021316 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,6,profit_before_tax,Profit Before Tax,2025Q4,134.502,BRL m,134502.4751 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q1,6391.572,BRL m,6391571.93363 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q2,2778.211,BRL m,2778211 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q3,2749.509,BRL m,2749509 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,7,income_tax,Income Tax,2025Q3,-1059.929,BRL m,-1059929 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,7,income_tax,Income Tax,2025Q4,-18.332,BRL m,-18332.10218 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,7,income_tax,Income Tax,2026Q1,-2079.581,BRL m,-2079581.36466 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,7,income_tax,Income Tax,2026Q2,-970.745,BRL m,-970745 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,7,income_tax,Income Tax,2026Q3,-665.554,BRL m,-665554 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,8,net_income,Net Income,2025Q3,1961.387,BRL m,1961387 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
+Suzano,Estado de resultados,8,net_income,Net Income,2025Q4,116.17,BRL m,116170.37302 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
+Suzano,Estado de resultados,8,net_income,Net Income,2026Q1,4311.991,BRL m,4311990.56897 BRL k,official_reported,Suzano — Main Indicators in Excel 3Q26,
 Suzano,Estado de resultados,8,net_income,Net Income,2026Q2,1807.466,BRL m,1807466 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Estado de resultados,8,net_income,Net Income,2026Q3,2083.955,BRL m,2083955 BRL k,official_reported,Suzano — Earnings Release 3Q26,43
 Suzano,Balance,0,cash,Cash and Cash Equivalents,2025Q3,15838.866,BRL m,15838866 BRL k,official_reported,Suzano — Earnings Release 3Q26,44
@@ -149,9 +200,13 @@ Klabin,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,4945.957,BRL m,
 Klabin,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,5150.646,BRL m,5150.646197 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,5565.999,BRL m,5565.999296 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,-3930.96,BRL m,-3930960 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q4,-4026.584,BRL m,-4026.584 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q1,-3860.601,BRL m,-3860.601 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q2,-3708.402,BRL m,-3708402 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,-3969.702,BRL m,-3969702 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,2,gross_profit,Gross Profit,2025Q3,2058.656,BRL m,2058656 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,2,gross_profit,Gross Profit,2025Q4,1482.261,BRL m,1482.261 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,2,gross_profit,Gross Profit,2026Q1,504.026,BRL m,504.026 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,2,gross_profit,Gross Profit,2026Q2,1747.269,BRL m,1747269 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,2,gross_profit,Gross Profit,2026Q3,1773.912,BRL m,1773912 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q3,2116.941,BRL m,2116.941499 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
@@ -160,24 +215,38 @@ Klabin,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q1,1668.61,BRL
 Klabin,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q2,1961.899,BRL m,1961.899 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q3,1856.185,BRL m,1856.185 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q3,1358.401,BRL m,1358401 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q4,909.138,BRL m,909.138 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q1,-189.795,BRL m,-189.795 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q2,1036.149,BRL m,1036149 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q3,898.543,BRL m,898543 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,5,net_financial_result,Net Financial Result,2025Q3,-669.772,BRL m,-669772 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,5,net_financial_result,Net Financial Result,2025Q4,-707.12,BRL m,-707.12 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q1,-569.547,BRL m,-569.547 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q2,-522.737,BRL m,-522737 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,5,net_financial_result,Net Financial Result,2026Q3,-336.85,BRL m,-336850 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,6,profit_before_tax,Profit Before Tax,2025Q3,688.629,BRL m,688629 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,6,profit_before_tax,Profit Before Tax,2025Q4,202.018,BRL m,202.018 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q1,-759.342,BRL m,-759.342 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q2,513.412,BRL m,513412 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,6,profit_before_tax,Profit Before Tax,2026Q3,561.693,BRL m,561693 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,7,income_tax,Income Tax,2025Q3,-210.745,BRL m,-210745 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,7,income_tax,Income Tax,2025Q4,-33.519,BRL m,-33.519 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,7,income_tax,Income Tax,2026Q1,262.366,BRL m,262.366 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,7,income_tax,Income Tax,2026Q2,-126.832,BRL m,-126832 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,7,income_tax,Income Tax,2026Q3,-168.571,BRL m,-168571 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,8,net_income,Net Income,2025Q3,477.884,BRL m,477884 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
+Klabin,Estado de resultados,8,net_income,Net Income,2025Q4,168.499,BRL m,168.499 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Estado de resultados,8,net_income,Net Income,2026Q1,-496.976,BRL m,-496.976 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Estado de resultados,8,net_income,Net Income,2026Q2,386.58,BRL m,386580 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Estado de resultados,8,net_income,Net Income,2026Q3,393.122,BRL m,393122 BRL k,official_reported,Klabin — Earnings Release 3Q2026,38
 Klabin,Balance,0,cash,Cash and Cash Equivalents,2025Q3,8959.471,BRL m,8959471 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
+Klabin,Balance,0,cash,Cash and Cash Equivalents,2025Q4,10106.016,BRL m,10106.016 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Balance,0,cash,Cash and Cash Equivalents,2026Q1,8095.152,BRL m,8095.152 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,0,cash,Cash and Cash Equivalents,2026Q2,9321.549,BRL m,9321549 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,0,cash,Cash and Cash Equivalents,2026Q3,8727.679,BRL m,8727679 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,1,current_assets,Current Assets,2025Q3,16586.925,BRL m,16586925 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
+Klabin,Balance,1,current_assets,Current Assets,2025Q4,18049.685,BRL m,18049.685 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Balance,1,current_assets,Current Assets,2026Q1,16094.47,BRL m,16094.47 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,1,current_assets,Current Assets,2026Q2,17727.428,BRL m,17727428 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,1,current_assets,Current Assets,2026Q3,17332.093,BRL m,17332093 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,2,total_assets,Total Assets,2025Q3,62163.679,BRL m,62163.679 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
@@ -186,9 +255,13 @@ Klabin,Balance,2,total_assets,Total Assets,2026Q1,62090.634,BRL m,62090.634 BRL 
 Klabin,Balance,2,total_assets,Total Assets,2026Q2,63678.586,BRL m,63678.586 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,2,total_assets,Total Assets,2026Q3,64453.08,BRL m,64453.08 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,3,current_liabilities,Current Liabilities,2025Q3,7831.467,BRL m,7831467 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
+Klabin,Balance,3,current_liabilities,Current Liabilities,2025Q4,8767.397,BRL m,8767.397 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Balance,3,current_liabilities,Current Liabilities,2026Q1,9049.524,BRL m,9049.524 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,3,current_liabilities,Current Liabilities,2026Q2,8853.668,BRL m,8853668 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,3,current_liabilities,Current Liabilities,2026Q3,9275.901,BRL m,9275901 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,4,non_current_liabilities,Non-current Liabilities,2025Q3,39660.617,BRL m,39660617 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
+Klabin,Balance,4,non_current_liabilities,Non-current Liabilities,2025Q4,40628.278,BRL m,40628.278 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
+Klabin,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q1,37462.143,BRL m,37462.143 BRL m,official_reported,Klabin — Results Spreadsheet 3Q2026,
 Klabin,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q2,38851.065,BRL m,38851065 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,4,non_current_liabilities,Non-current Liabilities,2026Q3,38673.496,BRL m,38673496 BRL k,official_reported,Klabin — Earnings Release 3Q2026,39
 Klabin,Balance,5,total_liabilities,Total Liabilities,2025Q3,47492.084,BRL m,47492.084 BRL m,calculated,Klabin — Results Spreadsheet 3Q2026,
@@ -217,12 +290,22 @@ UPM,Estado de resultados,1,comparable_ebitda,Comparable EBITDA,2026Q1,375.0,EUR 
 UPM,Estado de resultados,1,comparable_ebitda,Comparable EBITDA,2026Q2,356.0,EUR m,356 EUR m,official_reported,UPM — Interim Report Q3 2026,27
 UPM,Estado de resultados,1,comparable_ebitda,Comparable EBITDA,2026Q3,267.0,EUR m,267 EUR m,official_reported,UPM — Interim Report Q3 2026,27
 UPM,Estado de resultados,2,operating_income,Operating Income (EBIT),2025Q3,47.0,EUR m,47 EUR m,official_reported,UPM — Interim Report Q3 2026,22
+UPM,Estado de resultados,2,operating_income,Operating Income (EBIT),2025Q4,390.0,EUR m,390 EUR m,official_reported,UPM — Financial statements release 2025,20
+UPM,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q1,255.0,EUR m,255 EUR m,official_reported,UPM — Interim report January–March 2026,20
+UPM,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q2,208.0,EUR m,208 EUR m,official_reported,UPM — Half Year Financial Report 2026,22
 UPM,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q3,112.0,EUR m,112 EUR m,official_reported,UPM — Interim Report Q3 2026,22
 UPM,Estado de resultados,3,profit_before_tax,Profit Before Tax,2025Q3,19.0,EUR m,19 EUR m,official_reported,UPM — Interim Report Q3 2026,22
+UPM,Estado de resultados,3,profit_before_tax,Profit Before Tax,2026Q2,182.0,EUR m,182 EUR m,official_reported,UPM — Half Year Financial Report 2026,22
 UPM,Estado de resultados,3,profit_before_tax,Profit Before Tax,2026Q3,79.0,EUR m,79 EUR m,official_reported,UPM — Interim Report Q3 2026,22
 UPM,Estado de resultados,4,income_tax,Income Tax,2025Q3,-7.0,EUR m,-7 EUR m,official_reported,UPM — Interim Report Q3 2026,22
+UPM,Estado de resultados,4,income_tax,Income Tax,2025Q4,-148.0,EUR m,-148 EUR m,official_reported,UPM — Financial statements release 2025,20
+UPM,Estado de resultados,4,income_tax,Income Tax,2026Q1,-36.0,EUR m,-36 EUR m,official_reported,UPM — Interim report January–March 2026,20
+UPM,Estado de resultados,4,income_tax,Income Tax,2026Q2,-19.0,EUR m,-19 EUR m,official_reported,UPM — Half Year Financial Report 2026,22
 UPM,Estado de resultados,4,income_tax,Income Tax,2026Q3,-2.0,EUR m,-2 EUR m,official_reported,UPM — Interim Report Q3 2026,22
 UPM,Estado de resultados,5,net_income,Net Income,2025Q3,18.0,EUR m,18 EUR m,official_reported,UPM — Interim Report Q3 2026,22
+UPM,Estado de resultados,5,net_income,Net Income,2025Q4,258.0,EUR m,258 EUR m,official_reported,UPM — Financial statements release 2025,20
+UPM,Estado de resultados,5,net_income,Net Income,2026Q1,200.0,EUR m,200 EUR m,official_reported,UPM — Interim report January–March 2026,20
+UPM,Estado de resultados,5,net_income,Net Income,2026Q2,166.0,EUR m,166 EUR m,official_reported,UPM — Half Year Financial Report 2026,22
 UPM,Estado de resultados,5,net_income,Net Income,2026Q3,85.0,EUR m,85 EUR m,official_reported,UPM — Interim Report Q3 2026,22
 UPM,Balance,0,cash,Cash and Cash Equivalents,2025Q3,577.0,EUR m,577 EUR m,official_reported,UPM — Interim Report Q3 2026,23
 UPM,Balance,0,cash,Cash and Cash Equivalents,2025Q4,715.0,EUR m,715 EUR m,official_reported,UPM — Interim Report Q3 2026,23
@@ -262,6 +345,11 @@ SCA,Estado de resultados,2,operating_income,Operating Income (EBIT),2025Q4,697.0
 SCA,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q1,543.0,SEK m,543 SEK m,official_reported,SCA — Interim report Q3 2026,18
 SCA,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q2,724.0,SEK m,724 SEK m,official_reported,SCA — Interim report Q3 2026,18
 SCA,Estado de resultados,2,operating_income,Operating Income (EBIT),2026Q3,1047.0,SEK m,1047 SEK m,official_reported,SCA — Interim report Q3 2026,18
+SCA,Estado de resultados,3,net_income,Net Income,2025Q3,832.0,SEK m,832 SEK m,official_reported,SCA — Year-end Report Q4 2025,12
+SCA,Estado de resultados,3,net_income,Net Income,2025Q4,485.0,SEK m,485 SEK m,official_reported,SCA — Year-end Report Q4 2025,12
+SCA,Estado de resultados,3,net_income,Net Income,2026Q1,380.0,SEK m,380 SEK m,official_reported,SCA — Interim report Q1 2026,11
+SCA,Estado de resultados,3,net_income,Net Income,2026Q2,523.0,SEK m,523 SEK m,official_reported,SCA — Interim report Q3 2026,11
+SCA,Estado de resultados,3,net_income,Net Income,2026Q3,772.0,SEK m,772 SEK m,official_reported,SCA — Interim report Q3 2026,11
 SCA,Balance,0,cash,Cash and Cash Equivalents,2025Q4,590.0,SEK m,590 SEK m,official_reported,SCA — Interim report Q3 2026,12
 SCA,Balance,0,cash,Cash and Cash Equivalents,2026Q3,144.0,SEK m,144 SEK m,official_reported,SCA — Interim report Q3 2026,12
 SCA,Balance,1,current_assets,Current Assets,2025Q4,11451.0,SEK m,11451 SEK m,official_reported,SCA — Interim report Q3 2026,12
@@ -284,6 +372,8 @@ Stora Enso,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,2358.0,EUR 
 Stora Enso,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,2423.0,EUR m,2423 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 Stora Enso,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,2240.0,EUR m,2240 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 Stora Enso,Estado de resultados,1,adjusted_ebitda,Adjusted EBITDA,2025Q3,291.0,EUR m,291 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
+Stora Enso,Estado de resultados,1,adjusted_ebitda,Adjusted EBITDA,2025Q4,255.0,EUR m,255 EUR m,official_reported,Stora Enso — Financial Statements Release 2025,5
+Stora Enso,Estado de resultados,1,adjusted_ebitda,Adjusted EBITDA,2026Q1,309.0,EUR m,309 EUR m,official_reported,Stora Enso — Interim Report January–March 2026,4
 Stora Enso,Estado de resultados,1,adjusted_ebitda,Adjusted EBITDA,2026Q2,320.0,EUR m,320 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 Stora Enso,Estado de resultados,1,adjusted_ebitda,Adjusted EBITDA,2026Q3,320.0,EUR m,320 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 Stora Enso,Estado de resultados,2,operating_income,Operating Income (EBIT),2025Q3,231.0,EUR m,231 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
@@ -299,6 +389,8 @@ Stora Enso,Estado de resultados,5,income_tax,Income Tax,2025Q3,-1.0,EUR m,-1 EUR
 Stora Enso,Estado de resultados,5,income_tax,Income Tax,2026Q2,15.0,EUR m,15 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
 Stora Enso,Estado de resultados,5,income_tax,Income Tax,2026Q3,8.0,EUR m,8 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
 Stora Enso,Estado de resultados,6,net_income,Net Income,2025Q3,201.0,EUR m,201 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
+Stora Enso,Estado de resultados,6,net_income,Net Income,2025Q4,363.0,EUR m,363 EUR m,official_reported,Stora Enso — Financial Statements Release 2025,5
+Stora Enso,Estado de resultados,6,net_income,Net Income,2026Q1,35.0,EUR m,35 EUR m,official_reported,Stora Enso — Interim Report January–March 2026,4
 Stora Enso,Estado de resultados,6,net_income,Net Income,2026Q2,-11.0,EUR m,-11 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
 Stora Enso,Estado de resultados,6,net_income,Net Income,2026Q3,25.0,EUR m,25 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,10
 Stora Enso,Balance,0,cash,Cash and Cash Equivalents,2025Q3,2228.0,EUR m,2228 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,11
@@ -326,12 +418,16 @@ Stora Enso,Balance,7,net_financial_debt,Net Financial Debt,2025Q3,3215.0,EUR m,3
 Stora Enso,Balance,7,net_financial_debt,Net Financial Debt,2026Q2,2619.0,EUR m,2619 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 Stora Enso,Balance,7,net_financial_debt,Net Financial Debt,2026Q3,2534.0,EUR m,2534 EUR m,official_reported,Stora Enso — Interim Report January–September 2026,4
 International Paper,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,6222.0,USD m,6222 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
+International Paper,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,6006.0,USD m,6006 USD m,official_reported,"International Paper — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",2
+International Paper,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,5971.0,USD m,5971 USD m,official_reported,"International Paper — First Quarter 2026 Results (8-K, Exhibit 99.1)",1
 International Paper,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,6004.0,USD m,6004 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
 International Paper,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,6197.0,USD m,6197 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
 International Paper,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,4287.0,USD m,4287 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q2,4344.0,USD m,4344 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,4263.0,USD m,4263 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2025Q3,859.0,USD m,859 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
+International Paper,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2025Q4,758.0,USD m,758 USD m,official_reported,"International Paper — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",2
+International Paper,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q1,677.0,USD m,677 USD m,official_reported,"International Paper — First Quarter 2026 Results (8-K, Exhibit 99.1)",1
 International Paper,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q2,587.0,USD m,587 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
 International Paper,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q3,843.0,USD m,843 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2
 International Paper,Estado de resultados,3,profit_before_tax,Profit Before Tax,2025Q3,-675.0,USD m,-675 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
@@ -341,6 +437,8 @@ International Paper,Estado de resultados,4,income_tax,Income Tax,2025Q3,-250.0,U
 International Paper,Estado de resultados,4,income_tax,Income Tax,2026Q2,-15.0,USD m,-15 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,4,income_tax,Income Tax,2026Q3,-97.0,USD m,-97 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,5,net_income,Net Income,2025Q3,-1102.0,USD m,-1102 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
+International Paper,Estado de resultados,5,net_income,Net Income,2025Q4,-2384.0,USD m,-2384 USD m,official_reported,"International Paper — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",7
+International Paper,Estado de resultados,5,net_income,Net Income,2026Q1,60.0,USD m,60 USD m,official_reported,"International Paper — First Quarter 2026 Results (8-K, Exhibit 99.1)",6
 International Paper,Estado de resultados,5,net_income,Net Income,2026Q2,-12.0,USD m,-12 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Estado de resultados,5,net_income,Net Income,2026Q3,-1126.0,USD m,-1126 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7
 International Paper,Balance,0,cash,Cash and Cash Equivalents,2025Q4,1145.0,USD m,1145 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12
@@ -354,12 +452,18 @@ International Paper,Balance,3,current_liabilities,Current Liabilities,2026Q3,858
 International Paper,Balance,4,total_equity,Total Equity,2025Q4,14827.0,USD m,14827 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12
 International Paper,Balance,4,total_equity,Total Equity,2026Q3,13146.0,USD m,13146 USD m,official_reported,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",12
 Billerud,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,9905.0,SEK m,9905 SEK m,official_reported,Billerud — Interim report January–September 2026,16
+Billerud,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,9238.0,SEK m,9238 SEK m,official_reported,Billerud — Year-end report January–December 2025,15
+Billerud,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,9825.0,SEK m,9825 SEK m,official_reported,Billerud — Interim report January–March 2026,15
 Billerud,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,9834.0,SEK m,9834 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,10166.0,SEK m,10166 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,1,ebitda,EBITDA (reported),2025Q3,708.0,SEK m,708 SEK m,official_reported,Billerud — Interim report January–September 2026,16
+Billerud,Estado de resultados,1,ebitda,EBITDA (reported),2025Q4,1090.0,SEK m,1090 SEK m,official_reported,Billerud — Year-end report January–December 2025,15
+Billerud,Estado de resultados,1,ebitda,EBITDA (reported),2026Q1,478.0,SEK m,478 SEK m,official_reported,Billerud — Interim report January–March 2026,15
 Billerud,Estado de resultados,1,ebitda,EBITDA (reported),2026Q2,661.0,SEK m,661 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,1,ebitda,EBITDA (reported),2026Q3,1032.0,SEK m,1032 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2025Q3,1058.0,SEK m,1058 SEK m,official_reported,Billerud — Interim report January–September 2026,16
+Billerud,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2025Q4,818.0,SEK m,818 SEK m,official_reported,Billerud — Year-end report January–December 2025,15
+Billerud,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q1,525.0,SEK m,525 SEK m,official_reported,Billerud — Interim report January–March 2026,15
 Billerud,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q2,661.0,SEK m,661 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,2,adjusted_ebitda,Adjusted EBITDA,2026Q3,1032.0,SEK m,1032 SEK m,official_reported,Billerud — Interim report January–September 2026,16
 Billerud,Estado de resultados,3,operating_income,Operating Income (EBIT),2025Q3,9.0,SEK m,9 SEK m,official_reported,Billerud — Interim report January–September 2026,11
@@ -371,6 +475,9 @@ Billerud,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q3,273.0
 Billerud,Estado de resultados,6,income_tax,Income Tax,2025Q3,-15.0,SEK m,-15 SEK m,official_reported,Billerud — Interim report January–September 2026,11
 Billerud,Estado de resultados,6,income_tax,Income Tax,2026Q3,-61.0,SEK m,-61 SEK m,official_reported,Billerud — Interim report January–September 2026,11
 Billerud,Estado de resultados,7,net_income,Net Income,2025Q3,-63.0,SEK m,-63 SEK m,official_reported,Billerud — Interim report January–September 2026,11
+Billerud,Estado de resultados,7,net_income,Net Income,2025Q4,304.0,SEK m,304 SEK m,official_reported,Billerud — Year-end report January–December 2025,10
+Billerud,Estado de resultados,7,net_income,Net Income,2026Q1,-219.0,SEK m,-219 SEK m,official_reported,Billerud — Interim report January–March 2026,10
+Billerud,Estado de resultados,7,net_income,Net Income,2026Q2,-64.0,SEK m,-64 SEK m,official_reported,Billerud — Interim report January–June 2026,11
 Billerud,Estado de resultados,7,net_income,Net Income,2026Q3,212.0,SEK m,212 SEK m,official_reported,Billerud — Interim report January–September 2026,11
 Billerud,Balance,0,cash,Cash and Cash Equivalents,2025Q3,1662.0,SEK m,1662 SEK m,official_reported,Billerud — Interim report January–September 2026,12
 Billerud,Balance,0,cash,Cash and Cash Equivalents,2025Q4,1281.0,SEK m,1281 SEK m,official_reported,Billerud — Interim report January–September 2026,12
@@ -391,13 +498,24 @@ Billerud,Balance,5,total_equity,Total Equity,2025Q3,27597.0,SEK m,27597 SEK m,of
 Billerud,Balance,5,total_equity,Total Equity,2025Q4,27743.0,SEK m,27743 SEK m,official_reported,Billerud — Interim report January–September 2026,12
 Billerud,Balance,5,total_equity,Total Equity,2026Q3,28162.0,SEK m,28162 SEK m,official_reported,Billerud — Interim report January–September 2026,12
 Billerud,Balance,6,net_financial_debt,Net Financial Debt,2025Q3,5597.0,SEK m,5597 SEK m,official_reported,Billerud — Interim report January–September 2026,15
+Billerud,Balance,6,net_financial_debt,Net Financial Debt,2025Q4,6082.0,SEK m,6082 SEK m,official_reported,Billerud — Year-end report January–December 2025,14
+Billerud,Balance,6,net_financial_debt,Net Financial Debt,2026Q1,6236.0,SEK m,6236 SEK m,official_reported,Billerud — Interim report January–March 2026,14
 Billerud,Balance,6,net_financial_debt,Net Financial Debt,2026Q2,6588.0,SEK m,6588 SEK m,official_reported,Billerud — Interim report January–September 2026,15
 Billerud,Balance,6,net_financial_debt,Net Financial Debt,2026Q3,5923.0,SEK m,5923 SEK m,official_reported,Billerud — Interim report January–September 2026,15
 Metsä Board,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,441.2,EUR m,441.2 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
+Metsä Board,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,393.5,EUR m,393.5 EUR m,official_reported,Metsä Board — Financial statements bulletin 2025,4
+Metsä Board,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,393.7,EUR m,393.7 EUR m,official_reported,Metsä Board — Interim report January–March 2026,4
+Metsä Board,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,431.9,EUR m,431.9 EUR m,official_reported,Metsä Board — Half-year financial report January–June 2026,4
 Metsä Board,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,402.3,EUR m,402.3 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
 Metsä Board,Estado de resultados,1,ebitda,EBITDA (reported),2025Q3,-17.4,EUR m,-17.4 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
+Metsä Board,Estado de resultados,1,ebitda,EBITDA (reported),2025Q4,-37.4,EUR m,-37.4 EUR m,official_reported,Metsä Board — Financial statements bulletin 2025,4
+Metsä Board,Estado de resultados,1,ebitda,EBITDA (reported),2026Q1,12.9,EUR m,12.9 EUR m,official_reported,Metsä Board — Interim report January–March 2026,4
+Metsä Board,Estado de resultados,1,ebitda,EBITDA (reported),2026Q2,26.9,EUR m,26.9 EUR m,official_reported,Metsä Board — Half-year financial report January–June 2026,4
 Metsä Board,Estado de resultados,1,ebitda,EBITDA (reported),2026Q3,25.6,EUR m,25.6 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
 Metsä Board,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2025Q3,-18.2,EUR m,-18.2 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
+Metsä Board,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2025Q4,-9.4,EUR m,-9.4 EUR m,official_reported,Metsä Board — Financial statements bulletin 2025,4
+Metsä Board,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q1,16.7,EUR m,16.7 EUR m,official_reported,Metsä Board — Interim report January–March 2026,4
+Metsä Board,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q2,30.3,EUR m,30.3 EUR m,official_reported,Metsä Board — Half-year financial report January–June 2026,4
 Metsä Board,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q3,30.1,EUR m,30.1 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
 Metsä Board,Estado de resultados,3,operating_income,Operating Income (EBIT),2025Q3,-44.8,EUR m,-44.8 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
 Metsä Board,Estado de resultados,3,operating_income,Operating Income (EBIT),2026Q3,1.1,EUR m,1.1 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
@@ -408,6 +526,9 @@ Metsä Board,Estado de resultados,5,profit_before_tax,Profit Before Tax,2026Q3,-
 Metsä Board,Estado de resultados,6,income_tax,Income Tax,2025Q3,5.8,EUR m,5.8 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
 Metsä Board,Estado de resultados,6,income_tax,Income Tax,2026Q3,-1.4,EUR m,-1.4 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
 Metsä Board,Estado de resultados,7,net_income,Net Income,2025Q3,-42.5,EUR m,-42.5 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
+Metsä Board,Estado de resultados,7,net_income,Net Income,2025Q4,-94.8,EUR m,-94.8 EUR m,official_reported,Metsä Board — Financial statements bulletin 2025,4
+Metsä Board,Estado de resultados,7,net_income,Net Income,2026Q1,-16.7,EUR m,-16.7 EUR m,official_reported,Metsä Board — Interim report January–March 2026,4
+Metsä Board,Estado de resultados,7,net_income,Net Income,2026Q2,-5.6,EUR m,-5.6 EUR m,official_reported,Metsä Board — Half-year financial report January–June 2026,4
 Metsä Board,Estado de resultados,7,net_income,Net Income,2026Q3,-5.6,EUR m,-5.6 EUR m,official_reported,Metsä Board — Interim report January–September 2026,16
 Metsä Board,Balance,0,cash,Cash and Cash Equivalents,2025Q3,212.7,EUR m,212.7 EUR m,official_reported,Metsä Board — Interim report January–September 2026,18
 Metsä Board,Balance,0,cash,Cash and Cash Equivalents,2025Q4,309.3,EUR m,309.3 EUR m,official_reported,Metsä Board — Interim report January–September 2026,18
@@ -424,18 +545,27 @@ Metsä Board,Balance,3,total_equity,Total Equity,2026Q3,1627.2,EUR m,1627.2 EUR 
 Metsä Board,Balance,4,net_financial_debt,Net Financial Debt,2025Q3,338.0,EUR m,338 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
 Metsä Board,Balance,4,net_financial_debt,Net Financial Debt,2026Q3,311.5,EUR m,311.5 EUR m,official_reported,Metsä Board — Interim report January–September 2026,4
 Smurfit Westrock,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,8003.0,USD m,8003 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,7580.0,USD m,7580 USD m,official_reported,"Smurfit Westrock — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,7712.0,USD m,7712 USD m,official_reported,"Smurfit Westrock — First Quarter 2026 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,8031.0,USD m,8031 USD m,official_reported,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",1
 Smurfit Westrock,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,8161.0,USD m,8161 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1
 Smurfit Westrock,Estado de resultados,1,cost_of_sales,Cost of Sales,2025Q3,-6434.0,USD m,-6434 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,1,cost_of_sales,Cost of Sales,2026Q3,-6721.0,USD m,-6721 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,2,gross_profit,Gross Profit,2025Q3,1569.0,USD m,1569 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,2,gross_profit,Gross Profit,2026Q3,1440.0,USD m,1440 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q3,1302.0,USD m,1302 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2025Q4,1172.0,USD m,1172 USD m,official_reported,"Smurfit Westrock — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q1,1076.0,USD m,1076 USD m,official_reported,"Smurfit Westrock — First Quarter 2026 Results (8-K, Exhibit 99.1)",1
+Smurfit Westrock,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q2,1140.0,USD m,1140 USD m,official_reported,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",1
 Smurfit Westrock,Estado de resultados,3,adjusted_ebitda,Adjusted EBITDA,2026Q3,1205.0,USD m,1205 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1
 Smurfit Westrock,Estado de resultados,4,operating_income,Operating Income (EBIT),2025Q3,526.0,USD m,526 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,4,operating_income,Operating Income (EBIT),2026Q3,487.0,USD m,487 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,5,income_tax,Income Tax,2025Q3,-91.0,USD m,-91 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,5,income_tax,Income Tax,2026Q3,-95.0,USD m,-95 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,6,net_income,Net Income,2025Q3,245.0,USD m,245 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
+Smurfit Westrock,Estado de resultados,6,net_income,Net Income,2025Q4,98.0,USD m,98 USD m,official_reported,"Smurfit Westrock — Fourth Quarter 2025 Results (8-K, Exhibit 99.1)",4
+Smurfit Westrock,Estado de resultados,6,net_income,Net Income,2026Q1,63.0,USD m,63 USD m,official_reported,"Smurfit Westrock — First Quarter 2026 Results (8-K, Exhibit 99.1)",4
+Smurfit Westrock,Estado de resultados,6,net_income,Net Income,2026Q2,88.0,USD m,88 USD m,official_reported,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Estado de resultados,6,net_income,Net Income,2026Q3,219.0,USD m,219 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4
 Smurfit Westrock,Balance,0,current_assets,Current Assets,2025Q4,10439.0,USD m,10439 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6
 Smurfit Westrock,Balance,0,current_assets,Current Assets,2026Q3,11134.0,USD m,11134 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6
@@ -448,9 +578,13 @@ Smurfit Westrock,Balance,3,total_liabilities,Total Liabilities,2026Q3,27131.0,US
 Smurfit Westrock,Balance,4,total_equity,Total Equity,2025Q4,18354.0,USD m,18354 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6
 Smurfit Westrock,Balance,4,total_equity,Total Equity,2026Q3,18014.0,USD m,18014 USD m,official_reported,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6
 Navigator,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,470.2,EUR m,470.2 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
+Navigator,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,480.5,EUR m,480.5 EUR m,official_reported,Navigator — Consolidated Annual Results 2025,5
+Navigator,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,426.8,EUR m,426.8 EUR m,official_reported,Navigator — First Quarter Interim Results 2026,4
 Navigator,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,441.9,EUR m,441.9 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,464.7,EUR m,464.7 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,1,ebitda,EBITDA (reported),2025Q3,83.9,EUR m,83.9 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
+Navigator,Estado de resultados,1,ebitda,EBITDA (reported),2025Q4,75.5,EUR m,75.5 EUR m,official_reported,Navigator — Consolidated Annual Results 2025,5
+Navigator,Estado de resultados,1,ebitda,EBITDA (reported),2026Q1,64.8,EUR m,64.8 EUR m,official_reported,Navigator — First Quarter Interim Results 2026,4
 Navigator,Estado de resultados,1,ebitda,EBITDA (reported),2026Q2,78.5,EUR m,78.5 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,1,ebitda,EBITDA (reported),2026Q3,68.9,EUR m,68.9 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,2,operating_income,Operating Income (EBIT),2025Q3,36.6,EUR m,36.6 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
@@ -460,16 +594,27 @@ Navigator,Estado de resultados,3,net_financial_result,Net Financial Result,2025Q
 Navigator,Estado de resultados,3,net_financial_result,Net Financial Result,2026Q2,-5.1,EUR m,-5.1 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,3,net_financial_result,Net Financial Result,2026Q3,-7.4,EUR m,-7.4 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,4,net_income,Net Income,2025Q3,33.1,EUR m,33.1 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
+Navigator,Estado de resultados,4,net_income,Net Income,2025Q4,26.3,EUR m,26.3 EUR m,official_reported,Navigator — Consolidated Annual Results 2025,5
+Navigator,Estado de resultados,4,net_income,Net Income,2026Q1,17.2,EUR m,17.2 EUR m,official_reported,Navigator — First Quarter Interim Results 2026,4
 Navigator,Estado de resultados,4,net_income,Net Income,2026Q2,31.9,EUR m,31.9 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Estado de resultados,4,net_income,Net Income,2026Q3,16.2,EUR m,16.2 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Balance,0,net_financial_debt,Net Financial Debt,2025Q3,769.6,EUR m,769.6 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Balance,0,net_financial_debt,Net Financial Debt,2026Q2,693.2,EUR m,693.2 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Navigator,Balance,0,net_financial_debt,Net Financial Debt,2026Q3,765.0,EUR m,765 EUR m,official_reported,Navigator — Interim Results First Nine Months 2026,4
 Metsä Group,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q3,1439.6,EUR m,1439.6 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
+Metsä Group,Estado de resultados,0,revenue,Revenue / Net Sales,2025Q4,1324.7,EUR m,1324.7 EUR m,official_reported,Metsä Group — Financial Statements Bulletin 2025,4
+Metsä Group,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q1,1357.5,EUR m,1357.5 EUR m,official_reported,Metsä Group — Interim Report January–March 2026,4
+Metsä Group,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q2,1383.4,EUR m,1383.4 EUR m,official_reported,Metsä Group — Half-year Financial Report January–June 2026,4
 Metsä Group,Estado de resultados,0,revenue,Revenue / Net Sales,2026Q3,1267.2,EUR m,1267.2 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
 Metsä Group,Estado de resultados,1,ebitda,EBITDA (reported),2025Q3,64.4,EUR m,64.4 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
+Metsä Group,Estado de resultados,1,ebitda,EBITDA (reported),2025Q4,28.4,EUR m,28.4 EUR m,official_reported,Metsä Group — Financial Statements Bulletin 2025,4
+Metsä Group,Estado de resultados,1,ebitda,EBITDA (reported),2026Q1,114.6,EUR m,114.6 EUR m,official_reported,Metsä Group — Interim Report January–March 2026,4
+Metsä Group,Estado de resultados,1,ebitda,EBITDA (reported),2026Q2,116.6,EUR m,116.6 EUR m,official_reported,Metsä Group — Half-year Financial Report January–June 2026,4
 Metsä Group,Estado de resultados,1,ebitda,EBITDA (reported),2026Q3,96.5,EUR m,96.5 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
 Metsä Group,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2025Q3,39.5,EUR m,39.5 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
+Metsä Group,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2025Q4,60.6,EUR m,60.6 EUR m,official_reported,Metsä Group — Financial Statements Bulletin 2025,4
+Metsä Group,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q1,127.7,EUR m,127.7 EUR m,official_reported,Metsä Group — Interim Report January–March 2026,4
+Metsä Group,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q2,129.0,EUR m,129 EUR m,official_reported,Metsä Group — Half-year Financial Report January–June 2026,4
 Metsä Group,Estado de resultados,2,comparable_ebitda,Comparable EBITDA,2026Q3,99.8,EUR m,99.8 EUR m,official_reported,Metsä Group — Interim report January–September 2026,4
 Metsä Group,Estado de resultados,3,operating_income,Operating Income (EBIT),2025Q3,-68.6,EUR m,-68.6 EUR m,official_reported,Metsä Group — Interim report January–September 2026,19
 Metsä Group,Estado de resultados,3,operating_income,Operating Income (EBIT),2025Q4,-208.3,EUR m,-208.3 EUR m,official_reported,Metsä Group — Interim report January–September 2026,19

@@ -1,26 +1,59 @@
 metric,type,company,label,text,document,page
 revenue,definition,UPM,"Sales, continuing operations",Ventas de operaciones continuadas (p.27); excluyen UPM Plywood. Las ventas 'UPM total' están en p.38.,UPM — Interim Report Q3 2026,27
+revenue,warning,,,Billerud 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+revenue,warning,,,Metsä Board 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+revenue,warning,,,Metsä Group 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+revenue,warning,,,Navigator 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+revenue,warning,,,SCA 2024Q3: Falta tipo de cambio promedio SEK/USD para 2024-07-01–2024-09-30,,
+revenue,warning,,,SCA 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+revenue,warning,,,Stora Enso 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 ebitda,definition,ARAUCO,EBITDA,Utilidad neta + costos financieros − ingresos financieros + impuesto a la renta + depreciación y amortización.,ARAUCO — Press Release 3T 2026,7
+ebitda,warning,,,Billerud 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+ebitda,warning,,,Metsä Board 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+ebitda,warning,,,Metsä Group 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+ebitda,warning,,,Navigator 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+ebitda,warning,,,SCA 2024Q3: Falta tipo de cambio promedio SEK/USD para 2024-07-01–2024-09-30,,
+ebitda,warning,,,SCA 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
 adjusted_ebitda,definition,CMPC,EBITDA Ajustado,"Ganancia bruta − costos de distribución − gastos de administración − otros gastos por función + depreciación, amortización y costo de formación de la madera + fondos de la madera.",CMPC — Informe Financiero 3T26,7
 adjusted_ebitda,definition,ARAUCO,Adjusted EBITDA,EBITDA + costo a valor razonable de la madera cosechada − ganancia por cambios en valor razonable de activos biológicos ± diferencias de cambio + otros (provisiones por incendios forestales y de PP&E).,ARAUCO — Press Release 3T 2026,7
 adjusted_ebitda,definition,Suzano,Adjusted EBITDA,EBITDA que excluye partidas no recurrentes (nota 4 de la p.1). Desde 3Q26 incluye 100% de Arbex.,Suzano — Earnings Release 3Q26,1
 adjusted_ebitda,definition,Klabin,Adjusted EBITDA,"Adjusted EBITDA según la Resolución CVM 156/22 art. 4º: ajusta, entre otros, la variación del valor razonable de activos biológicos y el efecto de cash flow hedge accounting (Earnings Release p.19).",Klabin — Earnings Release 3Q2026,19
+adjusted_ebitda,warning,,,Billerud 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+adjusted_ebitda,warning,,,Stora Enso 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 comparable_ebitda,definition,UPM,"Comparable EBITDA, continuing operations","EBITDA que excluye items affecting comparability (reestructuraciones, deterioros, ganancias por venta de activos; p.29–30). Cifras de operaciones continuadas: UPM Plywood se presenta como discontinuada por su escisión (WISA Group). No es directamente comparable con el Adjusted EBITDA de otras empresas.",UPM — Interim Report Q3 2026,29
+comparable_ebitda,warning,,,Metsä Board 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+comparable_ebitda,warning,,,Metsä Group 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 capex,definition,CMPC,Capex,"Inversión en mantención, crecimiento orgánico (incl. activo biológico) e inorgánico.",CMPC — Informe Financiero 3T26,20
 capex,definition,ARAUCO,CAPEX,Base caja: compra de PP&E + intangibles + otros activos de largo plazo; no incluye M&A. Incluye el proyecto Sucuriú.,ARAUCO — Press Release 3T 2026,11
 capex,definition,Suzano,Capital expenditure,"Base caja; no incluye adquisiciones (Arbex, Lenzing, Pactiv) ni monetización de créditos ICMS.",Suzano — Earnings Release 3Q26,33
 capex,definition,Klabin,CAPEX,"CAPEX total (hoja '7. Investments', fila Total; Earnings Release p.23). En el flujo de caja incluye compras de PP&E y de plantaciones y madera en pie (p.42).",Klabin — Earnings Release 3Q2026,23
 capex,definition,UPM,Capital expenditure,"Capital expenditure de operaciones continuadas, incluye adquisiciones (p.37); la fila siguiente lo informa sin adquisiciones.",UPM — Interim Report Q3 2026,37
+capex,warning,,,Billerud 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+capex,warning,,,Metsä Board 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+capex,warning,,,Metsä Group 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+capex,warning,,,Navigator 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+capex,warning,,,Stora Enso 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 comparable_ebitda_margin,definition,UPM,% of sales,"Comparable EBITDA / Sales, operaciones continuadas (tabla 'Quarterly key figures, continuing operations', p.37).",UPM — Interim Report Q3 2026,37
 net_financial_debt,definition,CMPC,Deuda Financiera Neta,Deuda bruta − efectivo y equivalentes e instrumentos financieros de corto plazo. No considera el 50% de bonos híbridos como patrimonio (esa versión ajustada se usa para ratios).,CMPC — Informe Financiero 3T26,7
 net_financial_debt,definition,Suzano,Net debt,Deuda bruta − posición de caja (R$).,Suzano — Main Indicators in Excel 3Q26,
 net_financial_debt,definition,Klabin,Net Debt,Deuda neta reportada por Klabin en R$ (Earnings Release p.3 y p.26; detalle en la hoja '6. Debt' de la Results Spreadsheet).,Klabin — Earnings Release 3Q2026,3
 net_financial_debt,definition,UPM,Net debt at the end of period,"Deuda neta de UPM total, incluye operaciones discontinuadas (tabla 'Quarterly key figures, UPM total', p.38).",UPM — Interim Report Q3 2026,38
+net_financial_debt,warning,,,Billerud 2024Q4: Falta tipo de cambio de cierre SEK/USD para 2024-10-01–2024-12-31,,
 pulp_sales,definition,CMPC,Volúmenes de venta a terceros,Ventas de celulosa a terceros (BSKP + BHKP); excluye ventas intercompañía a Softys/Biopackaging.,CMPC — Informe Financiero 3T26,14
 pulp_sales,definition,Suzano,Pulp sales,"Ventas totales de celulosa (exportación + mercado interno), en toneladas.",Suzano — Main Indicators in Excel 3Q26,
 pulp_sales,definition,Klabin,Volume — Pulp,"Volumen de celulosa vendida en miles de t (Results Spreadsheet, hoja '1. Sales', sección 'Volume (K ton)').",Klabin — Results Spreadsheet 3Q2026,
 pulp_sales,definition,UPM,"Pulp deliveries, 1000 t","Entregas de celulosa del business area UPM Fibres, en miles de t (p.14).",UPM — Interim Report Q3 2026,14
+operating_income,warning,,,UPM 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+income_tax,warning,,,UPM 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 pulp_cash_cost,definition,CMPC,Cash cost BHKP,Suma de costos directos e indirectos para producir una tonelada: madera + químicos + energía + materiales + remuneraciones. Incluye el efecto de paradas (PGP/PNP) del período.,CMPC — Informe Financiero 3T26,16
 pulp_cash_cost,definition,Suzano,Pulp cash cost ex-downtimes,Cash cost de producción de celulosa EXCLUYENDO el impacto de paradas de mantenimiento y administrativas. No comparable directamente con cash costs que incluyen paradas.,Suzano — Earnings Release 3Q26,7
+net_income,warning,,,Billerud 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,Metsä Board 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,Metsä Group 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,Navigator 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,SCA 2024Q4: Falta tipo de cambio promedio SEK/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,Stora Enso 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
+net_income,warning,,,UPM 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
 pulp_avg_price,definition,Suzano,Net average pulp price (US$/t),"Precio neto promedio de celulosa de todas las ventas (exportación + mercado interno). El precio solo de exportación es distinto (US$591/t en 3Q26, release p.1).",Suzano — Main Indicators in Excel 3Q26,
 pulp_cash_cost_bskp,definition,CMPC,Cash cost BSKP,"Misma definición que BHKP (madera + químicos + energía + materiales + remuneraciones), para fibra larga. Incluye efecto de paradas.",CMPC — Informe Financiero 3T26,16
+free_cash_flow,warning,,,Navigator 2024Q4: Falta tipo de cambio promedio EUR/USD para 2024-10-01–2024-12-31,,
