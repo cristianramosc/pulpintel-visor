@@ -5,7 +5,7 @@
 #dash-root { --dash-gutter: 0; }
 /* Copia del sistema visual de la app local: barra lateral verde bosque, acento lima, tarjetas muy redondeadas. */
 .pi {
-  --shell: #eceee9; --surface: #ffffff; --surface2: #f7f8f5; --fg: #0f172a; --text2: #475569; --muted: #64748b; --faint: #94a3b8;
+  --shell: #eceee9; --surface: #ffffff; --surface2: #f7f8f5; --fg: #0f172a; --text2: #475569; --muted: #64748b; --faint: #94a3b8; --bt-group: #4d7c0f;
   --line: rgba(0,0,0,.05); --line2: rgba(0,0,0,.10); --tint: rgba(0,0,0,.04); --grid: #e2e8f0; --cursor: #cbd5e1;
   --side: #0b2210; --brand: #215c27; --brand-ink: #1a4a20; --brand-deep: #133619; --brand-950: #0b2210; --brand-600: #2c7330;
   --accent: #cdee94; --accent-200: #e3f6c2; --accent-400: #b5e06d;
@@ -28,7 +28,7 @@
   --tab-on-bg: #ffffff; --tab-on-fg: #0f172a;
   color-scheme: light;
 }
-.pi.dark { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+.pi.dark { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -47,7 +47,7 @@
   --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
   --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
   color-scheme: dark; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -66,7 +66,7 @@
   --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
   --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
   color-scheme: dark; } }
-:root[data-theme="dark"] .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b;
+:root[data-theme="dark"] .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -315,18 +315,34 @@
 .co-modal-card { width: 100%; max-width: 64rem; padding: 28px; }
 .co-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .co-modal-head h2 { font-size: 20px; font-weight: 600; }
-.bt-card { padding: 16px; }
-.bt-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+.bt-card { padding: 20px 24px; }
+.bt-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
 .bt-bar select { font: inherit; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: inherit; }
-.bt-table { border-collapse: collapse; font-size: 13px; min-width: 100%; }
-.bt-table th, .bt-table td { padding: 7px 10px; border-top: 1px solid var(--line); white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
-.bt-table th:first-child, .bt-table td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; }
-.bt-table thead th { border-top: 0; font-weight: 500; color: var(--muted); font-size: 12px; vertical-align: bottom; }
-.bt-table .bt-logo { height: 26px; max-width: 84px; object-fit: contain; display: block; margin: 0 0 4px auto; border-radius: 6px; padding: 2px 4px; background: #fff; }
-.bt-table tr.bt-group td { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); padding-top: 14px; }
+.bt-wrap { overflow-x: auto; }
+.bt-table { border-collapse: collapse; font-size: 12.5px; width: 100%; min-width: 960px; table-layout: fixed; }
+.bt-table col.bt-c0 { width: 148px; }
+.bt-table th, .bt-table td { padding: 8px 6px; border-top: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; vertical-align: middle; }
+.bt-table th:first-child, .bt-table td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; padding-left: 0; }
+.bt-table td:last-child, .bt-table th:last-child { padding-right: 0; }
+.bt-table thead th { border-top: 0; font-weight: 500; color: var(--muted); font-size: 11px; line-height: 1.25; vertical-align: bottom; padding-bottom: 10px; }
+.bt-table .bt-logo { height: 22px; max-width: 100%; object-fit: contain; display: block; margin: 0 0 5px auto; border-radius: 5px; padding: 2px 3px; background: #fff; }
+.bt-table tr.bt-group td { font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--bt-group); padding-top: 18px; border-top: 0; }
+.bt-table td.bt-txt { font-size: 11.5px; line-height: 1.35; }
 .bt-table td.bt-na { color: var(--muted); }
-.bt-table sup { font-size: 10px; color: #0284c7; margin-left: 2px; }
-.bt-notes { margin-top: 12px; font-size: 12px; color: var(--muted); display: grid; gap: 4px; }
+.bt-table td.bt-num { cursor: default; border-radius: 6px; }
+.bt-table td.bt-num:hover, .bt-table td.bt-num:focus { background: rgba(132, 204, 22, .14); outline: none; }
+.bt-table sup { font-size: 9px; color: #0284c7; margin-left: 1px; }
+.bt-notes { margin-top: 14px; font-size: 12px; color: var(--muted); display: grid; gap: 4px; }
+.bt-tip { position: fixed; z-index: 60; width: 250px; font-family: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; text-align: left; padding: 12px 14px; border-radius: 14px; background: #0f1a12; border: 1px solid rgb(255 255 255 / .14); color: #f1f5f0; font-size: 12px; line-height: 1.4; box-shadow: 0 18px 40px -16px rgb(0 0 0 / .55); pointer-events: none; }
+.bt-tip[hidden] { display: none; }
+.bt-tip .t-co { font-size: 11px; color: #a3b3a5; }
+.bt-tip .t-val { font-size: 20px; font-weight: 600; margin: 2px 0 6px; font-variant-numeric: tabular-nums; }
+.bt-tip .t-chg { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; border-radius: 999px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.bt-tip .t-up { background: rgb(34 197 94 / .18); color: #4ade80; }
+.bt-tip .t-down { background: rgb(239 68 68 / .18); color: #f87171; }
+.bt-tip .t-flat { background: rgb(148 163 184 / .18); color: #cbd5e1; }
+.bt-tip .t-prev { margin-top: 6px; color: #a3b3a5; font-variant-numeric: tabular-nums; }
+.bt-tip .t-src { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgb(255 255 255 / .1); color: #a3b3a5; font-size: 11px; white-space: pre-line; overflow-wrap: anywhere; }
 .co-st { margin-top: 20px; }
 .co-st h3 { font-size: 15px; font-weight: 600; }
 .co-st p { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
@@ -1970,8 +1986,54 @@ dash.draw('co-grid', function (el) {
 });
 
 /* ---------- Tabla de benchmark: empresas en columnas, parámetros en filas ---------- */
+PI.btFmt = function (v, unit) {
+  if (unit === '%') return PI.fmt(v, '%') + '%';
+  if (unit === 'x') return PI.fmt(v, '%') + 'x';
+  return PI.fmt(v, '');
+};
+/* Variación respecto del trimestre anterior, como en la bolsa: % para montos, pp para márgenes, x para múltiplos */
+PI.btChange = function (v, p, unit) {
+  if (p == null || isNaN(p)) return null;
+  const d = v - p; const dir = Math.abs(d) < 1e-9 ? 'flat' : d > 0 ? 'up' : 'down';
+  const sign = d > 0 ? '+' : d < 0 ? '−' : '';
+  const arrow = dir === 'up' ? '▲' : dir === 'down' ? '▼' : '■';
+  let txt;
+  if (unit === '%') txt = sign + PI.fmt(Math.abs(d), '%') + ' pp';
+  else if (unit === 'x') txt = sign + PI.fmt(Math.abs(d), '%') + 'x';
+  else {
+    const pct = p !== 0 ? (d / Math.abs(p)) * 100 : null;
+    txt = (pct == null ? '' : sign + PI.fmt(Math.abs(pct), '%') + '% · ') + sign + PI.fmt(Math.abs(d), '');
+  }
+  return { dir: dir, text: arrow + ' ' + txt };
+};
+PI.btTip = function () {
+  let t = document.querySelector('.bt-tip');
+  if (!t) { t = PI.h('div', 'bt-tip'); t.hidden = true; t.setAttribute('role', 'tooltip'); document.body.append(t); }
+  return t;
+};
+PI.btShow = function (td, info) {
+  const t = PI.btTip(); t.replaceChildren();
+  t.append(PI.h('div', 't-co', info.company + ' · ' + info.label), PI.h('div', 't-val', info.text + (info.unitLabel ? ' ' + info.unitLabel : '')));
+  const ch = PI.btChange(info.value, info.prev, info.unit);
+  if (ch) {
+    t.append(PI.h('span', 't-chg t-' + ch.dir, ch.text));
+    t.append(PI.h('div', 't-prev', 'vs ' + info.prevQ + ': ' + PI.btFmt(info.prev, info.unit)));
+  } else {
+    t.append(PI.h('div', 't-prev', info.prevQ ? 'Sin dato en ' + info.prevQ + ' para comparar.' : 'Sin trimestre anterior para comparar.'));
+  }
+  const src = [info.note, info.calculated ? 'Calculado con cifras publicadas' : null, info.sources && info.sources.split(' | ').join('\n')].filter(Boolean).join('\n');
+  if (src) t.append(PI.h('div', 't-src', src));
+  t.hidden = false;
+  const r = td.getBoundingClientRect(); const w = t.offsetWidth, h = t.offsetHeight;
+  let x = r.right + 10; if (x + w > window.innerWidth - 8) x = r.left - w - 10; if (x < 8) x = Math.max(8, Math.min(window.innerWidth - w - 8, r.left));
+  let y = r.top + r.height / 2 - h / 2; y = Math.max(8, Math.min(window.innerHeight - h - 8, y));
+  t.style.left = x + 'px'; t.style.top = y + 'px';
+};
+PI.btHide = function () { const t = document.querySelector('.bt-tip'); if (t) t.hidden = true; };
+window.addEventListener('scroll', PI.btHide, true);
+
 dash.draw('bt-table', function (el) {
-  el.replaceChildren();
+  el.replaceChildren(); PI.btHide();
   const d = dash.data('tabla'); const emp = dash.data('empresas');
   if (d.status !== 'ok' || !d.data.length) { el.append(PI.h('p', 'pi-sub', 'Sin datos para la tabla.')); return; }
   const quarters = [...new Set(d.data.map((r) => r.quarter))].sort().reverse();
@@ -1988,7 +2050,9 @@ dash.draw('bt-table', function (el) {
   el.append(bar);
   const comps = [...new Map(cells.map((r) => [r.company, +r.company_order])).entries()].sort((a, b) => a[1] - b[1]).map((x) => x[0]);
   const info = new Map((emp.status === 'ok' ? emp.data : []).map((c) => [c.company, c]));
-  const tb = PI.h('table', 'bt-table'); const hr = PI.h('tr'); hr.append(PI.h('th', null, 'Parámetro'));
+  const tb = PI.h('table', 'bt-table');
+  const cg = PI.h('colgroup'); cg.append(PI.h('col', 'bt-c0')); comps.forEach(() => cg.append(PI.h('col'))); tb.append(cg);
+  const hr = PI.h('tr'); hr.append(PI.h('th', null, 'Parámetro'));
   comps.forEach(function (name) {
     const th = PI.h('th'); const c = info.get(name);
     if (c && c.logo) { const im = PI.h('img', 'bt-logo'); im.src = 'logos/' + c.logo; im.alt = 'Logo de ' + name; im.loading = 'lazy'; if (c.logo_bg === 'marca') im.style.background = c.color || '#64748b'; th.append(im); }
@@ -1998,29 +2062,39 @@ dash.draw('bt-table', function (el) {
   const body = PI.h('tbody'); let group = null;
   const keys = [...new Map(cells.map((r) => [r.key, r])).values()].sort((a, b) => +a.order - +b.order);
   keys.forEach(function (k) {
-    if (k.group !== group) { group = k.group; const g = PI.h('tr', 'bt-group'); const td = PI.h('td', null, group); td.colSpan = comps.length + 1; g.append(td); body.append(g); }
+    if (k.group !== group) {
+      group = k.group; const g = PI.h('tr', 'bt-group'); g.append(PI.h('td', null, group));
+      const rest = PI.h('td'); rest.colSpan = comps.length; g.append(rest); body.append(g);
+    }
     const tr = PI.h('tr'); tr.append(PI.h('td', null, k.label));
     comps.forEach(function (name) {
       const c = cells.find((r) => r.key === k.key && r.company === name);
       const v = c ? c.value : '';
+      const num = v !== '' && !isNaN(+v) && k.key !== 'country';
       let txt = '—';
-      if (v !== '') {
-        if (k.key === 'country') txt = PI.COUNTRY[v] || v;
-        else if (isNaN(+v)) txt = v;
-        else if (k.unit === '%') txt = PI.fmt(+v, '%') + '%';
-        else if (k.unit === 'x') txt = PI.fmt(+v, '%') + 'x';
-        else txt = PI.fmt(+v, '');
-      }
-      const td = PI.h('td', v === '' ? 'bt-na' : null, txt);
+      if (v !== '') txt = k.key === 'country' ? (PI.COUNTRY[v] || v) : num ? PI.btFmt(+v, k.unit) : v;
+      const td = PI.h('td', v === '' ? 'bt-na' : num ? 'bt-num' : 'bt-txt', num || txt.indexOf(' / ') < 0 ? txt : null);
+      if (!num && txt.indexOf(' / ') >= 0) txt.split(' / ').forEach((part) => td.append(PI.h('div', null, part)));  /* un rating por línea */
       if (c && c.calculated) td.append(PI.h('sup', null, 'c'));
-      if (c && v !== '') td.title = [c.note, c.calculated ? 'Calculado' : null, c.sources && c.sources.split(' | ').join('\n')].filter(Boolean).join('\n');
       if (c) PI.mark(td, 'tabla', 'value', { quarter: PI.bt.q, key: k.key, company: name });
+      if (num) {
+        const tipInfo = { company: name, label: k.label + (k.group.indexOf('LTM') >= 0 ? ' (LTM)' : ''), text: txt, unit: k.unit,
+          unitLabel: k.unit === 'USD m' ? 'USD m' : '', value: +v, prev: c.prev === '' ? null : +c.prev, prevQ: c.prev_quarter,
+          note: c.note, calculated: !!c.calculated, sources: c.sources };
+        td.tabIndex = 0;
+        td.addEventListener('mouseenter', () => PI.btShow(td, tipInfo));
+        td.addEventListener('focus', () => PI.btShow(td, tipInfo));
+        td.addEventListener('click', (ev) => { ev.stopPropagation(); PI.btShow(td, tipInfo); });  /* tocar: no redibuja la tabla */
+        td.addEventListener('mouseleave', PI.btHide); td.addEventListener('blur', PI.btHide);
+      } else if (c && (c.note || c.sources)) {
+        td.title = [c.note, c.sources && c.sources.split(' | ').join('\n')].filter(Boolean).join('\n');
+      }
       tr.append(td);
     });
     body.append(tr);
   });
-  tb.append(body); const sc = PI.h('div', 'bm-scroll'); sc.append(tb); el.append(sc);
-  const notes = PI.h('div', 'bt-notes'); notes.append(PI.h('p', null, 'c = calculado a partir de cifras publicadas (sumas LTM, márgenes, diferencias de balance). — = sin dato publicado.'));
+  tb.append(body); const sc = PI.h('div', 'bt-wrap'); sc.append(tb); el.append(sc);
+  const notes = PI.h('div', 'bt-notes'); notes.append(PI.h('p', null, 'Pasa el cursor (o toca) una cifra para ver su variación respecto del trimestre anterior y su fuente. c = calculado a partir de cifras publicadas (sumas LTM, márgenes, diferencias de balance). — = sin dato publicado.'));
   rows.filter((r) => r.key === '_nota').forEach((r) => notes.append(PI.h('p', null, r.label)));
   el.append(notes);
 });
