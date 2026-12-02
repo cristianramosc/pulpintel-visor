@@ -7,9 +7,9 @@
 (async function(){
   const files={valores:'valores.csv',indicadores:'indicadores.csv',empresas:'empresas.csv',notas:'notas.csv',plantas:'plantas.csv',proyectos:'proyectos.csv',paradas:'paradas.csv',proyecto_historial:'proyecto_historial.csv',noticias:'noticias.csv',documentos:'documentos.csv',cifras:'cifras.csv',metricas:'metricas.csv',estados:'estados.csv',tabla:'tabla.csv'};
   const store={};
-  for(const [k,f] of Object.entries(files)){ store[k]=d3.csvParse(await (await fetch('datos/'+f+'?v=e154760d4d')).text()); }
-  store.paises=await (await fetch('datos/paises.json?v=e154760d4d')).json();
-  store.doc_paginas=await (await fetch('datos/doc_paginas.json?v=e154760d4d')).json();
+  for(const [k,f] of Object.entries(files)){ store[k]=d3.csvParse(await (await fetch('datos/'+f+'?v=b0d03339ae')).text()); }
+  store.paises=await (await fetch('datos/paises.json?v=b0d03339ae')).json();
+  store.doc_paginas=await (await fetch('datos/doc_paginas.json?v=b0d03339ae')).json();
   const calcs={}, draws={}, onData=[];
   window.dash={
     data(id){ if(store[id]) return {status:'ok',data:store[id]}; if(calcs[id]){ const c=calcs[id]; return {status:'ok',data:c.fn(...c.inputs.map(i=>store[i]))}; } return {status:'missing',data:[]}; },
@@ -17,10 +17,10 @@
     draw(name,fn){ if(fn){draws[name]=fn; return;} document.querySelectorAll('[data-draw="'+name+'"]').forEach(el=>{ if(el.closest('[hidden]')) return; const f=draws[name]; if(!f) return; try{ if(typeof f==='function') f(el); else { if(!el.__made){ el.__made=f.mount(el); } f.update(el, el.__made); } }catch(e){console.error(name,e)} }); },
     setLink(){}, colors:['#2563eb'], params(){return {}}, setParams(){}, refresh(){}
   };
-  const html=await (await fetch('app.html?v=e154760d4d')).text();
+  const html=await (await fetch('app.html?v=b0d03339ae')).text();
   const root=document.getElementById('dash-root');
   root.innerHTML=html;
-  for(const s of [...root.querySelectorAll('script')]){ const n=document.createElement('script'); const src=s.getAttribute('src'); n.textContent=src ? await (await fetch(src+'?v=e154760d4d')).text() : s.textContent; s.replaceWith(n); }
+  for(const s of [...root.querySelectorAll('script')]){ const n=document.createElement('script'); const src=s.getAttribute('src'); n.textContent=src ? await (await fetch(src+'?v=b0d03339ae')).text() : s.textContent; s.replaceWith(n); }
   onData.forEach(f=>f());
   Object.keys(draws).forEach(n=>dash.draw(n));
   new MutationObserver(()=>{}).observe(root,{attributes:true,subtree:true});

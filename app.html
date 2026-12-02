@@ -5,7 +5,7 @@
 #dash-root { --dash-gutter: 0; }
 /* Copia del sistema visual de la app local: barra lateral verde bosque, acento lima, tarjetas muy redondeadas. */
 .pi {
-  --shell: #eceee9; --surface: #ffffff; --surface2: #f7f8f5; --fg: #0f172a; --text2: #475569; --muted: #64748b; --faint: #94a3b8; --bt-group: #4d7c0f;
+  --shell: #eceee9; --surface: #ffffff; --surface2: #f7f8f5; --fg: #0f172a; --text2: #475569; --muted: #64748b; --faint: #94a3b8; --bt-group: #4d7c0f; --chg-up: #15803d; --chg-down: #b91c1c;
   --line: rgba(0,0,0,.05); --line2: rgba(0,0,0,.10); --tint: rgba(0,0,0,.04); --grid: #e2e8f0; --cursor: #cbd5e1;
   --side: #0b2210; --brand: #215c27; --brand-ink: #1a4a20; --brand-deep: #133619; --brand-950: #0b2210; --brand-600: #2c7330;
   --accent: #cdee94; --accent-200: #e3f6c2; --accent-400: #b5e06d;
@@ -28,7 +28,7 @@
   --tab-on-bg: #ffffff; --tab-on-fg: #0f172a;
   color-scheme: light;
 }
-.pi.dark { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
+.pi.dark { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264; --chg-up: #4ade80; --chg-down: #f87171;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -47,7 +47,7 @@
   --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
   --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
   color-scheme: dark; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264; --chg-up: #4ade80; --chg-down: #f87171;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -66,7 +66,7 @@
   --sky-bg: rgba(8,47,73,.4); --sky-line: #0c4a6e; --sky-fg: #bae6fd; --bad-line: #881337; --mark-bg: #b45309;
   --tab-on-bg: #cdee94; --tab-on-fg: #0b2210;
   color-scheme: dark; } }
-:root[data-theme="dark"] .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264;
+:root[data-theme="dark"] .pi:not(.light) { --shell: #0b100c; --surface: #131a14; --surface2: #1a231b; --fg: #f1f5f9; --text2: #cbd5e1; --muted: #94a3b8; --faint: #64748b; --bt-group: #bef264; --chg-up: #4ade80; --chg-down: #f87171;
   --line: rgba(255,255,255,.06); --line2: rgba(255,255,255,.10); --tint: rgba(255,255,255,.05); --grid: #1e293b; --cursor: #475569;
   --side: #131a14; --barfill: #b5e06d; --barmuted: #475569;
   --good-bg: rgba(19,54,25,.6); --good-fg: #cdee94; --bad-bg: rgba(76,5,25,.6); --bad-fg: #fda4af;
@@ -311,10 +311,44 @@
 .co-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .co-card { padding: 24px; cursor: pointer; }
 .co-more { margin-top: 12px; font-size: 12px; color: var(--link); }
-.co-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; background: rgba(0,0,0,.45); padding: 6vh 16px 16px; }
-.co-modal-card { width: 100%; max-width: 64rem; padding: 28px; }
-.co-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
-.co-modal-head h2 { font-size: 20px; font-weight: 600; }
+.co-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; background: rgba(0,0,0,.5); padding: 5vh 16px 24px; }
+.co-modal-card { width: 100%; max-width: 72rem; padding: 0; overflow: hidden; }
+.co-hero { position: relative; padding: 26px 28px 22px; background: linear-gradient(135deg, color-mix(in srgb, var(--co-brand) 16%, var(--surface)) 0%, var(--surface) 70%); border-bottom: 1px solid var(--line); }
+.co-hero::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--co-brand), var(--co-accent)); }
+.co-hero-top { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.co-hero .co-logo.has-img { width: 150px; height: 64px; border-radius: 16px; }
+.co-hero .co-logo.has-img img { max-height: 44px; }
+.co-hero h2 { font-size: 26px; font-weight: 650; letter-spacing: -.01em; line-height: 1.1; }
+.co-hero-meta { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.co-hero-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.co-hero-actions .co-ir { background: var(--co-brand); color: #fff; border: 0; }
+.co-segs-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.co-chip { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--co-brand) 12%, transparent); color: var(--fg); border: 1px solid color-mix(in srgb, var(--co-brand) 30%, transparent); }
+.co-body { padding: 22px 28px 28px; display: grid; gap: 22px; }
+.co-sec-title { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
+.co-sec-title span { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.co-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 12px; }
+.co-kpi { border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; background: var(--surface); position: relative; overflow: hidden; }
+.co-kpi::after { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 3px; background: var(--co-brand); }
+.co-kpi-l { font-size: 12px; color: var(--muted); }
+.co-kpi-v { font-size: 22px; font-weight: 650; margin: 4px 0 6px; font-variant-numeric: tabular-nums; }
+.co-kpi-v small { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 3px; }
+.co-chg { display: inline-flex; gap: 4px; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.co-chg.up { background: rgb(34 197 94 / .14); color: var(--chg-up); }
+.co-chg.down { background: rgb(239 68 68 / .14); color: var(--chg-down); }
+.co-chg.flat, .co-chg.na { background: rgb(148 163 184 / .16); color: var(--muted); }
+.co-kpi-q { font-size: 11px; color: var(--faint); margin-top: 6px; }
+.co-kpi-vs { font-size: 11px; color: var(--muted); margin-left: 4px; white-space: nowrap; }
+.co-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
+.co-chart { border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px 10px; }
+.co-chart h4 { font-size: 13px; font-weight: 600; }
+.co-chart p { font-size: 11.5px; color: var(--muted); margin: 2px 0 6px; }
+.co-legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+.co-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.co-tables { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; }
+.co-st { border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; min-width: 0; }
+.co-chart, .co-kpi { min-width: 0; }
+@media (max-width: 640px) { .co-modal { padding: 12px 8px; } .co-hero { padding: 22px 16px 16px; } .co-body { padding: 16px; gap: 18px; } .co-st, .co-chart { padding: 12px; } .co-hero-actions { margin-left: 0; } .co-hero h2 { font-size: 22px; } }
 .bt-card { padding: 20px 24px; }
 .bt-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
 .bt-bar select { font: inherit; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: inherit; }
@@ -343,14 +377,19 @@
 .bt-tip .t-flat { background: rgb(148 163 184 / .18); color: #cbd5e1; }
 .bt-tip .t-prev { margin-top: 6px; color: #a3b3a5; font-variant-numeric: tabular-nums; }
 .bt-tip .t-src { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgb(255 255 255 / .1); color: #a3b3a5; font-size: 11px; white-space: pre-line; overflow-wrap: anywhere; }
-.co-st { margin-top: 20px; }
 .co-st h3 { font-size: 15px; font-weight: 600; }
-.co-st p { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
+.co-st > p { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
 .co-st table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.co-st th { text-align: right; font-weight: 500; color: var(--muted); font-size: 12px; padding: 6px 0 6px 12px; }
+.co-st th { text-align: right; font-weight: 500; color: var(--muted); font-size: 12px; padding: 6px 0 6px 10px; }
 .co-st th:first-child, .co-st td:first-child { text-align: left; padding-left: 0; }
-.co-st td { text-align: right; padding: 7px 0 7px 12px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.co-st td { text-align: right; padding: 6px 0 6px 10px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .co-st td:first-child { white-space: normal; }
+.co-st tr.co-grp td { border-top: 0; padding-top: 14px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.co-st tr.co-grp td::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; background: var(--co-brand); margin-right: 7px; }
+.co-st tr.co-key td { font-weight: 650; }
+.co-st td.co-na { color: var(--faint); }
+.co-st td.co-last { background: color-mix(in srgb, var(--co-brand) 7%, transparent); }
+.co-st th.co-last { color: var(--fg); }
 .co-head { display: flex; align-items: center; gap: 12px; }
 .co-logo { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: 14px; font-weight: 700; flex-shrink: 0; }
 .co-logo.has-img { width: 96px; height: 44px; padding: 0 8px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
@@ -1969,7 +2008,7 @@ dash.draw('co-grid', function (el) {
     let logo;
     if (c.logo) {  /* logo oficial; los logos blancos van sobre el color de la empresa */
       logo = PI.h('div', 'co-logo has-img'); const im = PI.h('img'); im.src = 'logos/' + c.logo; im.alt = 'Logo de ' + c.company; im.loading = 'lazy';
-      if (c.logo_bg === 'marca') logo.style.background = c.color || '#64748b';
+      if (c.logo_bg === 'marca') logo.style.background = c.logo_fondo || c.color || '#64748b';
       logo.append(im);
     } else { logo = PI.h('div', 'co-logo', c.company.slice(0, 2).toUpperCase()); logo.style.background = c.color || '#64748b'; }
     const txt = PI.h('div');
@@ -2006,7 +2045,7 @@ PI.btChange = function (v, p, unit) {
   if (unit === '%') txt = sign + PI.fmt(Math.abs(d), '%') + ' pp';
   else if (unit === 'x') txt = sign + PI.fmt(Math.abs(d), '%') + 'x';
   else {
-    const pct = p !== 0 ? (d / Math.abs(p)) * 100 : null;
+    const pct = p !== 0 && v !== 0 && (p > 0) === (v > 0) ? (d / Math.abs(p)) * 100 : null;  /* sin % si cambia de signo */
     txt = (pct == null ? '' : sign + PI.fmt(Math.abs(pct), '%') + '% · ') + sign + PI.fmt(Math.abs(d), '');
   }
   return { dir: dir, text: arrow + ' ' + txt };
@@ -2060,7 +2099,7 @@ dash.draw('bt-table', function (el) {
   const hr = PI.h('tr'); hr.append(PI.h('th', null, 'Parámetro'));
   comps.forEach(function (name) {
     const th = PI.h('th'); const c = info.get(name);
-    if (c && c.logo) { const im = PI.h('img', 'bt-logo'); im.src = 'logos/' + c.logo; im.alt = 'Logo de ' + name; im.loading = 'lazy'; if (c.logo_bg === 'marca') im.style.background = c.color || '#64748b'; th.append(im); }
+    if (c && c.logo) { const im = PI.h('img', 'bt-logo'); im.src = 'logos/' + c.logo; im.alt = 'Logo de ' + name; im.loading = 'lazy'; if (c.logo_bg === 'marca') im.style.background = c.logo_fondo || c.color || '#64748b'; th.append(im); }
     th.append(PI.h('div', null, name)); hr.append(th);
   });
   const thead = PI.h('thead'); thead.append(hr); tb.append(thead);
@@ -2104,42 +2143,201 @@ dash.draw('bt-table', function (el) {
   el.append(notes);
 });
 
-/* ---------- Ficha de la empresa: estado de resultados y balance ---------- */
+/* ---------- Ficha de la empresa: indicadores, gráficos y estados, con los colores de su logo ---------- */
+PI.CO_INCOME = [['Ingresos', ['revenue', 'cost_of_sales', 'gross_profit']], ['EBITDA', ['ebitda', 'adjusted_ebitda', 'comparable_ebitda']],
+  ['Resultado', ['operating_income', 'net_financial_result', 'profit_before_tax', 'income_tax', 'net_income']]];
+PI.CO_BALANCE = [['Activos', ['cash', 'current_assets', 'total_assets']], ['Pasivos', ['current_liabilities', 'non_current_liabilities', 'total_liabilities']],
+  ['Patrimonio y deuda', ['total_equity', 'net_financial_debt']]];
+PI.CO_KEY = { revenue: 1, adjusted_ebitda: 1, comparable_ebitda: 1, net_income: 1, total_assets: 1, total_liabilities: 1, total_equity: 1 };
+/* En tema oscuro, los colores de marca muy oscuros (azul marino, gris) se aclaran para que se lean */
+PI.coTone = function (hex) {
+  if (!hex) return '#64748b';
+  const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  if (!PI.isDark() || lum > 0.35) return hex;
+  const k = 0.5; const mix = (c) => Math.round(c + (255 - c) * k);
+  return '#' + [mix(r), mix(g), mix(b)].map((c) => c.toString(16).padStart(2, '0')).join('');
+};
+PI.coBars = function (host, periods, series, opts) {
+  /* barras agrupadas por trimestre; opts.labels: textos sobre cada grupo (p. ej. margen) */
+  const W = Math.max(280, host.clientWidth || 420), H = 210, m = { t: 22, r: 8, b: 26, l: 52 };
+  const vals = series.flatMap((s) => s.values).filter((v) => v != null);
+  if (!vals.length) { host.append(PI.h('p', null, 'Sin datos publicados.')); return; }
+  const y = d3.scaleLinear().domain([Math.min(0, d3.min(vals)), Math.max(0, d3.max(vals))]).nice(4).range([H - m.b, m.t]);
+  const x0 = d3.scaleBand().domain(periods).range([m.l, W - m.r]).padding(0.28);
+  const x1 = d3.scaleBand().domain(series.map((s) => s.name)).range([0, x0.bandwidth()]).padding(0.12);
+  const svg = d3.select(host).append('svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H).style('width', '100%').style('display', 'block')
+    .attr('role', 'img').attr('aria-label', opts.title);
+  y.ticks(4).forEach(function (t) {
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--grid)').attr('stroke-dasharray', t === 0 ? null : '3 3');
+    svg.append('text').attr('x', m.l - 6).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '10.5px').style('fill', 'var(--muted)').text(PI.fmt(t, ''));
+  });
+  periods.forEach(function (p, i) {
+    svg.append('text').attr('x', x0(p) + x0.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').style('font-size', '10.5px').style('fill', 'var(--muted)').text(p.slice(2));
+    series.forEach(function (s) {
+      const v = s.values[i]; if (v == null) return;
+      const col = typeof s.color === 'function' ? s.color(v) : s.color;
+      svg.append('rect').attr('x', x0(p) + x1(s.name)).attr('width', x1.bandwidth()).attr('y', Math.min(y(v), y(0))).attr('height', Math.max(1, Math.abs(y(v) - y(0))))
+        .attr('rx', 4).style('fill', col).append('title').text(s.name + ' ' + p + ': ' + PI.fmt(v, '') + ' ' + opts.unit);
+      if (opts.valueLabels) svg.append('text').attr('x', x0(p) + x1(s.name) + x1.bandwidth() / 2).attr('y', v >= 0 ? y(v) - 5 : y(v) + 12).attr('text-anchor', 'middle')
+        .style('font-size', '10.5px').style('font-weight', 600).style('fill', 'var(--text2)').text(PI.fmt(v, ''));
+    });
+    if (opts.labels && opts.labels[i] != null) svg.append('text').attr('x', x0(p) + x0.bandwidth() / 2).attr('y', m.t - 8).attr('text-anchor', 'middle')
+      .style('font-size', '10.5px').style('font-weight', 600).style('fill', opts.labelColor || 'var(--text2)').text(opts.labels[i]);
+  });
+};
+PI.coStack = function (host, rows, unit) {
+  /* barras horizontales apiladas: lo que tiene (activos) y cómo se financia (pasivos y patrimonio) */
+  const W = Math.max(280, host.clientWidth || 420), rowH = 34, H = rows.length * (rowH + 30) + 4, lw = 0;
+  const max = d3.max(rows, (r) => d3.sum(r.parts, (p) => Math.max(0, p.value)));
+  if (!max) { host.append(PI.h('p', null, 'Sin datos publicados.')); return; }
+  const x = d3.scaleLinear().domain([0, max]).range([lw, W]);
+  const svg = d3.select(host).append('svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H).style('width', '100%').style('display', 'block').attr('role', 'img').attr('aria-label', 'Composición del balance');
+  rows.forEach(function (r, i) {
+    const y0 = i * (rowH + 30) + 16;
+    svg.append('text').attr('x', 0).attr('y', y0 - 4).style('font-size', '11.5px').style('fill', 'var(--muted)').text(r.label + ' · ' + PI.fmt(d3.sum(r.parts, (p) => p.value), '') + ' ' + unit);
+    let acc = 0;
+    r.parts.forEach(function (p) {
+      if (!(p.value > 0)) return;
+      const w = x(acc + p.value) - x(acc);
+      svg.append('rect').attr('x', x(acc)).attr('y', y0).attr('width', Math.max(0, w - 2)).attr('height', rowH).attr('rx', 6).style('fill', p.color).style('fill-opacity', p.op || 1)
+        .append('title').text(p.name + ': ' + PI.fmt(p.value, '') + ' ' + unit + ' (' + PI.fmt(100 * p.value / d3.sum(r.parts, (q) => q.value), '%') + '%)');
+      const lab = p.name + ' ' + PI.fmt(100 * p.value / d3.sum(r.parts, (q) => q.value), '%') + '%';
+      if (w > lab.length * 6.4 + 14) svg.append('text').attr('x', x(acc) + 8).attr('y', y0 + rowH / 2).attr('dy', '0.32em').style('font-size', '11px').style('font-weight', 600).style('fill', '#fff')
+        .text(lab);
+      acc += p.value;
+    });
+  });
+};
+
 dash.draw('co-modal', function (el) {
   el.replaceChildren();
   const name = PI.co && PI.co.open; if (!name) return;
   const d = dash.data('estados'); const rows = d.status === 'ok' ? d.data.filter((r) => r.company === name) : [];
-  const close = () => { PI.co = null; dash.draw('co-modal'); };
+  const emp = dash.data('empresas'); const c = (emp.status === 'ok' ? emp.data : []).find((x) => x.company === name) || { company: name };
+  const brand = PI.coTone(c.marca || c.color), accent = PI.coTone(c.acento || c.marca || c.color);
+  const close = () => { PI.co = null; document.removeEventListener('keydown', esc); dash.draw('co-modal'); };
+  const esc = (ev) => { if (ev.key === 'Escape') close(); };
   const wrap = PI.h('div', 'co-modal'); wrap.onclick = (ev) => { if (ev.target === wrap) close(); };
-  const card = PI.h('div', 'pi-card co-modal-card'); card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true');
-  const head = PI.h('div', 'co-modal-head'); head.append(PI.h('h2', null, name));
-  const x = PI.h('button', 'pi-btn pi-btn-ghost pi-btn-sm', 'Cerrar'); x.type = 'button'; x.onclick = close; head.append(x);
-  card.append(head);
-  const unit = rows.length ? rows[0].unit : '';
-  card.append(PI.h('p', 'pi-sub', 'Cifras publicadas por la empresa en sus reportes trimestrales, en ' + (unit || 'millones de la moneda de reporte') + '. Pasa el cursor sobre una cifra para ver su documento y página.'));
-  [['Estado de resultados', 'Trimestres calendario, con el signo con que los publica la empresa (los costos suelen ir en negativo).'],
-   ['Balance', 'Saldos al cierre de cada trimestre.']].forEach(function (sec) {
+  const card = PI.h('div', 'pi-card co-modal-card'); card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', 'Ficha de ' + name);
+  card.style.setProperty('--co-brand', brand); card.style.setProperty('--co-accent', accent);
+  const unit = rows.length ? rows[0].unit : (c.currency ? c.currency + ' m' : '');
+
+  /* Encabezado */
+  const hero = PI.h('div', 'co-hero'); const top = PI.h('div', 'co-hero-top');
+  if (c.logo) { const lg = PI.h('div', 'co-logo has-img'); const im = PI.h('img'); im.src = 'logos/' + c.logo; im.alt = 'Logo de ' + name; if (c.logo_bg === 'marca') lg.style.background = c.logo_fondo || c.color; lg.append(im); top.append(lg); }
+  const tt = PI.h('div'); tt.append(PI.h('h2', null, name), PI.h('div', 'co-hero-meta', [(PI.COUNTRY[c.country] || c.country), c.currency && 'reporta en ' + c.currency, c.ticker].filter(Boolean).join(' · ')));
+  top.append(tt);
+  const act = PI.h('div', 'co-hero-actions');
+  if (PI.isUrl(c.ir_website)) { const a = PI.h('a', 'pi-btn pi-btn-sm co-ir', 'Investor Relations '); a.href = c.ir_website; a.target = '_blank'; a.rel = 'noreferrer'; a.append(PI.icon('external-link')); act.append(a); }
+  const x = PI.h('button', 'pi-btn pi-btn-ghost pi-btn-sm', 'Cerrar'); x.type = 'button'; x.onclick = close; act.append(x);
+  top.append(act); hero.append(top);
+  if (c.segments) { const sg = PI.h('div', 'co-segs-row'); c.segments.split(' · ').forEach((s) => sg.append(PI.h('span', 'co-chip', s))); hero.append(sg); }
+  card.append(hero);
+  const body = PI.h('div', 'co-body'); card.append(body);
+  if (!rows.length) { body.append(PI.h('p', 'pi-sub', 'Aún no hay estados publicados cargados para esta empresa.')); wrap.append(card); el.append(wrap); document.addEventListener('keydown', esc); return; }
+
+  const series = function (code, section) {
+    const rs = rows.filter((r) => r.code === code && (!section || r.section === section));
+    return new Map(rs.map((r) => [r.period, +r.value]));
+  };
+  const incP = [...new Set(rows.filter((r) => r.section === 'Estado de resultados').map((r) => r.period))].sort();
+  const balP = [...new Set(rows.filter((r) => r.section === 'Balance').map((r) => r.period))].sort();
+  const ebCode = ['adjusted_ebitda', 'comparable_ebitda', 'ebitda'].find((k) => series(k).size);
+  const ebName = { adjusted_ebitda: 'EBITDA ajustado', comparable_ebitda: 'EBITDA comparable', ebitda: 'EBITDA reportado' }[ebCode];
+  const rev = series('revenue'), eb = ebCode ? series(ebCode) : new Map(), ni = series('net_income'), nd = series('net_financial_debt');
+  const margin = new Map(incP.filter((p) => rev.get(p) && eb.has(p)).map((p) => [p, 100 * eb.get(p) / rev.get(p)]));
+
+  /* Indicadores del último trimestre con su variación */
+  const kp = PI.h('div'); kp.append(PI.h('div', 'co-sec-title', 'Indicadores clave'));
+  const grid = PI.h('div', 'co-kpis');
+  const kpi = function (label, map, isPct) {
+    const ps = [...map.keys()].sort(); if (!ps.length) return;
+    const p = ps[ps.length - 1], v = map.get(p), prev = ps.length > 1 ? map.get(ps[ps.length - 2]) : null, pq = ps.length > 1 ? ps[ps.length - 2] : null;
+    const box = PI.h('div', 'co-kpi'); box.append(PI.h('div', 'co-kpi-l', label));
+    const val = PI.h('div', 'co-kpi-v', isPct ? PI.fmt(v, '%') + '%' : PI.fmt(v, '')); if (!isPct) val.append(PI.h('small', null, unit)); box.append(val);
+    if (prev != null) {
+      const ch = PI.btChange(v, prev, isPct ? '%' : '');
+      const short = isPct ? ch.text : ch.text.split(' · ')[0];
+      const chip = PI.h('span', 'co-chg ' + ch.dir, short); chip.title = ch.text + ' respecto de ' + pq + ' (' + (isPct ? PI.fmt(prev, '%') + '%' : PI.fmt(prev, '') + ' ' + unit) + ')';
+      box.append(chip, PI.h('span', 'co-kpi-vs', ' vs ' + pq));
+    } else box.append(PI.h('span', 'co-chg na', 'Sin trimestre anterior'));
+    box.append(PI.h('div', 'co-kpi-q', p));
+    grid.append(box);
+  };
+  kpi('Ventas', rev); if (ebCode) kpi(ebName, eb); kpi('Margen EBITDA', margin, true); kpi('Utilidad neta', ni); kpi('Deuda financiera neta', nd);
+  kp.append(grid); body.append(kp);
+
+  /* Gráficos */
+  const ch = PI.h('div'); const cht = PI.h('div', 'co-sec-title', 'Evolución trimestral '); cht.append(PI.h('span', null, unit)); ch.append(cht);
+  const charts = PI.h('div', 'co-charts');
+  const c1 = PI.h('div', 'co-chart'); c1.append(PI.h('h4', null, 'Ventas y ' + (ebName || 'EBITDA')), PI.h('p', null, 'Sobre cada trimestre, el margen EBITDA.'));
+  const h1 = PI.h('div'); c1.append(h1);
+  const lg1 = PI.h('div', 'co-legend'); [['Ventas', brand], [ebName || 'EBITDA', accent]].forEach((l) => { const s = PI.h('span'); const i = PI.h('i'); i.style.background = l[1]; s.append(i, l[0]); lg1.append(s); }); c1.append(lg1);
+  const c2 = PI.h('div', 'co-chart'); c2.append(PI.h('h4', null, 'Utilidad neta'), PI.h('p', null, 'Resultado del período por trimestre.'));
+  const h2 = PI.h('div'); c2.append(h2);
+  const c3 = PI.h('div', 'co-chart'); const lastB = balP[balP.length - 1];
+  c3.append(PI.h('h4', null, 'Composición del balance'), PI.h('p', null, lastB ? 'Al cierre de ' + lastB + '.' : 'Sin balance publicado.'));
+  const h3 = PI.h('div'); c3.append(h3);
+  charts.append(c1, c2, c3); ch.append(charts); body.append(ch);
+
+  /* Tablas organizadas por bloques */
+  const tables = PI.h('div', 'co-tables');
+  [['Estado de resultados', 'Trimestres calendario, con el signo con que los publica la empresa (los costos suelen ir en negativo).', PI.CO_INCOME, incP],
+   ['Balance', 'Saldos al cierre de cada trimestre.', PI.CO_BALANCE, balP]].forEach(function (sec) {
     const rs = rows.filter((r) => r.section === sec[0]);
-    const box = PI.h('div', 'co-st'); box.append(PI.h('h3', null, sec[0]), PI.h('p', null, sec[1]));
-    if (!rs.length) { box.append(PI.h('p', null, 'Sin líneas publicadas en los reportes cargados.')); card.append(box); return; }
-    const periods = [...new Set(rs.map((r) => r.period))].sort();
-    const lines = [...new Map(rs.map((r) => [r.code, r])).values()].sort((a, b) => +a.order - +b.order);
-    const tb = PI.h('table'); const tr0 = PI.h('tr'); tr0.append(PI.h('th', null, 'Línea')); periods.forEach((p) => tr0.append(PI.h('th', null, p)));
-    const th = PI.h('thead'); th.append(tr0); tb.append(th); const body = PI.h('tbody');
-    lines.forEach(function (l) {
-      const tr = PI.h('tr'); tr.append(PI.h('td', null, l.line));
-      periods.forEach(function (p) {
-        const c = rs.find((r) => r.code === l.code && r.period === p);
-        const td = PI.h('td', null, c ? PI.fmt(+c.value, '') : '—');
-        if (c) { td.title = ['publicado: ' + c.reported, PI.CLASS[c.data_class], c.document && (c.document + (c.page ? ' p.' + c.page : ''))].filter(Boolean).join(' · '); PI.mark(td, 'estados', 'value', { company: name, code: l.code, period: p }); }
-        tr.append(td);
+    const box = PI.h('div', 'co-st'); box.append(PI.h('h3', null, sec[0]), PI.h('p', null, sec[1] + ' En ' + unit + '.'));
+    if (!rs.length) { box.append(PI.h('p', null, 'Sin líneas publicadas en los reportes cargados.')); tables.append(box); return; }
+    const periods = sec[3];
+    const tb = PI.h('table'); const tr0 = PI.h('tr'); tr0.append(PI.h('th', null, ''));
+    periods.forEach((p, i) => tr0.append(PI.h('th', i === periods.length - 1 ? 'co-last' : null, p)));
+    const th = PI.h('thead'); th.append(tr0); tb.append(th); const tbody = PI.h('tbody');
+    sec[2].forEach(function (grp) {
+      const lines = grp[1].map((code) => rs.find((r) => r.code === code)).filter(Boolean);
+      if (!lines.length) return;
+      const g = PI.h('tr', 'co-grp'); const gt = PI.h('td', null, grp[0]); gt.colSpan = periods.length + 1; g.append(gt); tbody.append(g);
+      lines.forEach(function (l) {
+        const tr = PI.h('tr', PI.CO_KEY[l.code] ? 'co-key' : null); tr.append(PI.h('td', null, l.line));
+        periods.forEach(function (p, i) {
+          const cc = rs.find((r) => r.code === l.code && r.period === p);
+          const td = PI.h('td', [cc ? null : 'co-na', i === periods.length - 1 ? 'co-last' : null].filter(Boolean).join(' ') || null, cc ? PI.fmt(+cc.value, '') : '—');
+          if (cc) { td.title = ['publicado: ' + cc.reported, PI.CLASS[cc.data_class], cc.document && (cc.document + (cc.page ? ' p.' + cc.page : ''))].filter(Boolean).join(' · '); PI.mark(td, 'estados', 'value', { company: name, code: l.code, period: p }); }
+          tr.append(td);
+        });
+        tbody.append(tr);
       });
-      body.append(tr);
     });
-    tb.append(body); const sc = PI.h('div', 'bm-scroll'); sc.append(tb); box.append(sc); card.append(box);
+    tb.append(tbody); const sc = PI.h('div', 'bm-scroll'); sc.append(tb); box.append(sc); tables.append(box);
   });
+  body.append(PI.h('div', 'co-sec-title', 'Estados financieros'), tables);
+  body.append(PI.h('p', 'pi-sub', 'Cifras publicadas por la empresa en sus reportes trimestrales. Pasa el cursor sobre una cifra o una barra para ver su detalle; el margen EBITDA y la composición del balance se calculan con esas cifras.'));
+
   wrap.append(card); el.append(wrap);
-  const esc = (ev) => { if (ev.key === 'Escape') { document.removeEventListener('keydown', esc); close(); } }; document.addEventListener('keydown', esc);
+  document.addEventListener('keydown', esc);
+  /* los gráficos se dibujan cuando el modal ya tiene ancho */
+  requestAnimationFrame(function () {
+    PI.coBars(h1, incP, [{ name: 'Ventas', color: brand, values: incP.map((p) => rev.has(p) ? rev.get(p) : null) },
+                         { name: ebName || 'EBITDA', color: accent, values: incP.map((p) => eb.has(p) ? eb.get(p) : null) }],
+      { title: 'Ventas y EBITDA por trimestre', unit: unit, labels: incP.map((p) => margin.has(p) ? PI.fmt(margin.get(p), '%') + '%' : null), labelColor: brand });
+    PI.coBars(h2, incP, [{ name: 'Utilidad neta', color: (v) => v < 0 ? '#ef4444' : brand, values: incP.map((p) => ni.has(p) ? ni.get(p) : null) }],
+      { title: 'Utilidad neta por trimestre', unit: unit, valueLabels: true });
+    const at = series('total_assets').get(lastB), ca = series('current_assets').get(lastB), cl = series('current_liabilities').get(lastB),
+      ncl = series('non_current_liabilities').get(lastB), te = series('total_equity').get(lastB), tl = series('total_liabilities').get(lastB);
+    const stack = [];
+    if (at != null && ca != null) stack.push({ label: 'Activos', parts: [{ name: 'Corrientes', value: ca, color: brand, op: 0.5 }, { name: 'No corrientes', value: at - ca, color: accent }] });
+    const fin = [];
+    if (cl != null) fin.push({ name: 'Pasivo corriente', value: cl, color: '#94a3b8' });
+    if (ncl != null) fin.push({ name: 'Pasivo no corriente', value: ncl, color: '#64748b' });
+    else if (tl != null && cl != null) fin.push({ name: 'Pasivo no corriente', value: tl - cl, color: '#64748b' });
+    if (te != null) fin.push({ name: 'Patrimonio', value: te, color: brand });
+    if (fin.length >= 2) stack.push({ label: 'Pasivos y patrimonio', parts: fin });
+    if (stack.length) {
+      PI.coStack(h3, stack, unit);
+      const lg = PI.h('div', 'co-legend'); const seen = {};
+      stack.forEach((r) => r.parts.forEach((q) => { if (seen[q.name]) return; seen[q.name] = 1; const sp = PI.h('span'); const i = PI.h('i'); i.style.background = q.color; i.style.opacity = q.op || 1; sp.append(i, q.name); lg.append(sp); }));
+      h3.append(lg);
+    } else h3.append(PI.h('p', null, 'Faltan líneas del balance para armar el gráfico.'));
+  });
 });
 </script>
 <script src="secciones.js"></script>
