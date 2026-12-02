@@ -220,6 +220,32 @@
 .pi .ov-tile:hover { background: var(--review-tile-h); }
 .ov-tile > span { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ov-tile strong { font-variant-numeric: tabular-nums; }
+.ov-grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.ov-grid3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+@media (min-width: 900px) { .ov-grid2 { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } .ov-grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ov-viz { padding: 22px 24px 20px; min-width: 0; }
+.ov-viz-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.ov-viz-head h3 { font-size: 16px; font-weight: 600; }
+.ov-viz-head p { font-size: 12px; color: var(--muted); margin-top: 3px; max-width: 46ch; }
+.ov-viz-body { position: relative; min-height: 120px; }
+.ov-viz-body svg { display: block; width: 100%; }
+.ov-leg { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 11.5px; color: var(--muted); margin-top: 8px; }
+.ov-leg i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.ov-ctiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap: 12px; }
+.pi .ov-ctile { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; width: 100%; height: auto; white-space: normal; font: inherit; color: inherit; border: 1px solid var(--line); border-radius: 18px; padding: 14px; cursor: pointer; text-align: left; background: var(--surface); transition: transform .2s, box-shadow .2s, border-color .2s; position: relative; overflow: hidden; }
+.ov-ctile:hover, .ov-ctile:focus-visible { transform: translateY(-2px); box-shadow: var(--card-shadow-h); border-color: color-mix(in srgb, var(--ctile) 45%, var(--line)); outline: none; }
+.ov-ctile::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--ctile); }
+.pi .ov-ctile-top { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ov-ctile .co-chg { white-space: nowrap; }
+.ov-ctile-logo { height: 30px; max-width: 96px; object-fit: contain; border-radius: 7px; padding: 3px 6px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.06); }
+.ov-ctile-name { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.ov-ctile-val { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.ov-ctile-val small { font-size: 11px; color: var(--muted); font-weight: 500; margin-left: 3px; }
+.pi .ov-ctile-foot { width: 100%; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+.ov-ctile svg { display: block; width: 100%; height: 38px; margin-top: 6px; }
+.ov-tip { position: fixed; z-index: 60; pointer-events: none; background: #0f1a12; color: #f1f5f0; border: 1px solid rgb(255 255 255 / .14); border-radius: 12px; padding: 8px 10px; font-size: 12px; line-height: 1.4; box-shadow: 0 14px 30px -12px rgb(0 0 0 / .5); font-family: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif; max-width: 240px; }
+.ov-tip[hidden] { display: none; }
+.ov-tip b { font-weight: 650; }
 .ov-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
 .ov-card { display: flex; flex-direction: column; padding: 24px; }
 .ov-list { display: flex; flex-direction: column; gap: 20px; min-height: 120px; }
@@ -766,27 +792,39 @@
             <p class="ov-note">Suma de las empresas con datos en el trimestre; cada una define sus ventas según su reporte.</p>
           </div>
         </div>
-        <div class="ov-cards pi-stagger">
-          <div class="pi-card pi-card-hover ov-card" id="card-revenue">
-            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span><div><div class="pi-ct-title">Ventas</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="revenue">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="revenue">Comparar</button></div>
-            <ul class="ov-list" data-draw="ov-list" data-metric="revenue" data-source="valores empresas"></ul>
+        <div class="ov-grid2">
+          <div class="pi-card ov-viz" id="mapa-industria">
+            <div class="ov-viz-head"><div><h3>Mapa de la industria</h3><p data-draw="ov-scatter-hint">Ventas y margen EBITDA de los últimos 12 meses (LTM). El tamaño de cada burbuja es su EBITDA.</p></div>
+              <button class="pi-btn pi-btn-ghost pi-btn-sm" data-goto="table">Ver tabla</button></div>
+            <div class="ov-viz-body" data-draw="ov-scatter" data-source="tabla empresas"></div>
           </div>
-          <div class="pi-card pi-card-hover ov-card" id="card-adjusted-ebitda">
-            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span><div><div class="pi-ct-title">EBITDA ajustado</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="adjusted_ebitda">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="adjusted_ebitda">Comparar</button></div>
-            <ul class="ov-list" data-draw="ov-list" data-metric="adjusted_ebitda" data-source="valores empresas"></ul>
+          <div class="pi-card ov-viz" id="ventas-trimestre">
+            <div class="ov-viz-head"><div><h3>Ventas por trimestre</h3><p>Suma de las ventas de cada empresa, en USD millones. Solo empresas con dato en los cinco trimestres.</p></div>
+              <button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="revenue">Comparar</button></div>
+            <div class="ov-viz-body" data-draw="ov-stack" data-source="valores empresas"></div>
           </div>
-          <div class="pi-card pi-card-hover ov-card" id="card-margin">
-            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><div><div class="pi-ct-title">Margen EBITDA ajustado</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="adjusted_ebitda_margin">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="adjusted_ebitda_margin">Comparar</button></div>
-            <ul class="ov-list" data-draw="ov-list" data-metric="adjusted_ebitda_margin" data-source="valores empresas"></ul>
+        </div>
+        <div class="ov-grid3">
+          <div class="pi-card ov-viz">
+            <div class="ov-viz-head"><div><h3>Margen EBITDA ajustado</h3><p data-draw="ov-hint" data-metric="adjusted_ebitda_margin">—</p></div>
+              <button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="adjusted_ebitda_margin">Comparar</button></div>
+            <div class="ov-viz-body" data-draw="ov-bars" data-metric="adjusted_ebitda_margin" data-source="valores empresas"></div>
           </div>
-          <div class="pi-card pi-card-hover ov-card" id="card-debt">
-            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg></span><div><div class="pi-ct-title">Deuda financiera neta</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="net_financial_debt">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="net_financial_debt">Comparar</button></div>
-            <ul class="ov-list" data-draw="ov-list" data-metric="net_financial_debt" data-source="valores empresas"></ul>
+          <div class="pi-card ov-viz">
+            <div class="ov-viz-head"><div><h3>Crecimiento de ventas</h3><p>Variación interanual del trimestre, en moneda de reporte.</p></div>
+              <button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="revenue">Comparar</button></div>
+            <div class="ov-viz-body" data-draw="ov-bars" data-metric="revenue" data-mode="yoy" data-source="valores empresas"></div>
           </div>
-          <div class="pi-card pi-card-hover ov-card" id="card-leverage">
-            <div class="pi-ct"><span class="pi-ct-ic"><svg class="ic " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/></svg></span><div><div class="pi-ct-title">Deuda neta / EBITDA (LTM)</div><div class="pi-ct-hint" data-draw="ov-hint" data-metric="net_debt_to_ebitda">—</div></div><button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="net_debt_to_ebitda">Comparar</button></div>
-            <ul class="ov-list" data-draw="ov-list" data-metric="net_debt_to_ebitda" data-source="valores empresas"></ul>
+          <div class="pi-card ov-viz">
+            <div class="ov-viz-head"><div><h3>Apalancamiento</h3><p data-draw="ov-hint" data-metric="net_debt_to_ebitda">—</p></div>
+              <button class="pi-btn pi-btn-ghost pi-btn-sm" data-compare="net_debt_to_ebitda">Comparar</button></div>
+            <div class="ov-viz-body" data-draw="ov-bars" data-metric="net_debt_to_ebitda" data-ref="3" data-source="valores empresas"></div>
           </div>
+        </div>
+        <div class="pi-card ov-viz" id="empresas-resumen">
+          <div class="ov-viz-head"><div><h3>Empresas</h3><p>Ventas del último trimestre (USD millones), evolución de cinco trimestres y margen EBITDA ajustado. Haz clic en una empresa para ver su ficha.</p></div>
+            <button class="pi-btn pi-btn-ghost pi-btn-sm" data-goto="companies">Ver todas</button></div>
+          <div class="ov-ctiles" data-draw="ov-tiles" data-source="valores empresas"></div>
         </div>
         <details class="pi-card ov-warns" id="advertencias" data-ov-warns>
           <summary><svg class="ic chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg> <span data-draw="ov-warn-n">—</span> advertencias sobre los datos (p. ej. tipos de cambio faltantes)</summary>
@@ -1290,6 +1328,169 @@ dash.draw('ov-list', function (el) {
 });
 dash.draw('ov-warn-n', function (el) { const w = PI.ovWarnings(); el.textContent = w ? String(w.length) : '—'; });
 dash.draw('ov-warn-list', function (el) { el.replaceChildren(); (PI.ovWarnings() || []).forEach((t) => el.append(PI.h('li', null, t))); });
+
+/* ---------- Overview: gráficos ---------- */
+PI.ovTip = function (ev, html) {
+  let t = document.querySelector('.ov-tip');
+  if (!t) { t = PI.h('div', 'ov-tip'); t.hidden = true; document.body.append(t); }
+  if (!html) { t.hidden = true; return; }
+  t.innerHTML = html; t.hidden = false;
+  const w = t.offsetWidth, h = t.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY - h - 10;
+  if (x + w > window.innerWidth - 8) x = ev.clientX - w - 14;
+  if (y < 8) y = ev.clientY + 16;
+  t.style.left = x + 'px'; t.style.top = y + 'px';
+};
+window.addEventListener('scroll', () => PI.ovTip(null, null), true);
+PI.esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+PI.ovOpen = function (company) { PI.co = { open: company }; PI.go('companies'); dash.draw('co-modal'); };
+PI.ovW = (el, min) => Math.max(min || 260, el.clientWidth || 520);
+
+/* Mapa de la industria: ventas LTM (x, escala log) vs margen EBITDA LTM (y); tamaño = EBITDA LTM */
+dash.draw('ov-scatter', function (el) {
+  el.replaceChildren();
+  const d = dash.data('tabla'); if (d.status !== 'ok' || !PI.emps()) return;
+  const q = d3.max(d.data, (r) => r.quarter);
+  const get = (k, c) => { const r = d.data.find((x) => x.quarter === q && x.key === k && x.company === c); return r && r.value !== '' ? +r.value : null; };
+  const pts = PI.emps().map((e) => ({ c: e.company, x: get('ltm_revenue', e.company), y: get('ltm_ebitda_margin', e.company), r: get('ltm_ebitda', e.company) }))
+    .filter((p) => p.x > 0 && p.y != null);
+  if (!pts.length) { el.append(PI.h('p', 'pi-sub', 'Sin datos LTM.')); return; }
+  const W = PI.ovW(el, 300), H = 320, m = { t: 14, r: 18, b: 34, l: 44 };
+  const x = d3.scaleLog().domain([d3.min(pts, (p) => p.x) * 0.75, d3.max(pts, (p) => p.x) * 1.3]).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain(PI.tight(pts.map((p) => p.y))).nice(5).range([H - m.b, m.t]);
+  const rs = d3.scaleSqrt().domain([0, d3.max(pts, (p) => Math.abs(p.r || 0)) || 1]).range([5, 26]);
+  const svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Ventas LTM frente a margen EBITDA LTM por empresa');
+  y.ticks(5).forEach((t) => {
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--grid)').attr('stroke-dasharray', '3 3');
+    svg.append('text').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '10.5px').style('fill', 'var(--muted)').text(PI.fmt(t, '%') + '%');
+  });
+  [1000, 2000, 5000, 10000, 20000, 50000].filter((t) => t >= x.domain()[0] && t <= x.domain()[1]).forEach((t) => {
+    svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--grid)').attr('stroke-dasharray', '3 3');
+    svg.append('text').attr('x', x(t)).attr('y', H - m.b + 16).attr('text-anchor', 'middle').style('font-size', '10.5px').style('fill', 'var(--muted)').text(PI.int(t / 1000) + ' mil');
+  });
+  svg.append('text').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').style('font-size', '10.5px').style('fill', 'var(--muted)').text('Ventas LTM, USD millones (escala logarítmica) →');
+  svg.append('text').attr('x', m.l).attr('y', m.t - 2).style('font-size', '10.5px').style('fill', 'var(--muted)').text('↑ Margen EBITDA LTM');
+  const boxes = [];
+  const hit = (b) => boxes.some((o) => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+  pts.sort((a, b) => Math.abs(b.r || 0) - Math.abs(a.r || 0)).forEach(function (p) {
+    const g = svg.append('g').style('cursor', 'pointer');
+    const cx = x(p.x), cy = y(p.y), rr = rs(Math.abs(p.r || 0));
+    g.append('circle').attr('cx', cx).attr('cy', cy).attr('r', rr).style('fill', PI.color(p.c)).style('fill-opacity', 0.78).style('stroke', 'var(--surface)').style('stroke-width', 1.5);
+    /* etiqueta: arriba, abajo, a la derecha o a la izquierda de la burbuja, la primera que no choque con otra */
+    const tw = p.c.length * 5.9 + 4, th = 12;
+    const opts = [[cx - tw / 2, cy - rr - 4 - th, 'middle', cx, cy - rr - 4], [cx - tw / 2, cy + rr + 2, 'middle', cx, cy + rr + 12],
+                  [cx + rr + 4, cy - th / 2, 'start', cx + rr + 4, cy + 4], [cx - rr - 4 - tw, cy - th / 2, 'end', cx - rr - 4, cy + 4]];
+    const o = opts.find((q) => !hit({ x: q[0], y: q[1], w: tw, h: th }) && q[0] >= 0 && q[0] + tw <= W);  /* si no cabe, solo en el recuadro */
+    if (o) boxes.push({ x: o[0], y: o[1], w: tw, h: th });
+    if (o) g.append('text').attr('x', o[3]).attr('y', o[4]).attr('text-anchor', o[2]).style('font-size', '10.5px').style('font-weight', 600).style('fill', 'var(--text2)').text(p.c);
+    const html = '<b>' + PI.esc(p.c) + '</b><br>Ventas LTM: ' + PI.fmt(p.x, '') + ' USD m<br>Margen EBITDA LTM: ' + PI.fmt(p.y, '%') + '%' + (p.r != null ? '<br>EBITDA LTM: ' + PI.fmt(p.r, '') + ' USD m' : '') + '<br><span style="opacity:.7">' + q + ' · clic para ver la ficha</span>';
+    g.on('mousemove', (ev) => PI.ovTip(ev, html)).on('mouseleave', () => PI.ovTip(null, null)).on('click', () => { PI.ovTip(null, null); PI.ovOpen(p.c); });
+  });
+});
+
+/* Ventas por trimestre: columnas apiladas por empresa (solo empresas con los cinco trimestres) */
+dash.draw('ov-stack', function (el) {
+  el.replaceChildren();
+  const v = PI.vals(), emps = PI.emps(); if (!v || !emps) return;
+  const L = PI.latest(); const qs = PI.quarters(PI.shiftQ(L, -4), L);
+  const rev = v.filter((r) => r.metric === 'revenue' && qs.indexOf(r.period) >= 0);
+  const comps = emps.map((e) => e.company).filter((c) => qs.every((q) => rev.some((r) => r.company === c && r.period === q)));
+  if (!comps.length) { el.append(PI.h('p', 'pi-sub', 'Sin datos suficientes.')); return; }
+  const val = (c, q) => (rev.find((r) => r.company === c && r.period === q) || {}).value || 0;
+  const order = comps.slice().sort((a, b) => val(b, L) - val(a, L));
+  const W = PI.ovW(el, 280), H = 290, m = { t: 22, r: 6, b: 26, l: 46 };
+  const totals = qs.map((q) => d3.sum(order, (c) => val(c, q)));
+  const y = d3.scaleLinear().domain([0, d3.max(totals) * 1.08]).nice(4).range([H - m.b, m.t]);
+  const x = d3.scaleBand().domain(qs).range([m.l, W - m.r]).padding(0.32);
+  const svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Ventas por trimestre apiladas por empresa');
+  y.ticks(4).forEach((t) => {
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--grid)').attr('stroke-dasharray', t ? '3 3' : null);
+    svg.append('text').attr('x', m.l - 6).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '10.5px').style('fill', 'var(--muted)').text(PI.int(t / 1000) + ' mil');
+  });
+  qs.forEach(function (q, i) {
+    let acc = 0;
+    order.slice().reverse().forEach(function (c) {
+      const v0 = val(c, q); const y1 = y(acc + v0), y0 = y(acc); acc += v0;
+      svg.append('rect').attr('x', x(q)).attr('width', x.bandwidth()).attr('y', y1).attr('height', Math.max(0, y0 - y1 - 1)).style('fill', PI.color(c)).style('fill-opacity', 0.88)
+        .on('mousemove', (ev) => PI.ovTip(ev, '<b>' + PI.esc(c) + '</b> · ' + q + '<br>' + PI.fmt(v0, '') + ' USD m (' + PI.fmt(100 * v0 / totals[i], '%') + '% del total)'))
+        .on('mouseleave', () => PI.ovTip(null, null));
+    });
+    svg.append('text').attr('x', x(q) + x.bandwidth() / 2).attr('y', y(totals[i]) - 6).attr('text-anchor', 'middle').style('font-size', '11px').style('font-weight', 650).style('fill', 'var(--text2)').text(PI.fmt(totals[i], ''));
+    svg.append('text').attr('x', x(q) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').style('font-size', '10.5px').style('fill', 'var(--muted)').text(q);
+  });
+  const leg = PI.h('div', 'ov-leg'); order.forEach((c) => { const sp = PI.h('span'); sp.append(PI.dot(PI.color(c)), c); leg.append(sp); });
+  el.append(leg);
+  const miss = emps.length - comps.length;
+  if (miss) el.append(PI.h('p', 'ov-note', miss + ' empresa(s) sin dato en alguno de los trimestres no se incluyen para que la suma sea comparable.'));
+});
+
+/* Rankings en barras horizontales: valor del último trimestre o variación interanual */
+dash.draw('ov-bars', function (el) {
+  el.replaceChildren();
+  const v = PI.vals(), inds = PI.inds(); if (!v || !inds) return;
+  const L = PI.latest(); const metric = el.dataset.metric, yoy = el.dataset.mode === 'yoy', ref = el.dataset.ref ? +el.dataset.ref : null;
+  const ind = inds.get(metric); if (!ind) return;
+  const rows = v.filter((r) => r.metric === metric && r.period === L && (yoy ? r.yoy != null : true))
+    .map((r) => ({ c: r.company, v: yoy ? r.yoy : r.value, calc: r.data_class === 'calculated' })).sort((a, b) => b.v - a.v);
+  if (!rows.length) { el.append(PI.h('p', 'pi-sub', 'Sin datos para ' + L)); return; }
+  const unit = yoy ? '%' : ind.unit;
+  const fmt = (x) => (unit === '%' ? PI.fmt(x, '%') + '%' : unit === 'x' ? PI.fmt(x, '%') + 'x' : PI.fmt(x, ''));
+  const rowH = 24, W = PI.ovW(el, 240), lw = 112, H = rows.length * rowH + 22;
+  const lo = Math.min(0, d3.min(rows, (r) => r.v)), hi = Math.max(0, d3.max(rows, (r) => r.v), ref || 0);
+  const x = d3.scaleLinear().domain([lo, hi]).nice(4).range([lw, W - 44]);
+  const svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', (yoy ? 'Crecimiento interanual de ' : '') + ind.name + ' por empresa');
+  rows.forEach(function (r, i) {
+    const y0 = i * rowH + 4;
+    const col = yoy ? (r.v >= 0 ? '#16a34a' : '#dc2626') : (ref != null && r.v > ref ? '#dc2626' : PI.color(r.c));
+    svg.append('text').attr('x', lw - 8).attr('y', y0 + rowH / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').style('font-size', '11.5px').style('fill', 'var(--text2)').text(r.c);
+    svg.append('rect').attr('x', Math.min(x(0), x(r.v))).attr('y', y0 + 3).attr('width', Math.max(2, Math.abs(x(r.v) - x(0)))).attr('height', rowH - 10).attr('rx', 5)
+      .style('fill', col).style('fill-opacity', 0.85)
+      .on('mousemove', (ev) => PI.ovTip(ev, '<b>' + PI.esc(r.c) + '</b><br>' + (yoy ? 'Variación interanual' : ind.name) + ': ' + fmt(r.v) + '<br><span style="opacity:.7">' + L + (r.calc ? ' · calculado' : '') + '</span>'))
+      .on('mouseleave', () => PI.ovTip(null, null));
+    svg.append('text').attr('x', r.v >= 0 ? x(r.v) + 5 : x(0) + 5).attr('y', y0 + rowH / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'start')
+      .style('font-size', '11px').style('font-weight', 600).style('fill', 'var(--text2)').text((yoy && r.v > 0 ? '+' : '') + fmt(r.v));
+  });
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 2).attr('y2', H - 18).style('stroke', 'var(--muted)').style('stroke-opacity', 0.5);
+  if (ref != null) {
+    svg.append('line').attr('x1', x(ref)).attr('x2', x(ref)).attr('y1', 2).attr('y2', H - 18).style('stroke', '#dc2626').attr('stroke-dasharray', '4 3');
+    svg.append('text').attr('x', x(ref)).attr('y', H - 4).attr('text-anchor', 'middle').style('font-size', '10.5px').style('fill', '#dc2626').text('referencia ' + fmt(ref));
+  }
+});
+
+/* Mosaico de empresas: logo, ventas del último trimestre, curva de cinco trimestres y margen */
+dash.draw('ov-tiles', function (el) {
+  el.replaceChildren();
+  const v = PI.vals(), emps = PI.emps(); if (!v || !emps) return;
+  const L = PI.latest(); const qs = PI.quarters(PI.shiftQ(L, -4), L);
+  emps.map((e) => ({ e: e, rev: (v.find((r) => r.metric === 'revenue' && r.company === e.company && r.period === L) || {}).value }))
+    .sort((a, b) => (b.rev || 0) - (a.rev || 0)).forEach(function (o) {
+      const e = o.e;
+      const tile = PI.h('button', 'ov-ctile'); tile.type = 'button'; tile.style.setProperty('--ctile', PI.coTone(e.marca || e.color));
+      tile.setAttribute('aria-label', 'Ver ficha de ' + e.company);
+      const top = PI.h('div', 'ov-ctile-top');
+      if (e.logo) { const im = PI.h('img', 'ov-ctile-logo'); im.src = 'logos/' + e.logo; im.alt = ''; im.loading = 'lazy'; if (e.logo_bg === 'marca') im.style.background = e.logo_fondo || e.color; top.append(im); }
+      const yo = (v.find((r) => r.metric === 'revenue' && r.company === e.company && r.period === L) || {}).yoy;
+      if (yo != null) { const ch = PI.h('span', 'co-chg ' + (yo >= 0 ? 'up' : 'down'), (yo >= 0 ? '▲ +' : '▼ −') + PI.fmt(Math.abs(yo), '%') + '% a/a'); top.append(ch); }
+      tile.append(top, PI.h('div', 'ov-ctile-name', e.company));
+      const val = PI.h('div', 'ov-ctile-val', o.rev != null ? PI.fmt(o.rev, '') : '—'); if (o.rev != null) val.append(PI.h('small', null, 'USD m · ' + L)); tile.append(val);
+      const pts = qs.map((q) => (v.find((r) => r.metric === 'revenue' && r.company === e.company && r.period === q) || {}).value).map((x) => (x == null ? null : x));
+      const ok = pts.filter((x) => x != null);
+      if (ok.length >= 2) {
+        const W = 200, H = 38; const xs = d3.scalePoint().domain(qs).range([2, W - 2]); const ys = d3.scaleLinear().domain(PI.tight(ok)).range([H - 3, 3]);
+        const svg = d3.select(tile).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('preserveAspectRatio', 'none').attr('aria-hidden', 'true');
+        const ln = d3.line().defined((d) => d[1] != null).x((d) => xs(d[0])).y((d) => ys(d[1])).curve(d3.curveMonotoneX);
+        const area = d3.area().defined((d) => d[1] != null).x((d) => xs(d[0])).y0(H).y1((d) => ys(d[1])).curve(d3.curveMonotoneX);
+        const data = qs.map((q, i) => [q, pts[i]]);
+        svg.append('path').attr('d', area(data)).style('fill', 'var(--ctile)').style('fill-opacity', 0.12);
+        svg.append('path').attr('d', ln(data)).style('fill', 'none').style('stroke', 'var(--ctile)').style('stroke-width', 2).attr('vector-effect', 'non-scaling-stroke');
+      }
+      const mg = (v.find((r) => r.metric === 'adjusted_ebitda_margin' && r.company === e.company && r.period === L) || {}).value;
+      const foot = PI.h('div', 'ov-ctile-foot'); foot.append(PI.h('span', null, qs[0] + ' → ' + L), PI.h('span', null, mg != null ? 'Margen ' + PI.fmt(mg, '%') + '%' : ''));
+      tile.append(foot);
+      tile.addEventListener('click', () => PI.ovOpen(e.company));
+      el.append(tile);
+    });
+});
 
 /* ---------- Benchmarking ---------- */
 dash.draw('bm-metric', function (sel) {
