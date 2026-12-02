@@ -356,7 +356,7 @@ PI.asLine = function (b) {
     const W = Math.max(260, host.clientWidth || 600), H = 240, top = 10, bottom = 26, right = 12;
     const all = b.series.flatMap((s) => s.values).filter((v) => v != null);
     if (!all.length) return;
-    const y = d3.scaleLinear().domain([Math.min(0, d3.min(all)), d3.max(all)]).nice().range([H - bottom, top]);
+    const y = d3.scaleLinear().domain(PI.tight(all)).nice(5).range([H - bottom, top]);
     const left = 56;
     const x = d3.scalePoint().domain(b.periods).range([left, W - right]).padding(0.3);
     const svg = d3.select(host).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', b.title);

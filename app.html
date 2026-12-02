@@ -986,6 +986,11 @@
   };
   PI.OV_METRICS = ['revenue', 'adjusted_ebitda', 'adjusted_ebitda_margin', 'net_financial_debt', 'net_debt_to_ebitda'];
   PI.num = (x) => (x === '' || x == null) ? null : +x;
+  /* Rango del eje vertical de los gráficos de líneas: mínimo y máximo de los datos con 8% de margen */
+  PI.tight = function (vals) {
+    const lo = d3.min(vals), hi = d3.max(vals); const span = (hi - lo) || Math.abs(hi) * 0.1 || 1;
+    return [lo - span * 0.08, hi + span * 0.08];
+  };
   PI.status = (ids) => {
     const st = ids.map((id) => dash.data(id).status);
     if (st.some((s) => s === 'error')) return 'error';
@@ -1325,7 +1330,7 @@ dash.draw('bm-trend', function (el) {
   const unit = b.unit;
   const all = b.series.reduce((a, x) => a.concat(x.points.map((p) => p.shown)), []).filter((v) => v != null);
   if (!all.length) return;
-  const y = d3.scaleLinear().domain([Math.min(0, d3.min(all)), Math.max(0, d3.max(all))]).nice(5);
+  const y = d3.scaleLinear().domain(PI.tight(all)).nice(5);  /* eje ajustado a los datos (no parte en cero) */
   const m = { t: 8, r: 16, b: 28, l: 64 };
   y.range([H - m.b, m.t]);
   const x = d3.scalePoint().domain(b.periods).range([m.l + 6, W - m.r - 6]).padding(0.15);
