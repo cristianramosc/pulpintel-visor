@@ -1061,6 +1061,25 @@ id,company,segment,metric,calendar
 2402,Smurfit Westrock,,adjusted_ebitda,2025Q2
 2404,Smurfit Westrock,,net_income,2025Q2
 2406,Smurfit Westrock,,capex,2025Q2
+2413,ARAUCO,,revenue,2025Q2
+2415,ARAUCO,,adjusted_ebitda,2025Q2
+2417,ARAUCO,,capex,2025Q2
+2419,ARAUCO,,net_financial_debt,2025Q2
+2421,ARAUCO,,total_assets,2025Q2
+2423,ARAUCO,,cost_of_sales,2025Q2
+2425,ARAUCO,,gross_profit,2025Q2
+2427,ARAUCO,,profit_before_tax,2025Q2
+2429,ARAUCO,,income_tax,2025Q2
+2431,ARAUCO,,net_income,2025Q2
+2433,ARAUCO,,cash,2025Q2
+2435,ARAUCO,,current_assets,2025Q2
+2437,ARAUCO,,current_liabilities,2025Q2
+2439,ARAUCO,,non_current_liabilities,2025Q2
+2441,Navigator,,revenue,2025Q2
+2443,Navigator,,ebitda,2025Q2
+2445,Navigator,,net_income,2025Q2
+2447,Navigator,,capex,2025Q2
+2449,Navigator,,free_cash_flow,2025Q2
 350,Suzano,,revenue,2025Q1
 370,Suzano,,adjusted_ebitda_margin,2025Q1
 396,Suzano,Pulp,revenue,2025Q1
@@ -1413,6 +1432,25 @@ id,company,segment,metric,calendar
 2306,UPM,UPM Energy,comparable_ebitda,2024Q2
 2310,UPM,UPM Adhesive Materials,comparable_ebitda,2024Q2
 2314,UPM,,pulp_sales,2024Q2
+2414,ARAUCO,,revenue,2024Q2
+2416,ARAUCO,,adjusted_ebitda,2024Q2
+2418,ARAUCO,,capex,2024Q2
+2420,ARAUCO,,net_financial_debt,2024Q2
+2422,ARAUCO,,total_assets,2024Q2
+2424,ARAUCO,,cost_of_sales,2024Q2
+2426,ARAUCO,,gross_profit,2024Q2
+2428,ARAUCO,,profit_before_tax,2024Q2
+2430,ARAUCO,,income_tax,2024Q2
+2432,ARAUCO,,net_income,2024Q2
+2434,ARAUCO,,cash,2024Q2
+2436,ARAUCO,,current_assets,2024Q2
+2438,ARAUCO,,current_liabilities,2024Q2
+2440,ARAUCO,,non_current_liabilities,2024Q2
+2442,Navigator,,revenue,2024Q2
+2444,Navigator,,ebitda,2024Q2
+2446,Navigator,,net_income,2024Q2
+2448,Navigator,,capex,2024Q2
+2450,Navigator,,free_cash_flow,2024Q2
 346,Suzano,,revenue,2024Q1
 366,Suzano,,adjusted_ebitda_margin,2024Q1
 392,Suzano,Pulp,revenue,2024Q1

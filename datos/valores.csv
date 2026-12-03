@@ -7,12 +7,14 @@ revenue,CMPC,2025Q4,2025Q4,1891.0,1891.0,USD,,official_reported,CMPC — Investo
 revenue,CMPC,2026Q1,2026Q1,1817.0,1817.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,-3.91,0.22
 revenue,CMPC,2026Q2,2026Q2,1916.0,1916.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,5.45,0.47
 revenue,CMPC,2026Q3,2026Q3,1932.0,1932.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,0.84,3.59
+revenue,ARAUCO,2024Q2,2024Q2,1534.4,1534.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,,
 revenue,ARAUCO,2024Q4,2024Q4,1661.6,1661.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,,
 revenue,ARAUCO,2025Q1,2025Q1,1531.5,1531.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-7.83,
-revenue,ARAUCO,2025Q3,2025Q3,1509.5,1509.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+revenue,ARAUCO,2025Q2,2025Q2,1524.7,1524.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,-0.44,-0.63
+revenue,ARAUCO,2025Q3,2025Q3,1509.5,1509.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-1.0,
 revenue,ARAUCO,2025Q4,2025Q4,1518.6,1518.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,0.6,-8.61
 revenue,ARAUCO,2026Q1,2026Q1,1482.7,1482.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-2.36,-3.19
-revenue,ARAUCO,2026Q2,2026Q2,1598.6,1598.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,7.82,
+revenue,ARAUCO,2026Q2,2026Q2,1598.6,1598.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,7.82,4.85
 revenue,ARAUCO,2026Q3,2026Q3,1599.7,1599.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,0.07,5.98
 revenue,Suzano,2019Q1,2019Q1,1512.3127,5698.999,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 revenue,Suzano,2019Q2,2019Q2,1699.3656,6665.082,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,16.95,
@@ -124,10 +126,11 @@ revenue,Smurfit Westrock,2026Q1,2026Q1,7712.0,7712.0,USD,,official_reported,Smur
 revenue,Smurfit Westrock,2026Q2,2026Q2,8031.0,8031.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",1,4.14,1.15
 revenue,Smurfit Westrock,2026Q3,2026Q3,8161.0,8161.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",1,1.62,1.97
 revenue,Navigator,2025Q1,2025Q1,557.0043,529.3,EUR,0.950262,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,1.85,
-revenue,Navigator,2025Q3,2025Q3,549.2343,470.2,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+revenue,Navigator,2025Q2,2025Q2,555.337,489.8,EUR,0.881987,official_reported,Navigator — Investors,Navigator — First Half Results 2025,5,-7.46,-7.43
+revenue,Navigator,2025Q3,2025Q3,549.2343,470.2,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-4.0,
 revenue,Navigator,2025Q4,2025Q4,559.0219,480.5,EUR,0.859537,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,2.19,-7.54
 revenue,Navigator,2026Q1,2026Q1,499.4675,426.8,EUR,0.85451,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-11.18,-19.37
-revenue,Navigator,2026Q2,2026Q2,513.8784,441.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,3.54,
+revenue,Navigator,2026Q2,2026Q2,513.8784,441.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,3.54,-9.78
 revenue,Navigator,2026Q3,2026Q3,534.6498,464.7,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,5.16,-1.17
 revenue,Metsä Group,2025Q1,2025Q1,1728.0497,1642.1,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim Report January–March 2026,4,11.37,
 revenue,Metsä Group,2025Q2,2025Q2,1617.3708,1426.5,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Half-year Financial Report January–June 2026,4,-13.13,
@@ -164,10 +167,11 @@ ebitda,Metsä Board,2026Q1,2026Q1,15.0964,12.9,EUR,0.85451,official_reported,Met
 ebitda,Metsä Board,2026Q2,2026Q2,31.2816,26.9,EUR,0.859931,official_reported,Metsä Board — Investors,Metsä Board — Half-year financial report January–June 2026,4,108.53,278.87
 ebitda,Metsä Board,2026Q3,2026Q3,29.4535,25.6,EUR,0.869167,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,-4.83,247.13
 ebitda,Navigator,2025Q1,2025Q1,121.6507,115.6,EUR,0.950262,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,0.09,
-ebitda,Navigator,2025Q3,2025Q3,98.0025,83.9,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda,Navigator,2025Q2,2025Q2,114.2874,100.8,EUR,0.881987,official_reported,Navigator — Investors,Navigator — First Half Results 2025,5,-12.8,-38.98
+ebitda,Navigator,2025Q3,2025Q3,98.0025,83.9,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-16.77,
 ebitda,Navigator,2025Q4,2025Q4,87.838,75.5,EUR,0.859537,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,-10.01,-34.63
 ebitda,Navigator,2026Q1,2026Q1,75.8329,64.8,EUR,0.85451,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-14.17,-43.94
-ebitda,Navigator,2026Q2,2026Q2,91.2864,78.5,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,21.14,
+ebitda,Navigator,2026Q2,2026Q2,91.2864,78.5,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,21.14,-22.12
 ebitda,Navigator,2026Q3,2026Q3,79.2713,68.9,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-12.23,-17.88
 ebitda,Metsä Group,2025Q1,2025Q1,199.4187,189.5,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim Report January–March 2026,4,16.98,
 ebitda,Metsä Group,2025Q2,2025Q2,68.1416,60.1,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Half-year Financial Report January–June 2026,4,-68.28,
@@ -184,12 +188,14 @@ adjusted_ebitda,CMPC,2025Q4,2025Q4,262.0,262.0,USD,,official_reported,CMPC — I
 adjusted_ebitda,CMPC,2026Q1,2026Q1,255.0,255.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,-2.67,-8.27
 adjusted_ebitda,CMPC,2026Q2,2026Q2,270.0,270.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,5.88,-18.67
 adjusted_ebitda,CMPC,2026Q3,2026Q3,252.0,252.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,-6.67,-3.08
+adjusted_ebitda,ARAUCO,2024Q2,2024Q2,414.2,414.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,,
 adjusted_ebitda,ARAUCO,2024Q4,2024Q4,406.5,406.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,,
 adjusted_ebitda,ARAUCO,2025Q1,2025Q1,348.3,348.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-14.32,
-adjusted_ebitda,ARAUCO,2025Q3,2025Q3,281.4,281.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda,ARAUCO,2025Q2,2025Q2,383.1,383.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,9.99,-7.51
+adjusted_ebitda,ARAUCO,2025Q3,2025Q3,281.4,281.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-26.55,
 adjusted_ebitda,ARAUCO,2025Q4,2025Q4,318.6,318.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,13.22,-21.62
 adjusted_ebitda,ARAUCO,2026Q1,2026Q1,247.0,247.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-22.47,-29.08
-adjusted_ebitda,ARAUCO,2026Q2,2026Q2,420.4,420.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,70.2,
+adjusted_ebitda,ARAUCO,2026Q2,2026Q2,420.4,420.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,70.2,9.74
 adjusted_ebitda,ARAUCO,2026Q3,2026Q3,317.7,317.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-24.43,12.9
 adjusted_ebitda,Suzano,2019Q1,2019Q1,732.7354,2761.24,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 adjusted_ebitda,Suzano,2019Q2,2019Q2,790.5257,3100.521,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,12.29,
@@ -330,12 +336,14 @@ ebitda_margin,Metsä Board,2025Q4,2025Q4,-9.5044,-9.5044,,,calculated,Calculado:
 ebitda_margin,Metsä Board,2026Q1,2026Q1,3.2766,3.2766,,,calculated,Calculado: EBITDA reportado / Ventas,,,12.78,-5.83
 ebitda_margin,Metsä Board,2026Q2,2026Q2,6.2283,6.2283,,,calculated,Calculado: EBITDA reportado / Ventas,,,2.95,4.69
 ebitda_margin,Metsä Board,2026Q3,2026Q3,6.4,6.4,,,official_reported,Metsä Board — Investors,Metsä Board — Interim report January–September 2026,4,0.17,10.4
+ebitda_margin,Navigator,2024Q2,2024Q2,31.2228,31.2228,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
 ebitda_margin,Navigator,2024Q4,2024Q4,22.2244,22.2244,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
 ebitda_margin,Navigator,2025Q1,2025Q1,21.8402,21.8402,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.38,
-ebitda_margin,Navigator,2025Q3,2025Q3,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+ebitda_margin,Navigator,2025Q2,2025Q2,20.5798,20.5798,,,calculated,Calculado: EBITDA reportado / Ventas,,,-1.26,-10.64
+ebitda_margin,Navigator,2025Q3,2025Q3,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-2.78,
 ebitda_margin,Navigator,2025Q4,2025Q4,15.7128,15.7128,,,calculated,Calculado: EBITDA reportado / Ventas,,,-2.09,-6.51
 ebitda_margin,Navigator,2026Q1,2026Q1,15.1828,15.1828,,,calculated,Calculado: EBITDA reportado / Ventas,,,-0.53,-6.66
-ebitda_margin,Navigator,2026Q2,2026Q2,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,2.62,
+ebitda_margin,Navigator,2026Q2,2026Q2,17.8,17.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,2.62,-2.78
 ebitda_margin,Navigator,2026Q3,2026Q3,14.8,14.8,,,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-3.0,-3.0
 ebitda_margin,Metsä Group,2024Q4,2024Q4,10.9868,10.9868,,,calculated,Calculado: EBITDA reportado / Ventas,,,,
 ebitda_margin,Metsä Group,2025Q1,2025Q1,11.5401,11.5401,,,calculated,Calculado: EBITDA reportado / Ventas,,,0.55,
@@ -353,12 +361,14 @@ adjusted_ebitda_margin,CMPC,2025Q4,2025Q4,13.8,13.8,,,official_reported,CMPC —
 adjusted_ebitda_margin,CMPC,2026Q1,2026Q1,14.1,14.1,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,0.3,-1.2
 adjusted_ebitda_margin,CMPC,2026Q2,2026Q2,14.1,14.1,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,0.0,-3.3
 adjusted_ebitda_margin,CMPC,2026Q3,2026Q3,13.0,13.0,,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,4,-1.1,-0.94
+adjusted_ebitda_margin,ARAUCO,2024Q2,2024Q2,26.9943,26.9943,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
 adjusted_ebitda_margin,ARAUCO,2024Q4,2024Q4,24.4644,24.4644,,,calculated,Calculado: EBITDA ajustado / Ventas,,,,
 adjusted_ebitda_margin,ARAUCO,2025Q1,2025Q1,22.7,22.7,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-1.76,
-adjusted_ebitda_margin,ARAUCO,2025Q3,2025Q3,18.6,18.6,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+adjusted_ebitda_margin,ARAUCO,2025Q2,2025Q2,25.1263,25.1263,,,calculated,Calculado: EBITDA ajustado / Ventas,,,2.43,-1.87
+adjusted_ebitda_margin,ARAUCO,2025Q3,2025Q3,18.6,18.6,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-6.53,
 adjusted_ebitda_margin,ARAUCO,2025Q4,2025Q4,21.0,21.0,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,2.4,-3.46
 adjusted_ebitda_margin,ARAUCO,2026Q1,2026Q1,16.7,16.7,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-4.3,-6.0
-adjusted_ebitda_margin,ARAUCO,2026Q2,2026Q2,26.3,26.3,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,9.6,
+adjusted_ebitda_margin,ARAUCO,2026Q2,2026Q2,26.3,26.3,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,9.6,1.17
 adjusted_ebitda_margin,ARAUCO,2026Q3,2026Q3,19.9,19.9,,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,-6.4,1.3
 adjusted_ebitda_margin,Suzano,2019Q1,2019Q1,48.5,48.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 adjusted_ebitda_margin,Suzano,2019Q2,2019Q2,46.5,46.5,,,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.0,
@@ -455,12 +465,14 @@ capex,CMPC,2025Q4,2025Q4,179.0,179.0,USD,,official_reported,CMPC — Investor Re
 capex,CMPC,2026Q1,2026Q1,185.0,185.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,21,3.35,
 capex,CMPC,2026Q2,2026Q2,170.0,170.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 2T26,18,-8.11,
 capex,CMPC,2026Q3,2026Q3,208.0,208.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,22.35,18.18
+capex,ARAUCO,2024Q2,2024Q2,203.2,203.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,,
 capex,ARAUCO,2024Q4,2024Q4,446.4,446.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,,
 capex,ARAUCO,2025Q1,2025Q1,405.7,405.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-9.12,
-capex,ARAUCO,2025Q3,2025Q3,896.5,896.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,,
+capex,ARAUCO,2025Q2,2025Q2,480.3,480.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,18.39,136.37
+capex,ARAUCO,2025Q3,2025Q3,896.5,896.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,86.65,
 capex,ARAUCO,2025Q4,2025Q4,662.2,662.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,-26.14,48.34
 capex,ARAUCO,2026Q1,2026Q1,618.8,618.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,-6.55,52.53
-capex,ARAUCO,2026Q2,2026Q2,735.5,735.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,18.86,
+capex,ARAUCO,2026Q2,2026Q2,735.5,735.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,18.86,53.13
 capex,ARAUCO,2026Q3,2026Q3,777.9,777.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,11,5.76,-13.23
 capex,Suzano,2025Q3,2025Q3,671.524,3659.0,BRL,5.4488,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,33,,
 capex,Suzano,2026Q2,2026Q2,502.832,2539.0,BRL,5.0494,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,33,,
@@ -536,10 +548,11 @@ capex,Smurfit Westrock,2026Q1,2026Q1,624.0,624.0,USD,,official_reported,Smurfit 
 capex,Smurfit Westrock,2026Q2,2026Q2,465.0,465.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",7,-25.48,-10.92
 capex,Smurfit Westrock,2026Q3,2026Q3,514.0,514.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",7,10.54,-15.74
 capex,Navigator,2025Q1,2025Q1,38.3052,36.4,EUR,0.950262,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-59.47,
-capex,Navigator,2025Q3,2025Q3,77.0937,66.0,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+capex,Navigator,2025Q2,2025Q2,64.8536,57.2,EUR,0.881987,official_reported,Navigator — Investors,Navigator — First Half Results 2025,5,57.14,9.37
+capex,Navigator,2025Q3,2025Q3,77.0937,66.0,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,15.38,
 capex,Navigator,2025Q4,2025Q4,58.5199,50.3,EUR,0.859537,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,-23.79,-43.99
 capex,Navigator,2026Q1,2026Q1,49.6191,42.4,EUR,0.85451,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-15.71,16.48
-capex,Navigator,2026Q2,2026Q2,98.8451,85.0,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,100.47,
+capex,Navigator,2026Q2,2026Q2,98.8451,85.0,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,100.47,48.6
 capex,Navigator,2026Q3,2026Q3,53.6146,46.6,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-45.18,-29.39
 capex,Metsä Group,2025Q1,2025Q1,104.287,99.1,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim Report January–March 2026,4,-45.25,
 capex,Metsä Group,2025Q2,2025Q2,135.4895,119.5,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Half-year Financial Report January–June 2026,4,20.59,
@@ -575,12 +588,14 @@ net_financial_debt,CMPC,2025Q4,2025Q4,5015.0,5015.0,USD,,official_reported,CMPC 
 net_financial_debt,CMPC,2026Q1,2026Q1,5062.0,5062.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,7,0.94,
 net_financial_debt,CMPC,2026Q2,2026Q2,5041.0,5041.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,7,-0.41,
 net_financial_debt,CMPC,2026Q3,2026Q3,5052.0,5052.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,7,0.22,
+net_financial_debt,ARAUCO,2024Q2,2024Q2,6369.6,6369.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,,
 net_financial_debt,ARAUCO,2024Q4,2024Q4,5525.1,5525.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,,
 net_financial_debt,ARAUCO,2025Q1,2025Q1,5864.9,5864.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,6.15,
-net_financial_debt,ARAUCO,2025Q3,2025Q3,6859.4,6859.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,,
+net_financial_debt,ARAUCO,2025Q2,2025Q2,6289.5,6289.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,3,7.24,-1.26
+net_financial_debt,ARAUCO,2025Q3,2025Q3,6859.4,6859.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,9.06,
 net_financial_debt,ARAUCO,2025Q4,2025Q4,7289.7,7289.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,3,6.27,31.94
 net_financial_debt,ARAUCO,2026Q1,2026Q1,7681.2,7681.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,4,5.37,30.97
-net_financial_debt,ARAUCO,2026Q2,2026Q2,8356.0,8356.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,8.79,
+net_financial_debt,ARAUCO,2026Q2,2026Q2,8356.0,8356.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,8.79,32.86
 net_financial_debt,ARAUCO,2026Q3,2026Q3,8586.8,8586.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,4,2.76,25.18
 net_financial_debt,Suzano,2019Q1,2019Q1,13808.094,53806.0,BRL,3.8967,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 net_financial_debt,Suzano,2019Q2,2019Q2,13701.7901,52508.0,BRL,3.8322,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-2.41,
@@ -669,12 +684,14 @@ net_financial_debt,Metsä Group,2026Q3,2026Q3,1854.8399,1633.5,EUR,0.880669,offi
 total_assets,CMPC,2025Q3,2025Q3,17564.23,17564.23,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
 total_assets,CMPC,2025Q4,2025Q4,20578.401,20578.401,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,17.16,
 total_assets,CMPC,2026Q3,2026Q3,20829.452,20829.452,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,18.59
+total_assets,ARAUCO,2024Q2,2024Q2,17970.8,17970.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,,
 total_assets,ARAUCO,2024Q4,2024Q4,18159.3,18159.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,,
 total_assets,ARAUCO,2025Q1,2025Q1,18435.0,18435.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,1.52,
-total_assets,ARAUCO,2025Q3,2025Q3,19931.5,19931.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+total_assets,ARAUCO,2025Q2,2025Q2,19225.2,19225.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,4.29,6.98
+total_assets,ARAUCO,2025Q3,2025Q3,19931.5,19931.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,3.67,
 total_assets,ARAUCO,2025Q4,2025Q4,21304.8,21304.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,6.89,17.32
 total_assets,ARAUCO,2026Q1,2026Q1,21928.7,21928.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,2.93,18.95
-total_assets,ARAUCO,2026Q2,2026Q2,22497.3,22497.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.59,
+total_assets,ARAUCO,2026Q2,2026Q2,22497.3,22497.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.59,17.02
 total_assets,ARAUCO,2026Q3,2026Q3,22773.9,22773.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.23,14.26
 total_assets,Suzano,2025Q3,2025Q3,30913.5709,164416.918,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
 total_assets,Suzano,2026Q2,2026Q2,33042.1078,171045.775,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
@@ -779,8 +796,11 @@ net_debt_to_ebitda,CMPC,2025Q4,2025Q4,4.4302,4.4302,,,calculated,Calculado: Deud
 net_debt_to_ebitda,CMPC,2026Q1,2026Q1,4.5645,4.5645,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.13,
 net_debt_to_ebitda,CMPC,2026Q2,2026Q2,4.8147,4.8147,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.25,
 net_debt_to_ebitda,CMPC,2026Q3,2026Q3,4.8624,4.8624,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.05,
-net_debt_to_ebitda,ARAUCO,2026Q2,2026Q2,6.593,6.593,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
-net_debt_to_ebitda,ARAUCO,2026Q3,2026Q3,6.5865,6.5865,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.01,
+net_debt_to_ebitda,ARAUCO,2025Q3,2025Q3,4.8329,4.8329,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
+net_debt_to_ebitda,ARAUCO,2025Q4,2025Q4,5.4752,5.4752,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.64,
+net_debt_to_ebitda,ARAUCO,2026Q1,2026Q1,6.2444,6.2444,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.77,
+net_debt_to_ebitda,ARAUCO,2026Q2,2026Q2,6.593,6.593,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.35,
+net_debt_to_ebitda,ARAUCO,2026Q3,2026Q3,6.5865,6.5865,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.01,1.75
 net_debt_to_ebitda,Suzano,2019Q4,2019Q4,5.0455,5.0455,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,,
 net_debt_to_ebitda,Suzano,2020Q1,2020Q1,6.0102,6.0102,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,0.96,
 net_debt_to_ebitda,Suzano,2020Q2,2020Q2,5.6299,5.6299,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.38,
@@ -848,8 +868,9 @@ net_debt_to_ebitda,Billerud,2026Q2,2026Q2,2.1515,2.1515,,,calculated,Calculado: 
 net_debt_to_ebitda,Billerud,2026Q3,2026Q3,1.9509,1.9509,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA ajustado,,,-0.2,0.79
 net_debt_to_ebitda,Metsä Board,2025Q3,2025Q3,5.3145,5.3145,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,
 net_debt_to_ebitda,Metsä Board,2026Q3,2026Q3,4.6012,4.6012,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,-0.71
+net_debt_to_ebitda,Navigator,2025Q3,2025Q3,1.8509,1.8509,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,,
 net_debt_to_ebitda,Navigator,2026Q2,2026Q2,2.2901,2.2901,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,,
-net_debt_to_ebitda,Navigator,2026Q3,2026Q3,2.659,2.659,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,0.37,
+net_debt_to_ebitda,Navigator,2026Q3,2026Q3,2.659,2.659,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA reportado,,,0.37,0.81
 net_debt_to_ebitda,Metsä Group,2025Q3,2025Q3,3.163,3.163,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,
 net_debt_to_ebitda,Metsä Group,2026Q3,2026Q3,3.9163,3.9163,,,calculated,Calculado: Deuda financiera neta / suma de 4 trimestres de EBITDA comparable,,,,0.75
 total_equity,CMPC,2025Q4,2025Q4,10101.972,10101.972,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,20,,
@@ -907,12 +928,14 @@ total_equity,Smurfit Westrock,2025Q4,2025Q4,18354.0,18354.0,USD,,official_report
 total_equity,Smurfit Westrock,2026Q3,2026Q3,18014.0,18014.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",6,,
 cost_of_sales,CMPC,2025Q3,2025Q3,-1516.751,-1516.751,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
 cost_of_sales,CMPC,2026Q3,2026Q3,-1589.221,-1589.221,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-4.78
+cost_of_sales,ARAUCO,2024Q2,2024Q2,-1064.4,-1064.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,,
 cost_of_sales,ARAUCO,2024Q4,2024Q4,-1229.3,-1229.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,,
 cost_of_sales,ARAUCO,2025Q1,2025Q1,-1104.8,-1104.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,10.13,
-cost_of_sales,ARAUCO,2025Q3,2025Q3,-1160.0,-1160.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+cost_of_sales,ARAUCO,2025Q2,2025Q2,-1091.1,-1091.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,1.24,-2.51
+cost_of_sales,ARAUCO,2025Q3,2025Q3,-1160.0,-1160.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-6.31,
 cost_of_sales,ARAUCO,2025Q4,2025Q4,-1191.0,-1191.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,-2.67,3.12
 cost_of_sales,ARAUCO,2026Q1,2026Q1,-1159.9,-1159.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,2.61,-4.99
-cost_of_sales,ARAUCO,2026Q2,2026Q2,-1206.1,-1206.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-3.98,
+cost_of_sales,ARAUCO,2026Q2,2026Q2,-1206.1,-1206.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-3.98,-10.54
 cost_of_sales,ARAUCO,2026Q3,2026Q3,-1199.4,-1199.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,0.56,-3.4
 cost_of_sales,Suzano,2019Q1,2019Q1,-1253.8194,-4724.893,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 cost_of_sales,Suzano,2019Q2,2019Q2,-1331.4599,-5222.119,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-10.52,
@@ -1009,12 +1032,14 @@ pulp_production,Klabin,2026Q2,2026Q2,394.8288,394.8288,,,official_reported,Klabi
 pulp_production,Klabin,2026Q3,2026Q3,413.4981,413.4981,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,4.73,-2.25
 gross_profit,CMPC,2025Q3,2025Q3,347.838,347.838,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
 gross_profit,CMPC,2026Q3,2026Q3,342.696,342.696,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-1.48
+gross_profit,ARAUCO,2024Q2,2024Q2,468.2,468.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,,
 gross_profit,ARAUCO,2024Q4,2024Q4,432.3,432.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,,
 gross_profit,ARAUCO,2025Q1,2025Q1,426.7,426.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-1.3,
-gross_profit,ARAUCO,2025Q3,2025Q3,349.5,349.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+gross_profit,ARAUCO,2025Q2,2025Q2,433.6,433.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,1.62,-7.39
+gross_profit,ARAUCO,2025Q3,2025Q3,349.5,349.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-19.4,
 gross_profit,ARAUCO,2025Q4,2025Q4,327.6,327.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,-6.27,-24.22
 gross_profit,ARAUCO,2026Q1,2026Q1,322.8,322.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-1.47,-24.35
-gross_profit,ARAUCO,2026Q2,2026Q2,392.5,392.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,21.59,
+gross_profit,ARAUCO,2026Q2,2026Q2,392.5,392.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,21.59,-9.48
 gross_profit,ARAUCO,2026Q3,2026Q3,400.3,400.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,1.99,14.54
 gross_profit,Suzano,2019Q1,2019Q1,258.4933,974.106,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 gross_profit,Suzano,2019Q2,2019Q2,367.9057,1442.963,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,48.13,
@@ -1347,12 +1372,14 @@ paper_production,Klabin,2026Q2,2026Q2,725.4911,725.4911,,,official_reported,Klab
 paper_production,Klabin,2026Q3,2026Q3,706.3846,706.3846,,,official_reported,Klabin — Investor Relations,Klabin — Results Spreadsheet 3Q2026,,-2.63,-0.21
 profit_before_tax,CMPC,2025Q3,2025Q3,18.503,18.503,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
 profit_before_tax,CMPC,2026Q3,2026Q3,-8.739,-8.739,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-147.23
+profit_before_tax,ARAUCO,2024Q2,2024Q2,62.5,62.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,,
 profit_before_tax,ARAUCO,2024Q4,2024Q4,131.7,131.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,,
 profit_before_tax,ARAUCO,2025Q1,2025Q1,-33.7,-33.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-125.59,
-profit_before_tax,ARAUCO,2025Q3,2025Q3,32.0,32.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+profit_before_tax,ARAUCO,2025Q2,2025Q2,32.2,32.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,195.55,-48.48
+profit_before_tax,ARAUCO,2025Q3,2025Q3,32.0,32.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-0.62,
 profit_before_tax,ARAUCO,2025Q4,2025Q4,50.1,50.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,56.56,-61.96
 profit_before_tax,ARAUCO,2026Q1,2026Q1,-69.7,-69.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-239.12,-106.82
-profit_before_tax,ARAUCO,2026Q2,2026Q2,141.3,141.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,302.73,
+profit_before_tax,ARAUCO,2026Q2,2026Q2,141.3,141.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,302.73,338.82
 profit_before_tax,ARAUCO,2026Q3,2026Q3,15.4,15.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-89.1,-51.88
 profit_before_tax,Suzano,2019Q1,2019Q1,-464.7413,-1751.331,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 profit_before_tax,Suzano,2019Q2,2019Q2,245.3089,962.126,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,154.94,
@@ -1435,12 +1462,14 @@ profit_before_tax,Metsä Group,2026Q2,2026Q2,-46.3991,-39.9,EUR,0.859931,officia
 profit_before_tax,Metsä Group,2026Q3,2026Q3,-71.4477,-62.1,EUR,0.869167,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-55.64,26.42
 income_tax,CMPC,2025Q3,2025Q3,15.305,15.305,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,60,,
 income_tax,CMPC,2026Q3,2026Q3,1.558,1.558,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,,-89.82
+income_tax,ARAUCO,2024Q2,2024Q2,-22.0,-22.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,,
 income_tax,ARAUCO,2024Q4,2024Q4,-26.9,-26.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,,
 income_tax,ARAUCO,2025Q1,2025Q1,7.2,7.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,126.77,
-income_tax,ARAUCO,2025Q3,2025Q3,-32.3,-32.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+income_tax,ARAUCO,2025Q2,2025Q2,-15.8,-15.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,-319.44,28.18
+income_tax,ARAUCO,2025Q3,2025Q3,-32.3,-32.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-104.43,
 income_tax,ARAUCO,2025Q4,2025Q4,1.0,1.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,103.1,103.72
 income_tax,ARAUCO,2026Q1,2026Q1,20.2,20.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,1920.0,180.56
-income_tax,ARAUCO,2026Q2,2026Q2,-20.0,-20.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-199.01,
+income_tax,ARAUCO,2026Q2,2026Q2,-20.0,-20.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-199.01,-26.58
 income_tax,ARAUCO,2026Q3,2026Q3,12.3,12.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,161.5,138.08
 income_tax,Suzano,2019Q1,2019Q1,138.5731,522.199,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 income_tax,Suzano,2019Q2,2019Q2,-66.8718,-262.278,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,-150.23,
@@ -1568,12 +1597,14 @@ net_income,CMPC,2025Q4,2025Q4,37.0,37.0,USD,,official_reported,CMPC — Investor
 net_income,CMPC,2026Q1,2026Q1,25.0,25.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 1T26,4,-32.43,-50.0
 net_income,CMPC,2026Q2,2026Q2,9.0,9.0,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero (Análisis Razonado) 2T26,4,-64.0,-88.89
 net_income,CMPC,2026Q3,2026Q3,-7.181,-7.181,USD,,official_reported,CMPC — Investor Relations,CMPC — Estados Financieros Consolidados 30-09-2026,58,-179.79,-121.24
+net_income,ARAUCO,2024Q2,2024Q2,40.5,40.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,,
 net_income,ARAUCO,2024Q4,2024Q4,104.8,104.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,,
 net_income,ARAUCO,2025Q1,2025Q1,-26.5,-26.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-125.29,
-net_income,ARAUCO,2025Q3,2025Q3,-0.2,-0.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,,
+net_income,ARAUCO,2025Q2,2025Q2,16.4,16.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,20,161.89,-59.51
+net_income,ARAUCO,2025Q3,2025Q3,-0.2,-0.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-101.22,
 net_income,ARAUCO,2025Q4,2025Q4,51.2,51.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,22,25700.0,-51.15
 net_income,ARAUCO,2026Q1,2026Q1,-49.4,-49.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,20,-196.48,-86.42
-net_income,ARAUCO,2026Q2,2026Q2,121.2,121.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,345.34,
+net_income,ARAUCO,2026Q2,2026Q2,121.2,121.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,345.34,639.02
 net_income,ARAUCO,2026Q3,2026Q3,27.7,27.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,20,-77.15,13950.0
 net_income,Suzano,2019Q1,2019Q1,-326.1681,-1229.132,BRL,3.7684,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,,
 net_income,Suzano,2019Q2,2019Q2,178.4371,699.848,BRL,3.9221,official_reported,Suzano — Investor Relations,Suzano — Main Indicators in Excel 3Q26,,156.94,
@@ -1683,10 +1714,11 @@ net_income,Smurfit Westrock,2026Q1,2026Q1,63.0,63.0,USD,,official_reported,Smurf
 net_income,Smurfit Westrock,2026Q2,2026Q2,88.0,88.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Second Quarter 2026 Results (8-K, Exhibit 99.1)",4,39.68,438.46
 net_income,Smurfit Westrock,2026Q3,2026Q3,219.0,219.0,USD,,official_reported,Smurfit Westrock — SEC EDGAR,"Smurfit Westrock — Third Quarter 2026 Results (8-K, Exhibit 99.1)",4,148.86,-10.61
 net_income,Navigator,2025Q1,2025Q1,50.8281,48.3,EUR,0.950262,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,6.15,
-net_income,Navigator,2025Q3,2025Q3,38.6637,33.1,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,,
+net_income,Navigator,2025Q2,2025Q2,41.8374,36.9,EUR,0.881987,official_reported,Navigator — Investors,Navigator — First Half Results 2025,5,-23.6,-61.08
+net_income,Navigator,2025Q3,2025Q3,38.6637,33.1,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-10.3,
 net_income,Navigator,2025Q4,2025Q4,30.5979,26.3,EUR,0.859537,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,-20.54,-42.2
 net_income,Navigator,2026Q1,2026Q1,20.1285,17.2,EUR,0.85451,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-34.6,-64.39
-net_income,Navigator,2026Q2,2026Q2,37.096,31.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,85.47,
+net_income,Navigator,2026Q2,2026Q2,37.096,31.9,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,85.47,-13.55
 net_income,Navigator,2026Q3,2026Q3,18.6385,16.2,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-49.22,-51.06
 net_income,Metsä Group,2025Q1,2025Q1,29.0446,27.6,EUR,0.950262,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,162.86,
 net_income,Metsä Group,2025Q2,2025Q2,-55.443,-48.9,EUR,0.881987,official_reported,Metsä Group — Investors,Metsä Group — Interim report January–September 2026,19,-277.17,
@@ -1732,12 +1764,14 @@ pulp_cash_cost_bskp,CMPC,2026Q3,2026Q3,409.0,409.0,USD,,official_reported,CMPC �
 cash,CMPC,2025Q3,2025Q3,844.409,844.409,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
 cash,CMPC,2025Q4,2025Q4,812.368,812.368,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,-3.79,
 cash,CMPC,2026Q3,2026Q3,775.567,775.567,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,-8.15
+cash,ARAUCO,2024Q2,2024Q2,861.1,861.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,,
 cash,ARAUCO,2024Q4,2024Q4,1071.6,1071.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,,
 cash,ARAUCO,2025Q1,2025Q1,933.1,933.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,-12.92,
-cash,ARAUCO,2025Q3,2025Q3,990.2,990.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+cash,ARAUCO,2025Q2,2025Q2,1082.2,1082.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,15.98,25.68
+cash,ARAUCO,2025Q3,2025Q3,990.2,990.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-8.5,
 cash,ARAUCO,2025Q4,2025Q4,1284.1,1284.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,29.68,19.83
 cash,ARAUCO,2026Q1,2026Q1,1555.5,1555.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,21.14,66.7
-cash,ARAUCO,2026Q2,2026Q2,1123.0,1123.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-27.8,
+cash,ARAUCO,2026Q2,2026Q2,1123.0,1123.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-27.8,3.77
 cash,ARAUCO,2026Q3,2026Q3,1146.2,1146.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.07,15.75
 cash,Suzano,2025Q3,2025Q3,2978.0141,15838.866,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
 cash,Suzano,2026Q2,2026Q2,3215.5413,16645.571,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
@@ -1823,20 +1857,23 @@ free_cash_flow,International Paper,2026Q1,2026Q1,94.0,94.0,USD,,official_reporte
 free_cash_flow,International Paper,2026Q2,2026Q2,-7.0,-7.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,-107.45,
 free_cash_flow,International Paper,2026Q3,2026Q3,-267.0,-267.0,USD,,official_reported,International Paper — SEC EDGAR,"International Paper — Third Quarter 2026 Results (8-K, Exhibit 99.1)",2,-3714.29,-278.0
 free_cash_flow,Navigator,2025Q1,2025Q1,59.9835,57.0,EUR,0.950262,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,120.93,
-free_cash_flow,Navigator,2025Q3,2025Q3,-22.0768,-18.9,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,,
+free_cash_flow,Navigator,2025Q2,2025Q2,-17.4606,-15.4,EUR,0.881987,official_reported,Navigator — Investors,Navigator — First Half Results 2025,5,-127.02,78.25
+free_cash_flow,Navigator,2025Q3,2025Q3,-22.0768,-18.9,EUR,0.856101,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,-22.73,
 free_cash_flow,Navigator,2025Q4,2025Q4,76.7855,66.0,EUR,0.859537,official_reported,Navigator — Investors,Navigator — Consolidated Annual Results 2025,5,449.21,155.81
 free_cash_flow,Navigator,2026Q1,2026Q1,33.0014,28.2,EUR,0.85451,official_reported,Navigator — Investors,Navigator — First Quarter Interim Results 2026,4,-57.27,-50.53
-free_cash_flow,Navigator,2026Q2,2026Q2,-20.6993,-17.8,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-163.12,
+free_cash_flow,Navigator,2026Q2,2026Q2,-20.6993,-17.8,EUR,0.859931,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,-163.12,-15.58
 free_cash_flow,Navigator,2026Q3,2026Q3,9.4343,8.2,EUR,0.869167,official_reported,Navigator — Investors,Navigator — Interim Results First Nine Months 2026,4,146.07,143.39
 current_assets,CMPC,2025Q3,2025Q3,4494.758,4494.758,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
 current_assets,CMPC,2025Q4,2025Q4,4365.561,4365.561,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,-2.87,
 current_assets,CMPC,2026Q3,2026Q3,4231.541,4231.541,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,-5.86
+current_assets,ARAUCO,2024Q2,2024Q2,4467.0,4467.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,,
 current_assets,ARAUCO,2024Q4,2024Q4,4274.6,4274.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,,
 current_assets,ARAUCO,2025Q1,2025Q1,4226.3,4226.3,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,-1.13,
-current_assets,ARAUCO,2025Q3,2025Q3,4221.8,4221.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_assets,ARAUCO,2025Q2,2025Q2,4391.1,4391.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,3.9,-1.7
+current_assets,ARAUCO,2025Q3,2025Q3,4221.8,4221.8,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-3.86,
 current_assets,ARAUCO,2025Q4,2025Q4,4393.7,4393.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,4.07,2.79
 current_assets,ARAUCO,2026Q1,2026Q1,4771.2,4771.2,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,8.59,12.89
-current_assets,ARAUCO,2026Q2,2026Q2,4649.7,4649.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-2.55,
+current_assets,ARAUCO,2026Q2,2026Q2,4649.7,4649.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-2.55,5.89
 current_assets,ARAUCO,2026Q3,2026Q3,4423.7,4423.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,-4.86,4.78
 current_assets,Suzano,2025Q3,2025Q3,8004.9692,42575.229,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
 current_assets,Suzano,2026Q2,2026Q2,9052.293,46860.1,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
@@ -1886,12 +1923,14 @@ current_assets,Smurfit Westrock,2026Q3,2026Q3,11134.0,11134.0,USD,,official_repo
 current_liabilities,CMPC,2025Q3,2025Q3,2009.317,2009.317,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
 current_liabilities,CMPC,2025Q4,2025Q4,2089.423,2089.423,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,3.99,
 current_liabilities,CMPC,2026Q3,2026Q3,2643.388,2643.388,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,31.56
+current_liabilities,ARAUCO,2024Q2,2024Q2,2464.6,2464.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,,
 current_liabilities,ARAUCO,2024Q4,2024Q4,1363.0,1363.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,,
 current_liabilities,ARAUCO,2025Q1,2025Q1,1466.7,1466.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,7.61,
-current_liabilities,ARAUCO,2025Q3,2025Q3,1452.0,1452.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+current_liabilities,ARAUCO,2025Q2,2025Q2,1354.5,1354.5,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,-7.65,-45.04
+current_liabilities,ARAUCO,2025Q3,2025Q3,1452.0,1452.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,7.2,
 current_liabilities,ARAUCO,2025Q4,2025Q4,1931.6,1931.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,33.03,41.72
 current_liabilities,ARAUCO,2026Q1,2026Q1,1969.1,1969.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,1.94,34.25
-current_liabilities,ARAUCO,2026Q2,2026Q2,2136.7,2136.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,8.51,
+current_liabilities,ARAUCO,2026Q2,2026Q2,2136.7,2136.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,8.51,57.75
 current_liabilities,ARAUCO,2026Q3,2026Q3,2173.9,2173.9,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.74,49.72
 current_liabilities,Suzano,2025Q3,2025Q3,2504.5277,13320.581,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
 current_liabilities,Suzano,2026Q2,2026Q2,2679.7338,13871.91,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
@@ -1941,12 +1980,14 @@ current_liabilities,Smurfit Westrock,2026Q3,2026Q3,7544.0,7544.0,USD,,official_r
 non_current_liabilities,CMPC,2025Q3,2025Q3,7487.5,7487.5,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,
 non_current_liabilities,CMPC,2025Q4,2025Q4,8387.006,8387.006,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,12.01,
 non_current_liabilities,CMPC,2026Q3,2026Q3,7864.97,7864.97,USD,,official_reported,CMPC — Investor Relations,CMPC — Informe Financiero 3T26,24,,5.04
+non_current_liabilities,ARAUCO,2024Q2,2024Q2,7587.1,7587.1,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,,
 non_current_liabilities,ARAUCO,2024Q4,2024Q4,8072.6,8072.6,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,,
 non_current_liabilities,ARAUCO,2025Q1,2025Q1,8111.0,8111.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,0.48,
-non_current_liabilities,ARAUCO,2025Q3,2025Q3,9277.4,9277.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,,
+non_current_liabilities,ARAUCO,2025Q2,2025Q2,8754.0,8754.0,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 2T 2025,21,7.93,15.38
+non_current_liabilities,ARAUCO,2025Q3,2025Q3,9277.4,9277.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,5.98,
 non_current_liabilities,ARAUCO,2025Q4,2025Q4,9689.7,9689.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 4T 2025,23,4.44,20.03
 non_current_liabilities,ARAUCO,2026Q1,2026Q1,10182.7,10182.7,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 1T 2026,21,5.09,25.54
-non_current_liabilities,ARAUCO,2026Q2,2026Q2,10363.4,10363.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.77,
+non_current_liabilities,ARAUCO,2026Q2,2026Q2,10363.4,10363.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,1.77,18.38
 non_current_liabilities,ARAUCO,2026Q3,2026Q3,10589.4,10589.4,USD,,official_reported,ARAUCO — Inversionistas,ARAUCO — Press Release 3T 2026,21,2.18,14.14
 non_current_liabilities,Suzano,2025Q3,2025Q3,19899.5811,105837.912,BRL,5.3186,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
 non_current_liabilities,Suzano,2026Q2,2026Q2,20732.2088,107322.352,BRL,5.1766,official_reported,Suzano — Investor Relations,Suzano — Earnings Release 3Q26,44,,
